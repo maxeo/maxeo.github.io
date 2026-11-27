@@ -1,4 +1,6 @@
-# Build e pubblicazione su GitHub Pages: a ogni push, ogni giorno e da avvio manuale.
+# Build del portfolio a ogni push, ogni giorno e da avvio manuale.
+# - Il sito compilato va sul branch `sito`: il VPS di maxeo.net lo scarica ogni ora (aggiorna.sh).
+# - Su GitHub Pages (maxeo.github.io) vanno solo pagine di rimando verso maxeo.net, per non avere copie su Google.
 name: Build e deploy del portfolio
 
 on:
@@ -10,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -33,10 +35,32 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Genera e verifica il sito
         run: npm run build
+      - name: Pubblica la build sul branch sito (per maxeo.net)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin sito >/dev/null; then
+            git fetch --depth 1 origin sito
+            git worktree add -B sito ../sito FETCH_HEAD
+          else
+            git worktree add --orphan -b sito ../sito
+          fi
+          rsync -a --delete --exclude .git dist/ ../sito/
+          cd ../sito
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica al sito."
+          else
+            git commit -q -m "Aggiornato il sito ($(date -u +%Y-%m-%d)) da ${GITHUB_SHA::7}"
+            git push origin sito
+          fi
+      - name: Genera i rimandi per GitHub Pages
+        run: node scripts/build-pages-redirect.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: dist-pages
 
   deploy:
     needs: build

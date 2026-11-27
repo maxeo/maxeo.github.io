@@ -1,6 +1,6 @@
 import { slugify } from './helpers.mjs';
 
-export const SITE_URL = 'https://maxeo.github.io';
+export const SITE_URL = 'https://maxeo.net';
 export const GITHUB_PROFILE = 'https://github.com/maxeo';
 export const SITE_NAME = 'Matteo Burbui (maxeo) — portfolio';
 
