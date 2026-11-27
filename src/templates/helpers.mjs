@@ -8,6 +8,16 @@ export function escapeHtml(value = '') {
   })[character]);
 }
 
+// Traduzione inglese di un elemento: l'HTML italiano resta nella pagina (ed è quello indicizzato),
+// site.js lo sostituisce con data-en / data-en-<attributo> quando la lingua scelta è l'inglese.
+export function en(html) {
+  return ` data-en="${escapeHtml(html)}"`;
+}
+
+export function enAttr(name, value) {
+  return ` data-en-${name}="${escapeHtml(value)}"`;
+}
+
 export function slugify(value = '') {
   return String(value)
     .normalize('NFKD')
@@ -70,6 +80,12 @@ export function kindLabel(repository) {
   return repository.archived ? 'Archiviato' : 'Attivo';
 }
 
+export function kindLabelEn(repository) {
+  if (repository.fork && repository.archived) return 'Fork · archived';
+  if (repository.fork) return 'Fork';
+  return repository.archived ? 'Archived' : 'Active';
+}
+
 export function repoDescription(repository, overrides = {}) {
   return overrides.descriptions?.[repository.name]
     || repository.description
@@ -92,7 +108,9 @@ export function renderProfileLinks(links = [], { className = 'social-links', wit
     const url = safeExternalUrl(link.url);
     if (!url) return '';
     const icon = LINK_ICONS[link.id] ?? LINK_ICONS.web;
-    return `<a class="social-link social-${escapeHtml(link.id)}" href="${escapeHtml(url)}" target="_blank" rel="me noopener noreferrer"${withLabels ? '' : ` aria-label="${escapeHtml(link.label)}" title="${escapeHtml(link.label)}"`}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${icon}</svg>${withLabels ? `<span>${escapeHtml(link.label)}</span>` : ''}</a>`;
+    const labelEn = link.id === 'web' ? 'Website' : null;
+    const attrs = withLabels ? '' : ` aria-label="${escapeHtml(link.label)}" title="${escapeHtml(link.label)}"${labelEn ? enAttr('aria-label', labelEn) + enAttr('title', labelEn) : ''}`;
+    return `<a class="social-link social-${escapeHtml(link.id)}" href="${escapeHtml(url)}" target="_blank" rel="me noopener noreferrer"${attrs}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${icon}</svg>${withLabels ? `<span${labelEn ? en(labelEn) : ''}>${escapeHtml(link.label)}</span>` : ''}</a>`;
   }).join('');
   return `<div class="${escapeHtml(className)}">${items}</div>`;
 }

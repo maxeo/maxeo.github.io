@@ -173,7 +173,10 @@ async function fetchLinks(profile, publicRepos) {
     if (site) add(url, site);
   }
   if (profile.twitter_username) add(`https://x.com/${profile.twitter_username}`, { id: 'x', label: 'X' });
-  const blog = profile.blog ? (/^https?:\/\//i.test(profile.blog) ? profile.blog : `https://${profile.blog}`) : null;
+  // maxeo.it fa solo da rimando: il sito vero è maxeo.net.
+  const blog = profile.blog
+    ? (/^https?:\/\//i.test(profile.blog) ? profile.blog : `https://${profile.blog}`).replace(/^https?:\/\/(www\.)?maxeo\.it(?=\/|$)/i, 'https://maxeo.net')
+    : null;
   if (blog && !/github\.(io|com)/i.test(blog)) add(blog, SOCIAL_SITES.find((item) => item.pattern.test(blog)) ?? { id: 'web', label: 'Sito web' });
   return links;
 }
