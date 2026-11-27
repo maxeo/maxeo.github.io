@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-11-27T17:33:04.694Z",
+  "results": [
+    {
+      "userAgent": "browser",
+      "requestedUrl": "https://maxeo.github.io/",
+      "finalUrl": "https://maxeo.github.io/",
+      "status": 404,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": null
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "Site not found &middot; GitHub Pages",
+        "description": null,
+        "openGraph": {
+          "title": null,
+          "description": null,
+          "url": null,
+          "type": null
+        }
+      },
+      "bodyBytes": 9115,
+      "error": null
+    },
+    {
+      "userAgent": "browser",
+      "requestedUrl": "https://maxeo.github.io/tynamic/",
+      "finalUrl": "https://maxeo.github.io/tynamic/",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": "Mon, 16 Aug 2021 12:53:15 GMT",
+        "cacheControl": "max-age=600"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": "https://maxeo.github.io/tynamic/",
+        "title": "Tynamic | tynamic",
+        "description": null,
+        "openGraph": {
+          "title": "Tynamic",
+          "description": null,
+          "url": "https://maxeo.github.io/tynamic/",
+          "type": null
+        }
+      },
+      "bodyBytes": 21540,
+      "error": null
+    }
+  ],
+  "note": "The pages are probed with a browser User-Agent here; the GitHub-hosted profile and repository pages above use the full UA matrix."
+}

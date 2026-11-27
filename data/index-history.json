@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo",
+      "result": "No profile or repository result reported",
+      "method": "User-reported in the request; the direct HTML check was inconclusive and did not verify a Google results page",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo/ctop",
+      "result": "No repository result reported",
+      "method": "User-reported in the request; the direct HTML check was inconclusive and did not verify a Google results page",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo\" github",
+      "result": "No profile or repository result reported",
+      "method": "User-reported in the request; the direct HTML check was inconclusive and did not verify a Google results page",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo/ctop\"",
+      "result": "No repository result reported",
+      "method": "User-reported in the request; the direct HTML check was inconclusive and did not verify a Google results page",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Bing",
+      "query": "maxeo github",
+      "result": "Profile reportedly appears among top results; a separate sampled Bing response included both the profile README and profile",
+      "method": "User-reported observation corroborated by one direct HTTP response; this does not establish a stable ranking",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo",
+      "result": "Direct HTML request returned HTTP 200 but no result cards could be extracted; inconclusive",
+      "method": "PowerShell Invoke-WebRequest with Chrome User-Agent; not a normal interactive browser session",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo/ctop",
+      "result": "Direct HTML request returned HTTP 200 but no result cards could be extracted; inconclusive",
+      "method": "PowerShell Invoke-WebRequest with Chrome User-Agent; not a normal interactive browser session",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo\" github",
+      "result": "Direct HTML request returned HTTP 200 but no result cards could be extracted; inconclusive",
+      "method": "PowerShell Invoke-WebRequest with Chrome User-Agent; not a normal interactive browser session",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo/ctop\"",
+      "result": "Direct HTML request returned HTTP 200 but no result cards could be extracted; inconclusive",
+      "method": "PowerShell Invoke-WebRequest with Chrome User-Agent; not a normal interactive browser session",
+      "evidenceFile": "report/evidence/search-observations.json"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Bing",
+      "query": "maxeo github",
+      "result": "HTTP 200 response; first extracted headings included `GitHub - maxeo/maxeo` and `maxeo (Matteo Burbui)`",
+      "method": "PowerShell Invoke-WebRequest with Chrome User-Agent; headings extracted from one response",
+      "evidenceFile": "report/evidence/search-observations.json"
+    }
+  ],
+  "directiveChecks": [
+    {
+      "checkedAt": "2026-11-27T18:54:30.092Z",
+      "method": "node scripts/verify-index.mjs: richieste HTTP con User-Agent dichiarato da un IP non appartenente ai crawler; verifica direttive e raggiungibilità, non lo stato dell'indice",
+      "byUserAgent": {
+        "browser": {
+          "probed": 28,
+          "status200": 28,
+          "noindex": 0,
+          "failed": 0
+        },
+        "googlebot-desktop": {
+          "probed": 28,
+          "status200": 28,
+          "noindex": 0,
+          "failed": 0
+        },
+        "googlebot-smartphone": {
+          "probed": 28,
+          "status200": 28,
+          "noindex": 3,
+          "failed": 0
+        },
+        "bingbot": {
+          "probed": 28,
+          "status200": 28,
+          "noindex": 0,
+          "failed": 0
+        }
+      },
+      "noindex": [
+        {
+          "url": "https://github.com/maxeo/Ava",
+          "userAgent": "googlebot-smartphone",
+          "robots": "noindex, follow",
+          "xRobotsTag": null,
+          "fork": true
+        },
+        {
+          "url": "https://github.com/maxeo/ctop",
+          "userAgent": "googlebot-smartphone",
+          "robots": "noindex, follow",
+          "xRobotsTag": null,
+          "fork": true
+        },
+        {
+          "url": "https://github.com/maxeo/bootstrap-sass",
+          "userAgent": "googlebot-smartphone",
+          "robots": "noindex, follow",
+          "xRobotsTag": null,
+          "fork": true
+        }
+      ],
+      "noindexOnlyOnForks": true,
+      "failures": [],
+      "portfolio": [
+        {
+          "url": "https://maxeo.github.io/",
+          "status": 404,
+          "robots": null,
+          "error": null
+        },
+        {
+          "url": "https://maxeo.github.io/robots.txt",
+          "status": 404,
+          "robots": null,
+          "error": null
+        },
+        {
+          "url": "https://maxeo.github.io/sitemap.xml",
+          "status": 404,
+          "robots": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

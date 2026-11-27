@@ -1,0 +1,432 @@
+{
+  "checkedAt": "2026-11-27T17:40:22.957Z",
+  "source": "Internet Archive CDX API",
+  "queries": [
+    {
+      "label": "maxeo-it-homepage",
+      "requestedUrl": "maxeo.it",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=maxeo.it&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:41.747Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180805230330\",\"http://maxeo.it/\",\"200\",\"text/html\",\"A5C5LI5A2PQAIXIARZHSWZYG5K26N575\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180805230330",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "A5C5LI5A2PQAIXIARZHSWZYG5K26N575"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "maxeo-it-http-homepage",
+      "requestedUrl": "http://maxeo.it/",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fmaxeo.it%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:43.980Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180805230330\",\"http://maxeo.it/\",\"200\",\"text/html\",\"A5C5LI5A2PQAIXIARZHSWZYG5K26N575\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180805230330",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "A5C5LI5A2PQAIXIARZHSWZYG5K26N575"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "maxeo-it-https-homepage",
+      "requestedUrl": "https://maxeo.it/",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fmaxeo.it%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:44.411Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180805230330\",\"http://maxeo.it/\",\"200\",\"text/html\",\"A5C5LI5A2PQAIXIARZHSWZYG5K26N575\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180805230330",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "A5C5LI5A2PQAIXIARZHSWZYG5K26N575"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "maxeo-it-2024-check",
+      "requestedUrl": "maxeo.it",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=maxeo.it&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey&from=2024&to=2025",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:45.186Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20240713061811\",\"http://maxeo.it/\",\"200\",\"text/html\",\"2I7TUU4JV3UQEZJLCSOL4JDUUEWFP6S2\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20240713061811",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "2I7TUU4JV3UQEZJLCSOL4JDUUEWFP6S2"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "www-maxeo-it-http-homepage",
+      "requestedUrl": "http://www.maxeo.it/",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.maxeo.it%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:45.922Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180805230330\",\"http://maxeo.it/\",\"200\",\"text/html\",\"A5C5LI5A2PQAIXIARZHSWZYG5K26N575\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180805230330",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "A5C5LI5A2PQAIXIARZHSWZYG5K26N575"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "www-maxeo-it-https-homepage",
+      "requestedUrl": "https://www.maxeo.it/",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.maxeo.it%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:47.740Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180805230330\",\"http://maxeo.it/\",\"200\",\"text/html\",\"A5C5LI5A2PQAIXIARZHSWZYG5K26N575\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180805230330",
+          "http://maxeo.it/",
+          "200",
+          "text/html",
+          "A5C5LI5A2PQAIXIARZHSWZYG5K26N575"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "github-profile",
+      "requestedUrl": "github.com/maxeo",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:48.172Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20200808162759\",\"https://github.com/maxeo\",\"200\",\"text/html\",\"TOKOV5O5WVXIVJZFP554PAGO5WBG3ZAH\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20200808162759",
+          "https://github.com/maxeo",
+          "200",
+          "text/html",
+          "TOKOV5O5WVXIVJZFP554PAGO5WBG3ZAH"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "animatoscana",
+      "requestedUrl": "github.com/maxeo/ANIMATOSCANA",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo%2FANIMATOSCANA&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:48.595Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180613045717\",\"https://github.com/maxeo/ANIMATOSCANA\",\"200\",\"text/html\",\"EXU2AE62LFHODX6DHSKGJWQWYZHI6H5S\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180613045717",
+          "https://github.com/maxeo/ANIMATOSCANA",
+          "200",
+          "text/html",
+          "EXU2AE62LFHODX6DHSKGJWQWYZHI6H5S"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "webframe",
+      "requestedUrl": "github.com/maxeo/WebFrame",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo%2FWebFrame&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:48.987Z",
+      "raw": "[[\"timestamp\",\"original\",\"statuscode\",\"mimetype\",\"digest\"],\n[\"20180612210457\",\"https://github.com/maxeo/WebFrame\",\"200\",\"text/html\",\"T6CD4BNYXJEUXFHPD62SASPBB6NIXRXT\"]]\n",
+      "rows": [
+        [
+          "timestamp",
+          "original",
+          "statuscode",
+          "mimetype",
+          "digest"
+        ],
+        [
+          "20180612210457",
+          "https://github.com/maxeo/WebFrame",
+          "200",
+          "text/html",
+          "T6CD4BNYXJEUXFHPD62SASPBB6NIXRXT"
+        ]
+      ],
+      "captureCount": 1,
+      "error": null
+    },
+    {
+      "label": "tynamic",
+      "requestedUrl": "github.com/maxeo/tynamic",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo%2Ftynamic&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:49.407Z",
+      "raw": "[]\n",
+      "rows": [],
+      "captureCount": 0,
+      "error": null
+    },
+    {
+      "label": "tynamic-pages",
+      "requestedUrl": "maxeo.github.io/tynamic",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=maxeo.github.io%2Ftynamic&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:52.597Z",
+      "raw": "[]\n",
+      "rows": [],
+      "captureCount": 0,
+      "error": null
+    },
+    {
+      "label": "ctop",
+      "requestedUrl": "github.com/maxeo/ctop",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo%2Fctop&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": 200,
+      "fetchedAt": "2026-11-27T17:39:52.940Z",
+      "raw": "[]\n",
+      "rows": [],
+      "captureCount": 0,
+      "error": null
+    },
+    {
+      "label": "github-maxeo-pages-broad",
+      "requestedUrl": "github.com/maxeo/*",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fmaxeo%2F*&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey",
+      "status": null,
+      "fetchedAt": "2026-11-27T17:40:22.957Z",
+      "raw": null,
+      "rows": null,
+      "captureCount": null,
+      "error": "TimeoutError: The operation was aborted due to timeout"
+    }
+  ],
+  "note": "CDX captures show that a URL was archived; they do not prove current availability or search-engine indexing.",
+  "summary": {
+    "queries": [
+      {
+        "label": "maxeo-it-homepage",
+        "requestedUrl": "maxeo.it",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180805230330",
+        "lastCapture": "20180805230330"
+      },
+      {
+        "label": "maxeo-it-http-homepage",
+        "requestedUrl": "http://maxeo.it/",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180805230330",
+        "lastCapture": "20180805230330"
+      },
+      {
+        "label": "maxeo-it-https-homepage",
+        "requestedUrl": "https://maxeo.it/",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180805230330",
+        "lastCapture": "20180805230330"
+      },
+      {
+        "label": "maxeo-it-2024-check",
+        "requestedUrl": "maxeo.it",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20240713061811",
+        "lastCapture": "20240713061811"
+      },
+      {
+        "label": "www-maxeo-it-http-homepage",
+        "requestedUrl": "http://www.maxeo.it/",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180805230330",
+        "lastCapture": "20180805230330"
+      },
+      {
+        "label": "www-maxeo-it-https-homepage",
+        "requestedUrl": "https://www.maxeo.it/",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180805230330",
+        "lastCapture": "20180805230330"
+      },
+      {
+        "label": "github-profile",
+        "requestedUrl": "github.com/maxeo",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20200808162759",
+        "lastCapture": "20200808162759"
+      },
+      {
+        "label": "animatoscana",
+        "requestedUrl": "github.com/maxeo/ANIMATOSCANA",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180613045717",
+        "lastCapture": "20180613045717"
+      },
+      {
+        "label": "webframe",
+        "requestedUrl": "github.com/maxeo/WebFrame",
+        "captureCount": 1,
+        "uniqueUrlCount": 1,
+        "firstCapture": "20180612210457",
+        "lastCapture": "20180612210457"
+      },
+      {
+        "label": "tynamic",
+        "requestedUrl": "github.com/maxeo/tynamic",
+        "captureCount": 0,
+        "uniqueUrlCount": 0,
+        "firstCapture": null,
+        "lastCapture": null
+      },
+      {
+        "label": "tynamic-pages",
+        "requestedUrl": "maxeo.github.io/tynamic",
+        "captureCount": 0,
+        "uniqueUrlCount": 0,
+        "firstCapture": null,
+        "lastCapture": null
+      },
+      {
+        "label": "ctop",
+        "requestedUrl": "github.com/maxeo/ctop",
+        "captureCount": 0,
+        "uniqueUrlCount": 0,
+        "firstCapture": null,
+        "lastCapture": null
+      }
+    ],
+    "failedQueries": [
+      {
+        "label": "github-maxeo-pages-broad",
+        "requestedUrl": "github.com/maxeo/*",
+        "error": "TimeoutError: The operation was aborted due to timeout"
+      }
+    ],
+    "namedProjects": {
+      "ANIMATOSCANA": {
+        "rootCaptures": [
+          {
+            "timestamp": "20180613045717",
+            "original": "https://github.com/maxeo/ANIMATOSCANA",
+            "statusCode": "200",
+            "mimeType": "text/html"
+          }
+        ],
+        "relatedCaptureCount": 0,
+        "relatedSample": [],
+        "pagesCaptures": []
+      },
+      "WebFrame": {
+        "rootCaptures": [
+          {
+            "timestamp": "20180612210457",
+            "original": "https://github.com/maxeo/WebFrame",
+            "statusCode": "200",
+            "mimeType": "text/html"
+          }
+        ],
+        "relatedCaptureCount": 0,
+        "relatedSample": [],
+        "pagesCaptures": []
+      },
+      "tynamic": {
+        "rootCaptures": [],
+        "relatedCaptureCount": 0,
+        "relatedSample": [],
+        "pagesCaptures": []
+      },
+      "ctop": {
+        "rootCaptures": [],
+        "relatedCaptureCount": 0,
+        "relatedSample": [],
+        "pagesCaptures": []
+      }
+    }
+  }
+}

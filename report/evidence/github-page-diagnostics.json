@@ -1,0 +1,4423 @@
+{
+  "checkedAt": "2026-11-27T17:33:04.420Z",
+  "date": "2026-11-27",
+  "userAgents": [
+    {
+      "name": "browser",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "googlebot-desktop",
+      "value": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+    },
+    {
+      "name": "googlebot-smartphone",
+      "value": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+    },
+    {
+      "name": "bingbot",
+      "value": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"
+    }
+  ],
+  "profile": {
+    "url": "https://github.com/maxeo",
+    "publicRepositoryCount": 27,
+    "forkCount": 3,
+    "archivedCount": 9
+  },
+  "probedUrls": [
+    "https://github.com/maxeo",
+    "https://github.com/maxeo?tab=repositories",
+    "https://github.com/maxeo/Ava",
+    "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+    "https://github.com/maxeo/autoconvert-tz-gf",
+    "https://github.com/maxeo/ha-vicohome",
+    "https://github.com/maxeo/ctop",
+    "https://github.com/maxeo/3dprint-calendario-avvento",
+    "https://github.com/maxeo/ultima-alba-di-dalmasca",
+    "https://github.com/maxeo/leggio",
+    "https://github.com/maxeo/maxeo",
+    "https://github.com/maxeo/3dprint-supporto-telefono",
+    "https://github.com/maxeo/3dprint-guide",
+    "https://github.com/maxeo/3dprint-organizer-modulare",
+    "https://github.com/maxeo/3dprint-gattolavello",
+    "https://github.com/maxeo/3dprint-sakura",
+    "https://github.com/maxeo/3dprint-supporto-tablet",
+    "https://github.com/maxeo/3dprint-skinkocchiali",
+    "https://github.com/maxeo/3dprint-stand-controller-ps5",
+    "https://github.com/maxeo/3dprint-palline-traforate",
+    "https://github.com/maxeo/WebFrame",
+    "https://github.com/maxeo/jQueryCssDynamic",
+    "https://github.com/maxeo/bootstrap-sass",
+    "https://github.com/maxeo/AnimeforcePremium",
+    "https://github.com/maxeo/faqw",
+    "https://github.com/maxeo/tynamic",
+    "https://github.com/maxeo/timer-alessandro",
+    "https://github.com/maxeo/challenge-airprice",
+    "https://github.com/maxeo/net-deployer",
+    "https://github.com/brownard/Ava",
+    "https://github.com/eqms/ctop",
+    "https://github.com/twbs/bootstrap-sass",
+    "https://github.com/bcicen/ctop",
+    "https://github.com/cli/cli",
+    "https://github.com/sharkdp/bat",
+    "https://github.com/jesseduffield/lazydocker"
+  ],
+  "directiveSummary": {
+    "browser": {
+      "probed": 36,
+      "noindex": 0,
+      "nofollow": 0,
+      "xRobotsTagPresent": 0,
+      "requestErrors": 0
+    },
+    "googlebot-desktop": {
+      "probed": 36,
+      "noindex": 0,
+      "nofollow": 0,
+      "xRobotsTagPresent": 0,
+      "requestErrors": 0
+    },
+    "googlebot-smartphone": {
+      "probed": 36,
+      "noindex": 3,
+      "nofollow": 0,
+      "xRobotsTagPresent": 0,
+      "requestErrors": 0
+    },
+    "bingbot": {
+      "probed": 36,
+      "noindex": 0,
+      "nofollow": 0,
+      "xRobotsTagPresent": 0,
+      "requestErrors": 0
+    }
+  },
+  "statusSummary": {
+    "200": 144
+  },
+  "redirectCount": 0,
+  "results": [
+    {
+      "category": "profile",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo",
+      "finalUrl": "https://github.com/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": "https://github.com/maxeo",
+        "title": "maxeo (Matteo Burbui) · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Overview",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 173980,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo",
+      "finalUrl": "https://github.com/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": "https://github.com/maxeo",
+        "title": "maxeo (Matteo Burbui) · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Overview",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 173980,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo",
+      "finalUrl": "https://github.com/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": "https://github.com/maxeo",
+        "title": "maxeo (Matteo Burbui) · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Overview",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 173980,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo",
+      "finalUrl": "https://github.com/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": "https://github.com/maxeo",
+        "title": "maxeo (Matteo Burbui) · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Overview",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 173980,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo?tab=repositories",
+      "finalUrl": "https://github.com/maxeo?tab=repositories",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "maxeo (Matteo Burbui) / Repositories · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Repositories",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 242605,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo?tab=repositories",
+      "finalUrl": "https://github.com/maxeo?tab=repositories",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "maxeo (Matteo Burbui) / Repositories · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Repositories",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 242613,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo?tab=repositories",
+      "finalUrl": "https://github.com/maxeo?tab=repositories",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "maxeo (Matteo Burbui) / Repositories · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Repositories",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 242613,
+      "error": null
+    },
+    {
+      "category": "profile",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo?tab=repositories",
+      "finalUrl": "https://github.com/maxeo?tab=repositories",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "maxeo (Matteo Burbui) / Repositories · GitHub",
+        "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+        "openGraph": {
+          "title": "maxeo - Repositories",
+          "description": "maxeo has 27 repositories available. Follow their code on GitHub.",
+          "url": "https://github.com/maxeo",
+          "type": "profile"
+        }
+      },
+      "bodyBytes": 242613,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/Ava",
+      "finalUrl": "https://github.com/maxeo/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+        "openGraph": {
+          "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+          "url": "https://github.com/maxeo/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249274,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/Ava",
+      "finalUrl": "https://github.com/maxeo/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+        "openGraph": {
+          "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+          "url": "https://github.com/maxeo/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249274,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/Ava",
+      "finalUrl": "https://github.com/maxeo/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": "noindex, follow",
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+        "openGraph": {
+          "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+          "url": "https://github.com/maxeo/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249325,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/Ava",
+      "finalUrl": "https://github.com/maxeo/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+        "openGraph": {
+          "title": "GitHub - maxeo/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - maxeo/Ava",
+          "url": "https://github.com/maxeo/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249266,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) · GitHub",
+        "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D)",
+          "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 217795,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) · GitHub",
+        "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D)",
+          "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 217795,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) · GitHub",
+        "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D)",
+          "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 217787,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) · GitHub",
+        "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-muro-tablet: Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D)",
+          "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D) - maxeo/3dprint-supporto-muro-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 217795,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "finalUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari · GitHub",
+        "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+        "openGraph": {
+          "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari",
+          "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+          "url": "https://github.com/maxeo/autoconvert-tz-gf",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 203459,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "finalUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari · GitHub",
+        "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+        "openGraph": {
+          "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari",
+          "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+          "url": "https://github.com/maxeo/autoconvert-tz-gf",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 203459,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "finalUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari · GitHub",
+        "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+        "openGraph": {
+          "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari",
+          "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+          "url": "https://github.com/maxeo/autoconvert-tz-gf",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 203459,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "finalUrl": "https://github.com/maxeo/autoconvert-tz-gf",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari · GitHub",
+        "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+        "openGraph": {
+          "title": "GitHub - maxeo/autoconvert-tz-gf: Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari",
+          "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari - maxeo/autoconvert-tz-gf",
+          "url": "https://github.com/maxeo/autoconvert-tz-gf",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 203459,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/ha-vicohome",
+      "finalUrl": "https://github.com/maxeo/ha-vicohome",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card · GitHub",
+        "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+        "openGraph": {
+          "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card",
+          "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+          "url": "https://github.com/maxeo/ha-vicohome",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249835,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/ha-vicohome",
+      "finalUrl": "https://github.com/maxeo/ha-vicohome",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card · GitHub",
+        "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+        "openGraph": {
+          "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card",
+          "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+          "url": "https://github.com/maxeo/ha-vicohome",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249843,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/ha-vicohome",
+      "finalUrl": "https://github.com/maxeo/ha-vicohome",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card · GitHub",
+        "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+        "openGraph": {
+          "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card",
+          "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+          "url": "https://github.com/maxeo/ha-vicohome",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249843,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/ha-vicohome",
+      "finalUrl": "https://github.com/maxeo/ha-vicohome",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card · GitHub",
+        "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+        "openGraph": {
+          "title": "GitHub - maxeo/ha-vicohome: VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card",
+          "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card - maxeo/ha-vicohome",
+          "url": "https://github.com/maxeo/ha-vicohome",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249843,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/ctop",
+      "finalUrl": "https://github.com/maxeo/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+        "openGraph": {
+          "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+          "url": "https://github.com/maxeo/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391243,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/ctop",
+      "finalUrl": "https://github.com/maxeo/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+        "openGraph": {
+          "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+          "url": "https://github.com/maxeo/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391243,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/ctop",
+      "finalUrl": "https://github.com/maxeo/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": "noindex, follow",
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+        "openGraph": {
+          "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+          "url": "https://github.com/maxeo/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391294,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/ctop",
+      "finalUrl": "https://github.com/maxeo/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+        "openGraph": {
+          "title": "GitHub - maxeo/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - maxeo/ctop",
+          "url": "https://github.com/maxeo/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391235,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "finalUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti · GitHub",
+        "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti",
+          "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+          "url": "https://github.com/maxeo/3dprint-calendario-avvento",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 215749,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "finalUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti · GitHub",
+        "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti",
+          "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+          "url": "https://github.com/maxeo/3dprint-calendario-avvento",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 215749,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "finalUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti · GitHub",
+        "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti",
+          "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+          "url": "https://github.com/maxeo/3dprint-calendario-avvento",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 215749,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "finalUrl": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti · GitHub",
+        "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-calendario-avvento: Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti",
+          "description": "Calendario dell&#39;Avvento stampabile: albero di Natale a scivolo con 25 bussolotti - maxeo/3dprint-calendario-avvento",
+          "url": "https://github.com/maxeo/3dprint-calendario-avvento",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 215749,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "finalUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. · GitHub",
+        "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+        "openGraph": {
+          "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale.",
+          "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+          "url": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 248952,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "finalUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. · GitHub",
+        "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+        "openGraph": {
+          "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale.",
+          "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+          "url": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 248960,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "finalUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. · GitHub",
+        "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+        "openGraph": {
+          "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale.",
+          "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+          "url": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 248960,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "finalUrl": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. · GitHub",
+        "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+        "openGraph": {
+          "title": "GitHub - maxeo/ultima-alba-di-dalmasca: L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale.",
+          "description": "L&#39;ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale. - maxeo/ultima-alba-di-dalmasca",
+          "url": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 248960,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/leggio",
+      "finalUrl": "https://github.com/maxeo/leggio",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. · GitHub",
+        "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+        "openGraph": {
+          "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri.",
+          "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+          "url": "https://github.com/maxeo/leggio",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 284515,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/leggio",
+      "finalUrl": "https://github.com/maxeo/leggio",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. · GitHub",
+        "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+        "openGraph": {
+          "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri.",
+          "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+          "url": "https://github.com/maxeo/leggio",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 284515,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/leggio",
+      "finalUrl": "https://github.com/maxeo/leggio",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. · GitHub",
+        "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+        "openGraph": {
+          "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri.",
+          "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+          "url": "https://github.com/maxeo/leggio",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 284515,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/leggio",
+      "finalUrl": "https://github.com/maxeo/leggio",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. · GitHub",
+        "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+        "openGraph": {
+          "title": "GitHub - maxeo/leggio: Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri.",
+          "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu&#39; libri. - maxeo/leggio",
+          "url": "https://github.com/maxeo/leggio",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 284507,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/maxeo",
+      "finalUrl": "https://github.com/maxeo/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo · GitHub",
+        "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo",
+          "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/maxeo",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210925,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/maxeo",
+      "finalUrl": "https://github.com/maxeo/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo · GitHub",
+        "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo",
+          "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/maxeo",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210917,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/maxeo",
+      "finalUrl": "https://github.com/maxeo/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo · GitHub",
+        "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo",
+          "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/maxeo",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210925,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/maxeo",
+      "finalUrl": "https://github.com/maxeo/maxeo",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo · GitHub",
+        "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/maxeo: Profilo GitHub di maxeo",
+          "description": "Profilo GitHub di maxeo. Contribute to maxeo/maxeo development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/maxeo",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210921,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-telefono · GitHub",
+        "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-telefono",
+          "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-supporto-telefono",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 219492,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-telefono · GitHub",
+        "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-telefono",
+          "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-supporto-telefono",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 219492,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-telefono · GitHub",
+        "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-telefono",
+          "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-supporto-telefono",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 219492,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-telefono · GitHub",
+        "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-telefono",
+          "description": "Contribute to maxeo/3dprint-supporto-telefono development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-supporto-telefono",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 219484,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-guide",
+      "finalUrl": "https://github.com/maxeo/3dprint-guide",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) · GitHub",
+        "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages)",
+          "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+          "url": "https://github.com/maxeo/3dprint-guide",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 230365,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-guide",
+      "finalUrl": "https://github.com/maxeo/3dprint-guide",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) · GitHub",
+        "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages)",
+          "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+          "url": "https://github.com/maxeo/3dprint-guide",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 230365,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-guide",
+      "finalUrl": "https://github.com/maxeo/3dprint-guide",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) · GitHub",
+        "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages)",
+          "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+          "url": "https://github.com/maxeo/3dprint-guide",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 230365,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-guide",
+      "finalUrl": "https://github.com/maxeo/3dprint-guide",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) · GitHub",
+        "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-guide: Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages)",
+          "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages) - maxeo/3dprint-guide",
+          "url": "https://github.com/maxeo/3dprint-guide",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 230357,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "finalUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-organizer-modulare · GitHub",
+        "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-organizer-modulare",
+          "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-organizer-modulare",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249309,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "finalUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-organizer-modulare · GitHub",
+        "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-organizer-modulare",
+          "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-organizer-modulare",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249309,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "finalUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-organizer-modulare · GitHub",
+        "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-organizer-modulare",
+          "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-organizer-modulare",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249309,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "finalUrl": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-organizer-modulare · GitHub",
+        "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-organizer-modulare",
+          "description": "Contribute to maxeo/3dprint-organizer-modulare development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-organizer-modulare",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249301,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "finalUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro · GitHub",
+        "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro",
+          "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+          "url": "https://github.com/maxeo/3dprint-gattolavello",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 206298,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "finalUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro · GitHub",
+        "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro",
+          "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+          "url": "https://github.com/maxeo/3dprint-gattolavello",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 206298,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "finalUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro · GitHub",
+        "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro",
+          "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+          "url": "https://github.com/maxeo/3dprint-gattolavello",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 206298,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "finalUrl": "https://github.com/maxeo/3dprint-gattolavello",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro · GitHub",
+        "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-gattolavello: GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro",
+          "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro - maxeo/3dprint-gattolavello",
+          "url": "https://github.com/maxeo/3dprint-gattolavello",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 206290,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-sakura",
+      "finalUrl": "https://github.com/maxeo/3dprint-sakura",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno · GitHub",
+        "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno",
+          "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+          "url": "https://github.com/maxeo/3dprint-sakura",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 199993,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-sakura",
+      "finalUrl": "https://github.com/maxeo/3dprint-sakura",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno · GitHub",
+        "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno",
+          "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+          "url": "https://github.com/maxeo/3dprint-sakura",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 199993,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-sakura",
+      "finalUrl": "https://github.com/maxeo/3dprint-sakura",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno · GitHub",
+        "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno",
+          "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+          "url": "https://github.com/maxeo/3dprint-sakura",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 199985,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-sakura",
+      "finalUrl": "https://github.com/maxeo/3dprint-sakura",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno · GitHub",
+        "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-sakura: Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno",
+          "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno - maxeo/3dprint-sakura",
+          "url": "https://github.com/maxeo/3dprint-sakura",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 199993,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro · GitHub",
+        "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro",
+          "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 213259,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro · GitHub",
+        "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro",
+          "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 213259,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro · GitHub",
+        "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro",
+          "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 213259,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "finalUrl": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro · GitHub",
+        "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-supporto-tablet: Supporto per tablet stampato in 3D, diviso in pezzi a incastro",
+          "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro - maxeo/3dprint-supporto-tablet",
+          "url": "https://github.com/maxeo/3dprint-supporto-tablet",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 213259,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "finalUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 · GitHub",
+        "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14",
+          "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+          "url": "https://github.com/maxeo/3dprint-skinkocchiali",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210153,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "finalUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 · GitHub",
+        "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14",
+          "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+          "url": "https://github.com/maxeo/3dprint-skinkocchiali",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210161,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "finalUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 · GitHub",
+        "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14",
+          "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+          "url": "https://github.com/maxeo/3dprint-skinkocchiali",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210161,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "finalUrl": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 · GitHub",
+        "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-skinkocchiali: SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14",
+          "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14 - maxeo/3dprint-skinkocchiali",
+          "url": "https://github.com/maxeo/3dprint-skinkocchiali",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 210161,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "finalUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-stand-controller-ps5 · GitHub",
+        "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-stand-controller-ps5",
+          "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208642,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "finalUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-stand-controller-ps5 · GitHub",
+        "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-stand-controller-ps5",
+          "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208642,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "finalUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-stand-controller-ps5 · GitHub",
+        "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-stand-controller-ps5",
+          "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208642,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "finalUrl": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-stand-controller-ps5 · GitHub",
+        "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-stand-controller-ps5",
+          "description": "Contribute to maxeo/3dprint-stand-controller-ps5 development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208634,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "finalUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-palline-traforate · GitHub",
+        "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-palline-traforate",
+          "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-palline-traforate",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208373,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "finalUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-palline-traforate · GitHub",
+        "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-palline-traforate",
+          "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-palline-traforate",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208373,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "finalUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-palline-traforate · GitHub",
+        "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-palline-traforate",
+          "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-palline-traforate",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208373,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "finalUrl": "https://github.com/maxeo/3dprint-palline-traforate",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/3dprint-palline-traforate · GitHub",
+        "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/3dprint-palline-traforate",
+          "description": "Contribute to maxeo/3dprint-palline-traforate development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/3dprint-palline-traforate",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 208365,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/WebFrame",
+      "finalUrl": "https://github.com/maxeo/WebFrame",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it · GitHub",
+        "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+        "openGraph": {
+          "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it",
+          "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+          "url": "https://github.com/maxeo/WebFrame",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 222991,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/WebFrame",
+      "finalUrl": "https://github.com/maxeo/WebFrame",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it · GitHub",
+        "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+        "openGraph": {
+          "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it",
+          "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+          "url": "https://github.com/maxeo/WebFrame",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 222999,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/WebFrame",
+      "finalUrl": "https://github.com/maxeo/WebFrame",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it · GitHub",
+        "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+        "openGraph": {
+          "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it",
+          "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+          "url": "https://github.com/maxeo/WebFrame",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 222999,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/WebFrame",
+      "finalUrl": "https://github.com/maxeo/WebFrame",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it · GitHub",
+        "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+        "openGraph": {
+          "title": "GitHub - maxeo/WebFrame: Framework PHP MVC personale con cui era realizzato il sito maxeo.it",
+          "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it - maxeo/WebFrame",
+          "url": "https://github.com/maxeo/WebFrame",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 222999,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "finalUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico · GitHub",
+        "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico",
+          "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+          "url": "https://github.com/maxeo/jQueryCssDynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 223809,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "finalUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico · GitHub",
+        "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico",
+          "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+          "url": "https://github.com/maxeo/jQueryCssDynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 223809,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "finalUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico · GitHub",
+        "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico",
+          "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+          "url": "https://github.com/maxeo/jQueryCssDynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 223809,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "finalUrl": "https://github.com/maxeo/jQueryCssDynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico · GitHub",
+        "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/jQueryCssDynamic: Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico",
+          "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico - maxeo/jQueryCssDynamic",
+          "url": "https://github.com/maxeo/jQueryCssDynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 223809,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/bootstrap-sass",
+      "finalUrl": "https://github.com/maxeo/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 356524,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/bootstrap-sass",
+      "finalUrl": "https://github.com/maxeo/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 356532,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/bootstrap-sass",
+      "finalUrl": "https://github.com/maxeo/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": "noindex, follow",
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 356583,
+      "error": null
+    },
+    {
+      "category": "repository-fork",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/bootstrap-sass",
+      "finalUrl": "https://github.com/maxeo/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to maxeo/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 356532,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "finalUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate · GitHub",
+        "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+        "openGraph": {
+          "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate",
+          "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+          "url": "https://github.com/maxeo/AnimeforcePremium",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 266003,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "finalUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate · GitHub",
+        "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+        "openGraph": {
+          "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate",
+          "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+          "url": "https://github.com/maxeo/AnimeforcePremium",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 266003,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "finalUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate · GitHub",
+        "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+        "openGraph": {
+          "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate",
+          "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+          "url": "https://github.com/maxeo/AnimeforcePremium",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 265995,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "finalUrl": "https://github.com/maxeo/AnimeforcePremium",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate · GitHub",
+        "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+        "openGraph": {
+          "title": "GitHub - maxeo/AnimeforcePremium: Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate",
+          "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate - maxeo/AnimeforcePremium",
+          "url": "https://github.com/maxeo/AnimeforcePremium",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 266003,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/faqw",
+      "finalUrl": "https://github.com/maxeo/faqw",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker · GitHub",
+        "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+        "openGraph": {
+          "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker",
+          "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+          "url": "https://github.com/maxeo/faqw",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 191760,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/faqw",
+      "finalUrl": "https://github.com/maxeo/faqw",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker · GitHub",
+        "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+        "openGraph": {
+          "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker",
+          "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+          "url": "https://github.com/maxeo/faqw",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 191768,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/faqw",
+      "finalUrl": "https://github.com/maxeo/faqw",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker · GitHub",
+        "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+        "openGraph": {
+          "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker",
+          "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+          "url": "https://github.com/maxeo/faqw",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 191764,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/faqw",
+      "finalUrl": "https://github.com/maxeo/faqw",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker · GitHub",
+        "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+        "openGraph": {
+          "title": "GitHub - maxeo/faqw: Applicazione Symfony per la gestione di FAQ con ambiente Docker",
+          "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker - maxeo/faqw",
+          "url": "https://github.com/maxeo/faqw",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 191768,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/tynamic",
+      "finalUrl": "https://github.com/maxeo/tynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali · GitHub",
+        "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali",
+          "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+          "url": "https://github.com/maxeo/tynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 278313,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/tynamic",
+      "finalUrl": "https://github.com/maxeo/tynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali · GitHub",
+        "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali",
+          "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+          "url": "https://github.com/maxeo/tynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 278313,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/tynamic",
+      "finalUrl": "https://github.com/maxeo/tynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali · GitHub",
+        "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali",
+          "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+          "url": "https://github.com/maxeo/tynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 278313,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/tynamic",
+      "finalUrl": "https://github.com/maxeo/tynamic",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali · GitHub",
+        "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+        "openGraph": {
+          "title": "GitHub - maxeo/tynamic: Libreria JavaScript per il rendering dinamico di tabelle virtuali",
+          "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali - maxeo/tynamic",
+          "url": "https://github.com/maxeo/tynamic",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 278305,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/timer-alessandro",
+      "finalUrl": "https://github.com/maxeo/timer-alessandro",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome · GitHub",
+        "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+        "openGraph": {
+          "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome",
+          "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+          "url": "https://github.com/maxeo/timer-alessandro",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 207227,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/timer-alessandro",
+      "finalUrl": "https://github.com/maxeo/timer-alessandro",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome · GitHub",
+        "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+        "openGraph": {
+          "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome",
+          "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+          "url": "https://github.com/maxeo/timer-alessandro",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 207227,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/timer-alessandro",
+      "finalUrl": "https://github.com/maxeo/timer-alessandro",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome · GitHub",
+        "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+        "openGraph": {
+          "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome",
+          "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+          "url": "https://github.com/maxeo/timer-alessandro",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 207227,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/timer-alessandro",
+      "finalUrl": "https://github.com/maxeo/timer-alessandro",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome · GitHub",
+        "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+        "openGraph": {
+          "title": "GitHub - maxeo/timer-alessandro: Timer web distribuito anche come estensione Chrome",
+          "description": "Timer web distribuito anche come estensione Chrome - maxeo/timer-alessandro",
+          "url": "https://github.com/maxeo/timer-alessandro",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 207219,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/challenge-airprice",
+      "finalUrl": "https://github.com/maxeo/challenge-airprice",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker · GitHub",
+        "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+        "openGraph": {
+          "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker",
+          "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+          "url": "https://github.com/maxeo/challenge-airprice",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 205715,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/challenge-airprice",
+      "finalUrl": "https://github.com/maxeo/challenge-airprice",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker · GitHub",
+        "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+        "openGraph": {
+          "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker",
+          "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+          "url": "https://github.com/maxeo/challenge-airprice",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 205715,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/challenge-airprice",
+      "finalUrl": "https://github.com/maxeo/challenge-airprice",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker · GitHub",
+        "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+        "openGraph": {
+          "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker",
+          "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+          "url": "https://github.com/maxeo/challenge-airprice",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 205715,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/challenge-airprice",
+      "finalUrl": "https://github.com/maxeo/challenge-airprice",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker · GitHub",
+        "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+        "openGraph": {
+          "title": "GitHub - maxeo/challenge-airprice: Challenge Airprice: API PHP con frontend Vue e ambiente Docker",
+          "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker - maxeo/challenge-airprice",
+          "url": "https://github.com/maxeo/challenge-airprice",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 205715,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/maxeo/net-deployer",
+      "finalUrl": "https://github.com/maxeo/net-deployer",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy · GitHub",
+        "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy",
+          "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/net-deployer",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 190355,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/maxeo/net-deployer",
+      "finalUrl": "https://github.com/maxeo/net-deployer",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy · GitHub",
+        "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy",
+          "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/net-deployer",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 190363,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/maxeo/net-deployer",
+      "finalUrl": "https://github.com/maxeo/net-deployer",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy · GitHub",
+        "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy",
+          "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/net-deployer",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 190363,
+      "error": null
+    },
+    {
+      "category": "repository",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/maxeo/net-deployer",
+      "finalUrl": "https://github.com/maxeo/net-deployer",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy · GitHub",
+        "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - maxeo/net-deployer: small and simple tool to deploy",
+          "description": "small and simple tool to deploy . Contribute to maxeo/net-deployer development by creating an account on GitHub.",
+          "url": "https://github.com/maxeo/net-deployer",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 190363,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/brownard/Ava",
+      "finalUrl": "https://github.com/brownard/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+        "openGraph": {
+          "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+          "url": "https://github.com/brownard/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249798,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/brownard/Ava",
+      "finalUrl": "https://github.com/brownard/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+        "openGraph": {
+          "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+          "url": "https://github.com/brownard/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249798,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/brownard/Ava",
+      "finalUrl": "https://github.com/brownard/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+        "openGraph": {
+          "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+          "url": "https://github.com/brownard/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249798,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/brownard/Ava",
+      "finalUrl": "https://github.com/brownard/Ava",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol · GitHub",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+        "openGraph": {
+          "title": "GitHub - brownard/Ava: An Android voice assistant for Home Assistant using the ESPHome protocol",
+          "description": "An Android voice assistant for Home Assistant using the ESPHome protocol - brownard/Ava",
+          "url": "https://github.com/brownard/Ava",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 249790,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/eqms/ctop",
+      "finalUrl": "https://github.com/eqms/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+        "openGraph": {
+          "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+          "url": "https://github.com/eqms/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 403201,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/eqms/ctop",
+      "finalUrl": "https://github.com/eqms/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+        "openGraph": {
+          "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+          "url": "https://github.com/eqms/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 403201,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/eqms/ctop",
+      "finalUrl": "https://github.com/eqms/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+        "openGraph": {
+          "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+          "url": "https://github.com/eqms/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 403201,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/eqms/ctop",
+      "finalUrl": "https://github.com/eqms/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. · GitHub",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+        "openGraph": {
+          "title": "GitHub - eqms/ctop: Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+          "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds. - eqms/ctop",
+          "url": "https://github.com/eqms/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 403201,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/twbs/bootstrap-sass",
+      "finalUrl": "https://github.com/twbs/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/twbs/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 355657,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/twbs/bootstrap-sass",
+      "finalUrl": "https://github.com/twbs/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/twbs/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 355665,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/twbs/bootstrap-sass",
+      "finalUrl": "https://github.com/twbs/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/twbs/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 355665,
+      "error": null
+    },
+    {
+      "category": "upstream",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/twbs/bootstrap-sass",
+      "finalUrl": "https://github.com/twbs/bootstrap-sass",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3. · GitHub",
+        "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - twbs/bootstrap-sass: Official Sass port of Bootstrap 2 and 3.",
+          "description": "Official Sass port of Bootstrap 2 and 3. Contribute to twbs/bootstrap-sass development by creating an account on GitHub.",
+          "url": "https://github.com/twbs/bootstrap-sass",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 355665,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/bcicen/ctop",
+      "finalUrl": "https://github.com/bcicen/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - bcicen/ctop: Top-like interface for container metrics · GitHub",
+        "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - bcicen/ctop: Top-like interface for container metrics",
+          "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+          "url": "https://github.com/bcicen/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 291440,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/bcicen/ctop",
+      "finalUrl": "https://github.com/bcicen/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - bcicen/ctop: Top-like interface for container metrics · GitHub",
+        "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - bcicen/ctop: Top-like interface for container metrics",
+          "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+          "url": "https://github.com/bcicen/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 291440,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/bcicen/ctop",
+      "finalUrl": "https://github.com/bcicen/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - bcicen/ctop: Top-like interface for container metrics · GitHub",
+        "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - bcicen/ctop: Top-like interface for container metrics",
+          "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+          "url": "https://github.com/bcicen/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 291424,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/bcicen/ctop",
+      "finalUrl": "https://github.com/bcicen/ctop",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - bcicen/ctop: Top-like interface for container metrics · GitHub",
+        "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - bcicen/ctop: Top-like interface for container metrics",
+          "description": "Top-like interface for container metrics. Contribute to bcicen/ctop development by creating an account on GitHub.",
+          "url": "https://github.com/bcicen/ctop",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 291440,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/cli/cli",
+      "finalUrl": "https://github.com/cli/cli",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - cli/cli: GitHub’s official command line tool · GitHub",
+        "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - cli/cli: GitHub’s official command line tool",
+          "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+          "url": "https://github.com/cli/cli",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 316257,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/cli/cli",
+      "finalUrl": "https://github.com/cli/cli",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - cli/cli: GitHub’s official command line tool · GitHub",
+        "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - cli/cli: GitHub’s official command line tool",
+          "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+          "url": "https://github.com/cli/cli",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 316257,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/cli/cli",
+      "finalUrl": "https://github.com/cli/cli",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - cli/cli: GitHub’s official command line tool · GitHub",
+        "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - cli/cli: GitHub’s official command line tool",
+          "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+          "url": "https://github.com/cli/cli",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 316257,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/cli/cli",
+      "finalUrl": "https://github.com/cli/cli",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - cli/cli: GitHub’s official command line tool · GitHub",
+        "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - cli/cli: GitHub’s official command line tool",
+          "description": "GitHub’s official command line tool. Contribute to cli/cli development by creating an account on GitHub.",
+          "url": "https://github.com/cli/cli",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 316257,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/sharkdp/bat",
+      "finalUrl": "https://github.com/sharkdp/bat",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
+        "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - sharkdp/bat: A cat(1) clone with wings.",
+          "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+          "url": "https://github.com/sharkdp/bat",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 562706,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/sharkdp/bat",
+      "finalUrl": "https://github.com/sharkdp/bat",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
+        "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - sharkdp/bat: A cat(1) clone with wings.",
+          "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+          "url": "https://github.com/sharkdp/bat",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 562714,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/sharkdp/bat",
+      "finalUrl": "https://github.com/sharkdp/bat",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
+        "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - sharkdp/bat: A cat(1) clone with wings.",
+          "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+          "url": "https://github.com/sharkdp/bat",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 562714,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/sharkdp/bat",
+      "finalUrl": "https://github.com/sharkdp/bat",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
+        "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - sharkdp/bat: A cat(1) clone with wings.",
+          "description": "A cat(1) clone with wings. Contribute to sharkdp/bat development by creating an account on GitHub.",
+          "url": "https://github.com/sharkdp/bat",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 562714,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "browser",
+      "requestedUrl": "https://github.com/jesseduffield/lazydocker",
+      "finalUrl": "https://github.com/jesseduffield/lazydocker",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker · GitHub",
+        "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker",
+          "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+          "url": "https://github.com/jesseduffield/lazydocker",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391482,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-desktop",
+      "requestedUrl": "https://github.com/jesseduffield/lazydocker",
+      "finalUrl": "https://github.com/jesseduffield/lazydocker",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker · GitHub",
+        "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker",
+          "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+          "url": "https://github.com/jesseduffield/lazydocker",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391482,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "googlebot-smartphone",
+      "requestedUrl": "https://github.com/jesseduffield/lazydocker",
+      "finalUrl": "https://github.com/jesseduffield/lazydocker",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker · GitHub",
+        "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker",
+          "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+          "url": "https://github.com/jesseduffield/lazydocker",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391482,
+      "error": null
+    },
+    {
+      "category": "comparable",
+      "userAgent": "bingbot",
+      "requestedUrl": "https://github.com/jesseduffield/lazydocker",
+      "finalUrl": "https://github.com/jesseduffield/lazydocker",
+      "status": 200,
+      "redirects": [],
+      "headers": {
+        "xRobotsTag": null,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "cacheControl": "max-age=0, private, must-revalidate"
+      },
+      "metadata": {
+        "robots": null,
+        "googlebot": null,
+        "bingbot": null,
+        "canonical": null,
+        "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker · GitHub",
+        "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+        "openGraph": {
+          "title": "GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker",
+          "description": "The lazier way to manage everything docker. Contribute to jesseduffield/lazydocker development by creating an account on GitHub.",
+          "url": "https://github.com/jesseduffield/lazydocker",
+          "type": "object"
+        }
+      },
+      "bodyBytes": 391474,
+      "error": null
+    }
+  ],
+  "caveat": "These checks use spoofed User-Agent strings from this machine, not verified Googlebot or Bingbot network addresses. They do not prove actual search-engine indexing."
+}

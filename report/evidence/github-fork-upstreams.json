@@ -1,0 +1,48 @@
+{
+  "fetchedAt": "2026-11-27T17:32:52.079Z",
+  "source": "Public GitHub REST API repository details",
+  "forks": [
+    {
+      "full_name": "maxeo/Ava",
+      "fork": true,
+      "archived": false,
+      "parent": {
+        "full_name": "brownard/Ava",
+        "html_url": "https://github.com/brownard/Ava"
+      },
+      "source": {
+        "full_name": "brownard/Ava",
+        "html_url": "https://github.com/brownard/Ava"
+      },
+      "error": null
+    },
+    {
+      "full_name": "maxeo/ctop",
+      "fork": true,
+      "archived": false,
+      "parent": {
+        "full_name": "eqms/ctop",
+        "html_url": "https://github.com/eqms/ctop"
+      },
+      "source": {
+        "full_name": "eqms/ctop",
+        "html_url": "https://github.com/eqms/ctop"
+      },
+      "error": null
+    },
+    {
+      "full_name": "maxeo/bootstrap-sass",
+      "fork": true,
+      "archived": true,
+      "parent": {
+        "full_name": "twbs/bootstrap-sass",
+        "html_url": "https://github.com/twbs/bootstrap-sass"
+      },
+      "source": {
+        "full_name": "twbs/bootstrap-sass",
+        "html_url": "https://github.com/twbs/bootstrap-sass"
+      },
+      "error": null
+    }
+  ]
+}

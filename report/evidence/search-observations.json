@@ -1,0 +1,137 @@
+{
+  "observedAt": "2026-11-27",
+  "scope": "Search observations available during diagnosis",
+  "userReported": [
+    {
+      "engine": "Google",
+      "query": "site:github.com/maxeo",
+      "observation": "No profile or repository result"
+    },
+    {
+      "engine": "Google",
+      "query": "site:github.com/maxeo/ctop",
+      "observation": "No repository result"
+    },
+    {
+      "engine": "Google",
+      "query": "\"maxeo\" github",
+      "observation": "No profile or repository result"
+    },
+    {
+      "engine": "Google",
+      "query": "\"maxeo/ctop\"",
+      "observation": "No repository result"
+    },
+    {
+      "engine": "Bing",
+      "query": "maxeo github",
+      "observation": "Profile appears among the top results"
+    }
+  ],
+  "independentChecks": [
+    {
+      "method": "Web search tool query",
+      "query": "site:github.com/maxeo",
+      "outcome": "Search tool returned an error; this is not evidence that Google returned zero results"
+    },
+    {
+      "method": "Web search tool query",
+      "query": "site:github.com/maxeo/ctop",
+      "outcome": "Search tool returned an error; this is not evidence that Google returned zero results"
+    },
+    {
+      "method": "Web search tool query",
+      "query": "\"maxeo/ctop\" GitHub",
+      "outcome": "Returned the upstream project https://github.com/bcicen/ctop, but no direct maxeo/ctop result"
+    },
+    {
+      "method": "Web search tool query",
+      "query": "small GitHub repository GitHub user personal projects indexed Google site:github.com",
+      "outcome": "Returned GitHub Community discussions 197474 and 156489 and other GitHub pages; the tool does not expose a Google-specific SERP or prove Google index state"
+    }
+  ],
+  "directSearchRequests": [
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected page title, h2/h3 result headings, target links, and response markers",
+      "httpStatus": 200,
+      "pageTitle": "Google Search",
+      "parsedResultHeadings": 0,
+      "parsedTargetLinks": 0,
+      "responseMarker": "SG_REL",
+      "conclusion": "Inconclusive: no result cards were extractable from the returned HTML; this is not evidence that Google returned zero results"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/maxeo/ctop",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected page title, h2/h3 result headings, target links, and response markers",
+      "httpStatus": 200,
+      "pageTitle": "Google Search",
+      "parsedResultHeadings": 0,
+      "parsedTargetLinks": 0,
+      "responseMarker": "SG_REL",
+      "conclusion": "Inconclusive: no result cards were extractable from the returned HTML; this is not evidence that Google returned zero results"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo\" github",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected page title, h2/h3 result headings, target links, and response markers",
+      "httpStatus": 200,
+      "pageTitle": "Google Search",
+      "parsedResultHeadings": 0,
+      "parsedTargetLinks": 0,
+      "responseMarker": "SG_REL",
+      "conclusion": "Inconclusive: no result cards were extractable from the returned HTML; this is not evidence that Google returned zero results"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "\"maxeo/ctop\"",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected page title, h2/h3 result headings, target links, and response markers",
+      "httpStatus": 200,
+      "pageTitle": "Google Search",
+      "parsedResultHeadings": 0,
+      "parsedTargetLinks": 0,
+      "responseMarker": "SG_REL",
+      "conclusion": "Inconclusive: no result cards were extractable from the returned HTML; this is not evidence that Google returned zero results"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Google",
+      "query": "site:github.com/sharkdp/bat",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected page title, h2/h3 result headings, target links, and response markers",
+      "httpStatus": 200,
+      "pageTitle": "Google Search",
+      "parsedResultHeadings": 0,
+      "parsedTargetLinks": 0,
+      "responseMarker": "SG_REL",
+      "conclusion": "Inconclusive: this environment did not expose a Google result card for the comparator"
+    },
+    {
+      "observedAt": "2026-11-27",
+      "engine": "Bing",
+      "query": "maxeo github",
+      "method": "Single HTTP request via PowerShell Invoke-WebRequest with a Chrome User-Agent; inspected h2/h3 result headings",
+      "httpStatus": 200,
+      "parsedResultHeadings": 5,
+      "resultHeadings": [
+        "GitHub - maxeo/maxeo: Profilo GitHub di maxeo · GitHub",
+        "maxeo (Matteo Burbui) · GitHub",
+        "MaxAEO · GitHub",
+        "Maxeo-GS · GitHub",
+        "Maxeo-GS / Repositories · GitHub"
+      ],
+      "conclusion": "The first two extracted Bing result headings are the profile README repository and the profile; this corroborates discoverability in this sampled response but does not measure stable ranking"
+    }
+  ],
+  "limitations": [
+    "No Google or Bing Search Console property exists for github.com/maxeo because the account does not control github.com.",
+    "A web-search-tool result is not treated as an exact Google or Bing results page.",
+    "The Google direct requests returned an HTML page titled Google Search, but the environment could not extract result cards; query results remain inconclusive and should be checked in a normal browser.",
+    "Manual Google and Bing checks should be repeated and logged with the browser, region, and date when available."
+  ]
+}

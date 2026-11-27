@@ -1,0 +1,579 @@
+{
+  "checkedAt": "2026-11-27T18:28:38.909Z",
+  "caveat": "User-Agent simulati da un IP non appartenente ai motori di ricerca: GitHub potrebbe rispondere diversamente ai crawler reali.",
+  "userAgents": {
+    "chrome-desktop": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "chrome-android": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+    "safari-iphone": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+    "googlebot-desktop": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+    "googlebot-smartphone": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+    "bingbot-desktop": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+    "bingbot-mobile": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"
+  },
+  "rows": [
+    {
+      "url": "https://github.com/maxeo",
+      "kind": "profilo",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/maxeo/ctop",
+      "kind": "fork maxeo",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/maxeo/Ava",
+      "kind": "fork maxeo",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/maxeo/bootstrap-sass",
+      "kind": "fork maxeo (archiviato)",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/maxeo/ha-vicohome",
+      "kind": "originale maxeo",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/maxeo/WebFrame",
+      "kind": "originale maxeo (archiviato)",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/eqms/ctop",
+      "kind": "upstream diretto di maxeo/ctop",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/bcicen/ctop",
+      "kind": "progetto ctop originario",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "bingbot-mobile": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        }
+      }
+    },
+    {
+      "url": "https://github.com/brownard/Ava",
+      "kind": "upstream di maxeo/Ava",
+      "results": {
+        "chrome-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "chrome-android": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "safari-iphone": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-desktop": {
+          "status": 504,
+          "robotsMeta": null,
+          "xRobotsTag": null
+        },
+        "googlebot-smartphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-mobile": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        }
+      }
+    },
+    {
+      "url": "https://github.com/dart-league/bootstrap_sass",
+      "kind": "fork di terzi di twbs/bootstrap-sass (9 stelle)",
+      "results": {
+        "chrome-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "chrome-android": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "safari-iphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-smartphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-mobile": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        }
+      }
+    },
+    {
+      "url": "https://github.com/ixley/bootstrap-sass",
+      "kind": "fork di terzi di twbs/bootstrap-sass (9 stelle)",
+      "results": {
+        "chrome-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "chrome-android": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "safari-iphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-smartphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-mobile": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        }
+      }
+    },
+    {
+      "url": "https://github.com/LordOverlord/ctop",
+      "kind": "fork di terzi di bcicen/ctop (26 stelle)",
+      "results": {
+        "chrome-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "chrome-android": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "safari-iphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-smartphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-mobile": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        }
+      }
+    },
+    {
+      "url": "https://github.com/luzucheng59/ctop",
+      "kind": "fork di terzi di bcicen/ctop (1 stelle)",
+      "results": {
+        "chrome-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "chrome-android": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "safari-iphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "googlebot-smartphone": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-desktop": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        },
+        "bingbot-mobile": {
+          "status": null,
+          "robotsMeta": null,
+          "xRobotsTag": null,
+          "error": "TypeError: fetch failed"
+        }
+      }
+    }
+  ]
+}

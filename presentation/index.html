@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Il profilo invisibile — indagine sull'indicizzazione di github.com/maxeo</title>
+<style>:root {
+  color-scheme: dark;
+  --bg: #07080d;
+  --ink: #f2f3f7;
+  --muted: #a0a7ba;
+  --line: rgba(255, 255, 255, .11);
+  --card: rgba(16, 19, 28, .7);
+  --lime: #b6f36b;
+  --violet: #b8a5ff;
+  --cyan: #75e1d1;
+  --rose: #ff8fb1;
+  --amber: #ffd27a;
+  --red: #ff6b6b;
+  --sans: Inter, "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+code, kbd, pre { font-family: var(--mono); }
+code { padding: .08em .38em; border: 1px solid var(--line); border-radius: 6px; background: rgba(255, 255, 255, .06); font-size: .86em; }
+kbd { padding: .1em .5em; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; font-size: .85em; }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+/* Sfondo */
+#bg { position: fixed; inset: 0; z-index: 0; width: 100%; height: 100%; }
+body.no-gl #bg { display: none; }
+body.no-gl::before { position: fixed; inset: -25%; z-index: 0; background: radial-gradient(40% 45% at 28% 30%, rgba(120, 190, 70, .22), transparent 70%), radial-gradient(45% 50% at 74% 68%, rgba(120, 100, 255, .24), transparent 70%); content: ""; animation: drift 26s ease-in-out infinite alternate; }
+.grain { position: fixed; inset: 0; z-index: 2; opacity: .07; pointer-events: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; }
+@keyframes drift { to { transform: translate(6%, -5%) rotate(8deg) scale(1.1); } }
+
+/* Slide */
+.deck { position: fixed; inset: 0; z-index: 1; touch-action: pan-y; view-transition-name: deck; }
+.slide { position: absolute; inset: 0; display: grid; align-content: safe center; padding: clamp(24px, 5vh, 64px) clamp(18px, 6vw, 96px) clamp(72px, 10.5vh, 100px); overflow: hidden auto; opacity: 0; visibility: hidden; transform: translateX(calc(var(--dir, 1) * 7%)) scale(.985); transition: opacity .55s var(--ease), transform .7s var(--ease), visibility 0s .7s; }
+.slide.is-active { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+html.vt .slide { transition: none; }
+.wrap { position: relative; width: min(1160px, 100%); margin: 0 auto; }
+.wrap.center { text-align: center; }
+.wrap.split { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(20px, 4vw, 56px); }
+.stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.rise { opacity: 0; }
+.slide.is-active .rise { animation: rise .85s var(--ease) both; animation-delay: calc(var(--i, 0) * 85ms + 160ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+
+/* Tipografia */
+.kicker { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; color: var(--muted); font: 600 clamp(10px, 1.1vw, 12px)/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.center .kicker { justify-content: center; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 16px var(--lime); animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .35; transform: scale(.7); } }
+h1, h2, h3, p { margin: 0; }
+.mega { font-size: clamp(52px, 11.5vw, 156px); font-weight: 800; letter-spacing: -.075em; line-height: .88; }
+.mega.small { font-size: clamp(42px, 8.6vw, 112px); }
+.ghost { color: transparent; -webkit-text-stroke: 1.5px rgba(242, 243, 247, .42); }
+.grad { background: linear-gradient(100deg, var(--lime) 5%, var(--cyan) 50%, var(--violet) 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 7s ease-in-out infinite alternate; }
+@keyframes sheen { to { background-position: 100% 0; } }
+h2 { max-width: 22ch; font-size: clamp(28px, min(4.4vw, 7vh), 56px); font-weight: 760; letter-spacing: -.055em; line-height: 1.02; }
+.pt { color: var(--lime); }
+.lede { max-width: 62ch; margin: clamp(18px, 3vh, 30px) auto 0; color: var(--muted); font-size: clamp(15px, 1.75vw, 21px); line-height: 1.55; }
+.lede b { color: var(--ink); }
+.hint { margin-top: clamp(20px, 4vh, 40px); color: var(--muted); font-size: clamp(11px, 1.1vw, 13px); }
+.note { max-width: 96ch; margin-top: clamp(14px, 2.4vh, 22px); padding-left: 14px; border-left: 2px solid var(--lime); color: var(--muted); font-size: clamp(12px, 1.25vw, 15px); line-height: 1.55; }
+.tag { display: inline-flex; padding: 3px 9px; border: 1px solid currentColor; border-radius: 99px; font: 700 10px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.tag.v { color: var(--lime); background: rgba(182, 243, 107, .08); }
+.tag.h { color: var(--amber); background: rgba(255, 210, 122, .08); }
+.tag.r { color: var(--violet); background: rgba(184, 165, 255, .08); }
+.c-lime { color: var(--lime); } .c-rose { color: var(--rose); } .c-violet { color: var(--violet); } .c-amber { color: var(--amber); } .c-red { color: var(--red); }
+em { font-style: normal; font-weight: 700; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; padding: 0; color: var(--muted); font-size: clamp(11px, 1.1vw, 13px); list-style: none; }
+.legend.col { flex-direction: column; margin-top: 22px; font-size: clamp(13px, 1.3vw, 16px); }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.legend b { color: var(--ink); }
+.sw { width: 11px; height: 11px; flex: none; border-radius: 3px; background: var(--lime); }
+.sw-archived { background: #7f86a3; } .sw-fork { background: var(--rose); } .sw-wb { background: var(--amber); transform: rotate(45deg) scale(.8); } .sw-ok { background: rgba(182, 243, 107, .55); } .sw-bad { background: var(--red); }
+
+/* Pannelli comuni */
+.panel, .stat, .check, .anom, .term, .cause, .info, .mock, .sim, .vs-row, .road li { border: 1px solid var(--line); border-radius: 16px; background: var(--card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+
+/* 01 sintomo */
+.searchbar { display: flex; align-items: center; gap: 12px; max-width: 620px; min-height: 50px; margin-top: clamp(14px, 2.6vh, 24px); padding: 0 20px; border: 1px solid var(--line); border-radius: 99px; background: rgba(255, 255, 255, .06); font: 500 clamp(13px, 1.5vw, 17px) var(--mono); }
+.mag { color: var(--muted); font-size: 22px; }
+.caret { width: 2px; height: 1.2em; background: var(--lime); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: clamp(12px, 2.2vh, 20px); }
+.panel { display: flex; flex-direction: column; gap: 10px; padding: clamp(14px, 2vw, 22px); }
+.panel header { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.eng { font-size: clamp(17px, 2vw, 24px); letter-spacing: -.03em; }
+.eng-g { color: #8ab4ff; } .eng-b { color: var(--cyan); }
+.serp { display: grid; gap: 8px; }
+.serp-empty i { display: block; height: 12px; border-radius: 6px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .07) 0 8px, transparent 8px 14px); opacity: .7; }
+.serp-empty i:nth-child(2) { width: 72%; } .serp-empty i:nth-child(3) { width: 46%; }
+.hit { padding: 9px 12px; border-left: 2px solid var(--cyan); border-radius: 0 10px 10px 0; background: rgba(117, 225, 209, .07); }
+.hit small { display: block; color: var(--muted); font: 11px var(--mono); }
+.hit b { font-size: clamp(13px, 1.4vw, 16px); }
+.panel-main { font-size: clamp(14px, 1.6vw, 19px); font-weight: 650; }
+.panel-foot { margin-top: auto; color: var(--muted); font-size: clamp(11px, 1.1vw, 13px); }
+
+/* 02 numeri */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: clamp(14px, 2.4vh, 26px); }
+.stat { display: flex; flex-direction: column; gap: 4px; padding: clamp(10px, 1.5vw, 18px); }
+.stat.wide { grid-column: span 2; }
+.stat b { font-size: clamp(28px, min(5vw, 7.2vh), 64px); font-weight: 800; letter-spacing: -.06em; line-height: 1; font-variant-numeric: tabular-nums; }
+.stat b em { color: var(--muted); font-size: .5em; font-weight: 600; }
+.stat > span { color: var(--muted); font-size: clamp(11px, 1.15vw, 14px); }
+.meter { display: block; height: 6px; margin-top: 8px; overflow: hidden; border-radius: 99px; background: rgba(255, 255, 255, .09); }
+.meter i { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--lime), var(--cyan)); transition: width 1.4s var(--ease) .5s; }
+.slide.is-active .meter i { width: var(--w, 0%); }
+
+/* 03 timeline */
+.timeline { margin-top: clamp(8px, 2vh, 18px); overflow-x: auto; }
+.timeline svg { display: block; width: 100%; min-width: 640px; height: auto; max-height: 52vh; }
+.tl-axis { stroke: rgba(255, 255, 255, .28); stroke-width: 1.5; stroke-dasharray: 1150; stroke-dashoffset: 1150; }
+.slide.is-active .tl-axis { animation: draw 1.4s var(--ease) .3s forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.tl-year { fill: var(--muted); font: 11px var(--mono); text-anchor: middle; }
+.tl-count { fill: var(--ink); font: 700 15px var(--sans); text-anchor: middle; }
+.tl-label { fill: var(--muted); font: 11px var(--sans); }
+.tl-block, .tl-mark, .tl-count, .tl-label { opacity: 0; }
+.tl-block { transform-box: fill-box; transform-origin: center bottom; }
+.slide.is-active .tl-block { animation: pop .5s var(--ease) both; animation-delay: calc(var(--i) * 42ms + 700ms); }
+.slide.is-active .tl-mark, .slide.is-active .tl-count, .slide.is-active .tl-label { animation: fade .6s ease both; animation-delay: calc(var(--i, 0) * 120ms + 1500ms); }
+@keyframes pop { from { opacity: 0; transform: scaleY(0); } to { opacity: 1; transform: none; } }
+@keyframes fade { to { opacity: 1; } }
+.t-active { fill: var(--lime); } .t-archived { fill: #7f86a3; } .t-fork { fill: var(--rose); }
+.tl-mark { fill: var(--amber); }
+.tl-guide { stroke: rgba(255, 210, 122, .35); stroke-dasharray: 2 4; }
+
+/* 04 galassia */
+.galaxy-stage { position: relative; height: min(62vh, 520px); min-height: 260px; touch-action: none; }
+.galaxy-stage canvas { width: 100%; height: 100%; }
+.info { display: grid; gap: 4px; margin-top: 22px; padding: 16px 18px; }
+.info small { color: var(--muted); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.info b { font-size: clamp(18px, 2.2vw, 28px); letter-spacing: -.03em; overflow-wrap: anywhere; }
+.info span { color: var(--muted); font-size: clamp(12px, 1.2vw, 14px); }
+
+/* 05 controlli */
+.checks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: clamp(16px, 3vh, 28px); }
+.check { position: relative; display: flex; flex-direction: column; gap: 4px; padding: clamp(14px, 1.8vw, 20px); padding-top: 46px; }
+.check b { font-size: clamp(17px, 2.2vw, 28px); letter-spacing: -.04em; }
+.check > span { color: var(--muted); font-size: clamp(11px, 1.15vw, 14px); line-height: 1.4; }
+.tick { position: absolute; top: 14px; left: 16px; width: 22px; height: 22px; border-radius: 50%; background: rgba(182, 243, 107, .14); }
+.tick::after { position: absolute; top: 5px; left: 8px; width: 5px; height: 9px; border: solid var(--lime); border-width: 0 2px 2px 0; content: ""; transform: rotate(45deg) scale(0); }
+.slide.is-active .tick::after { animation: tick .4s var(--ease) forwards; animation-delay: calc(var(--i, 0) * 85ms + 700ms); }
+@keyframes tick { to { transform: rotate(45deg) scale(1); } }
+.check.warn { border-color: rgba(255, 107, 107, .5); background: rgba(255, 107, 107, .09); }
+.check.warn b { color: var(--red); }
+.check.warn .tick { background: rgba(255, 107, 107, .18); }
+.check.warn .tick::after { top: 4px; left: 10px; width: 0; height: 9px; border-width: 0 2px 0 0; border-color: var(--red); box-shadow: 0 5px 0 -3px var(--red); transform: scale(0); }
+.slide.is-active .check.warn .tick::after { animation-name: warn; }
+@keyframes warn { to { transform: scale(1); } }
+
+/* 06 matrice */
+.matrix { display: grid; gap: 5px; margin-top: clamp(14px, 3vh, 26px); }
+.m-row { display: grid; grid-template-columns: clamp(92px, 15vw, 190px) 1fr; align-items: center; gap: 10px; }
+.m-row > span { color: var(--muted); font: clamp(9px, 1vw, 12px) var(--mono); text-align: right; }
+.m-row.hot > span { color: var(--ink); font-weight: 700; }
+.m-cells { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: clamp(2px, .35vw, 5px); }
+.m-cell { aspect-ratio: 1; max-height: 44px; padding: 0; border: 0; border-radius: clamp(2px, .4vw, 6px); background: rgba(182, 243, 107, .5); cursor: pointer; opacity: 0; transform: scale(.2); }
+.slide.is-active .m-cell { animation: cell .45s var(--ease) both; animation-delay: calc(var(--c) * 28ms + var(--r) * 110ms + 500ms); }
+@keyframes cell { to { opacity: 1; transform: none; } }
+.m-cell.bad { background: var(--red); box-shadow: 0 0 18px rgba(255, 107, 107, .8); }
+.slide.is-active .m-cell.bad { animation: cell .45s var(--ease) both, alarm 1.3s ease-in-out infinite 2.4s; animation-delay: calc(var(--c) * 28ms + var(--r) * 110ms + 500ms), 2.4s; }
+@keyframes alarm { 50% { box-shadow: 0 0 4px rgba(255, 107, 107, .4); filter: brightness(1.35); } }
+.m-cell.col-hot { outline: 2px solid var(--ink); outline-offset: 1px; }
+.readout { min-height: 2.6em; margin-top: 14px; color: var(--ink); font: clamp(11px, 1.25vw, 14px)/1.4 var(--mono); }
+.matrix-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 6px; color: var(--muted); font-size: clamp(13px, 1.5vw, 18px); }
+.matrix-foot .legend { margin: 0; }
+
+/* 07 simulazione */
+.sim { display: grid; gap: 10px; margin-top: clamp(12px, 2.4vh, 22px); padding: clamp(12px, 1.6vw, 18px); }
+.sim-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 7px 14px; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--muted); font: 600 clamp(11px, 1.1vw, 13px) var(--mono); cursor: pointer; transition: all .2s; }
+.chip:hover { color: var(--ink); border-color: var(--ink); }
+.chip.on { border-color: var(--lime); background: rgba(182, 243, 107, .12); color: var(--lime); }
+.ghost-chip { margin-left: auto; }
+.lane { display: grid; grid-template-columns: clamp(86px, 12vw, 132px) minmax(40px, 1fr) clamp(78px, 10vw, 112px) minmax(0, 2.4fr); align-items: center; gap: 10px; }
+.client, .server { display: grid; gap: 1px; padding: 9px 10px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, .05); text-align: center; }
+.client b { font-size: clamp(12px, 1.3vw, 15px); } .client small { color: var(--muted); font: 10px var(--mono); }
+.server { font: 600 clamp(10px, 1.1vw, 13px) var(--mono); transition: box-shadow .3s, border-color .3s; }
+.lane.hit-server .server { border-color: var(--cyan); box-shadow: 0 0 24px rgba(117, 225, 209, .5); }
+.wire { position: relative; height: 2px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .28) 0 6px, transparent 6px 12px); }
+.pkt { position: absolute; top: -5px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 16px var(--cyan); opacity: 0; }
+.lane.req .pkt { animation: go .8s var(--ease) forwards; }
+.lane.res .pkt { animation: back .8s var(--ease) forwards; }
+@keyframes go { 0% { left: 0; opacity: 1; } 100% { left: calc(100% - 12px); opacity: 1; } }
+@keyframes back { 0% { left: calc(100% - 12px); opacity: 1; } 90% { opacity: 1; } 100% { left: 0; opacity: 0; } }
+.resp { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 12px; opacity: .25; transition: opacity .4s, border-color .4s, background .4s; }
+.resp code { padding: 0; border: 0; background: none; color: var(--muted); font-size: clamp(9.5px, 1.05vw, 13px); overflow-wrap: anywhere; }
+.verdict { flex: none; font: 700 clamp(9px, 1vw, 11px) var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.lane.done .resp { opacity: 1; border-style: solid; }
+.lane.done.ok .resp { border-color: rgba(182, 243, 107, .5); background: rgba(182, 243, 107, .06); } .lane.done.ok .verdict { color: var(--lime); }
+.lane.done.blocked .resp { border-color: var(--red); background: rgba(255, 107, 107, .1); animation: shake .5s; } .lane.done.blocked .resp code, .lane.done.blocked .verdict { color: var(--red); }
+@keyframes shake { 20% { transform: translateX(-5px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(3px); } }
+
+/* 08 confronto */
+.versus { display: grid; gap: 8px; margin-top: clamp(14px, 3vh, 26px); }
+.vs-row { display: grid; grid-template-columns: minmax(110px, .7fr) 1fr 1fr; align-items: center; gap: 14px; padding: clamp(10px, 1.4vw, 16px) clamp(12px, 1.8vw, 20px); font-size: clamp(12px, 1.35vw, 16px); line-height: 1.4; }
+.vs-row > span { color: var(--muted); font: 600 clamp(10px, 1.05vw, 12px) var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.vs-head { border-color: transparent; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding-block: 0; }
+
+/* 09 anomalie */
+.anomalies { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 12px; margin-top: clamp(14px, 3vh, 26px); }
+.term { grid-row: span 2; overflow: hidden; }
+.term header { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.term header i, .mock header i { width: 9px; height: 9px; border-radius: 50%; background: #ff5f57; } .term header i:nth-child(2), .mock header i:nth-child(2) { background: #febc2e; } .term header i:nth-child(3), .mock header i:nth-child(3) { background: #28c840; }
+.term header span, .mock header span { margin-left: 8px; color: var(--muted); font: 11px var(--mono); }
+.term pre { min-height: 150px; margin: 0; padding: 14px 16px; color: #d7dbe8; font-size: clamp(10px, 1.1vw, 13px); line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.term .err { color: var(--red); } .term .dim { color: var(--muted); } .term .ok { color: var(--lime); }
+.anom { display: grid; align-content: center; gap: 6px; padding: clamp(12px, 1.6vw, 18px); }
+.anom p { color: var(--muted); font-size: clamp(11px, 1.15vw, 14px); line-height: 1.5; }
+.big { font-size: clamp(30px, 4.6vw, 58px); font-weight: 800; letter-spacing: -.06em; line-height: 1; }
+.anom.bars { grid-column: span 2; gap: 10px; }
+.anom.bars p { display: grid; grid-template-columns: minmax(130px, .8fr) 1.2fr; align-items: center; gap: 12px; }
+.anom.bars b { color: var(--ink); font-size: 1.25em; }
+.anom.bars .meter { margin: 0; } .anom.bars .meter i { background: linear-gradient(90deg, var(--amber), var(--rose)); }
+
+/* 10 cause */
+.causes { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; gap: clamp(12px, 2.4vw, 30px); margin-top: clamp(14px, 3vh, 26px); }
+.orb { align-self: center; }
+.causes h3 { margin-bottom: 10px; }
+.col-v, .col-h { display: grid; gap: 8px; }
+.cause { padding: clamp(9px, 1.3vw, 14px) clamp(12px, 1.6vw, 16px); border-left: 3px solid var(--lime); font-size: clamp(12px, 1.3vw, 15.5px); line-height: 1.45; }
+.col-h .cause { border-style: dashed; border-left: 3px solid var(--amber); }
+.orb { display: grid; width: clamp(96px, 13vw, 170px); aspect-ratio: 1; place-items: center; border: 1px solid rgba(255, 255, 255, .25); border-radius: 50%; background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .16), rgba(10, 12, 20, .9) 65%); box-shadow: 0 0 0 10px rgba(182, 243, 107, .05), 0 0 0 24px rgba(255, 210, 122, .04), 0 0 80px rgba(184, 165, 255, .25); font-size: clamp(11px, 1.4vw, 17px); font-weight: 750; line-height: 1.2; text-align: center; }
+.slide.is-active .orb span { animation: breathe 4s ease-in-out infinite 1.5s; }
+@keyframes breathe { 50% { opacity: .55; } }
+
+/* 11 piano */
+.road { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: clamp(16px, 3vh, 28px) 0 0; padding: 0; list-style: none; counter-reset: step; }
+.road li { position: relative; display: grid; align-content: start; gap: 5px; padding: clamp(12px, 1.6vw, 18px); padding-top: clamp(40px, 5vw, 56px); counter-increment: step; }
+.road li::before { position: absolute; top: 10px; left: 16px; color: var(--cyan); font: 800 clamp(20px, 2.6vw, 32px) var(--sans); letter-spacing: -.05em; content: counter(step, decimal-leading-zero); }
+.road li:first-child { grid-column: span 2; border-color: rgba(182, 243, 107, .55); background: rgba(182, 243, 107, .09); }
+.road li:first-child::before { color: var(--lime); }
+.road b { font-size: clamp(13px, 1.5vw, 18px); letter-spacing: -.02em; }
+.road span { color: var(--muted); font-size: clamp(11px, 1.15vw, 14px); line-height: 1.45; }
+
+/* 12 portfolio */
+.facts { display: grid; gap: 9px; margin: clamp(14px, 2.6vh, 24px) 0 0; padding: 0; color: var(--muted); font-size: clamp(13px, 1.4vw, 17px); list-style: none; }
+.facts li { padding-left: 18px; border-left: 2px solid var(--lime); }
+.facts b { color: var(--ink); font-size: 1.2em; }
+.pipe { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: clamp(16px, 3vh, 26px); font: 600 clamp(10px, 1.05vw, 12px) var(--mono); }
+.pipe span { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.pipe i { position: relative; width: clamp(14px, 2.4vw, 30px); height: 2px; overflow: hidden; background: rgba(255, 255, 255, .15); }
+.pipe i::after { position: absolute; inset: 0; width: 45%; background: var(--lime); content: ""; animation: flow 1.5s linear infinite; }
+@keyframes flow { from { transform: translateX(-110%); } to { transform: translateX(240%); } }
+.mock { overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); transform: perspective(1200px) rotateY(-9deg) rotateX(3deg); }
+.mock header { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, .04); }
+.mock-view { height: min(50vh, 400px); overflow: hidden; }
+.mock-page { padding: 22px; }
+.slide.is-active .mock-page { animation: scroll 16s ease-in-out 2s infinite alternate; }
+@keyframes scroll { to { transform: translateY(calc(-100% + min(50vh, 400px))); } }
+.mock-kicker { color: var(--muted); font: 9px var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.mock-title { margin: 8px 0 18px; font-size: clamp(30px, 4.4vw, 54px); font-weight: 800; letter-spacing: -.07em; line-height: .92; }
+.mock-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.mock-card { display: grid; gap: 5px; padding: 10px; border: 1px solid var(--line); border-radius: 9px; background: rgba(255, 255, 255, .04); }
+.mock-card b { font-size: 10.5px; overflow-wrap: anywhere; }
+.mock-card small { color: var(--muted); font: 8px var(--mono); text-transform: uppercase; }
+.mock-card.fork small { color: var(--rose); } .mock-card.active small { color: var(--lime); }
+
+/* 13 monitoraggio */
+.rings { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 3vw, 40px); margin-top: clamp(16px, 3.4vh, 34px); }
+.ring { display: grid; justify-items: center; gap: 6px; text-align: center; }
+.ring svg { width: clamp(84px, 13vw, 168px); transform: rotate(-90deg); }
+.ring circle { fill: none; stroke: rgba(255, 255, 255, .1); stroke-width: 7; }
+.ring .arc { stroke: var(--violet); stroke-linecap: round; stroke-dasharray: 326.7; stroke-dashoffset: 326.7; transition: stroke-dashoffset 1.6s var(--ease) .7s; }
+.ring:nth-child(2) .arc { stroke: var(--cyan); } .ring:nth-child(3) .arc { stroke: var(--lime); }
+.slide.is-active .ring .arc { stroke-dashoffset: calc(326.7 * (1 - var(--p))); }
+.ring b { margin-top: 8px; font-size: clamp(16px, 2.2vw, 28px); letter-spacing: -.04em; }
+.ring span { max-width: 26ch; color: var(--muted); font-size: clamp(11px, 1.2vw, 14px); line-height: 1.45; }
+
+/* Chiusura */
+.asks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: clamp(18px, 3.4vh, 32px) 0 0; padding: 0; list-style: none; }
+.asks li { padding: 8px 16px; border: 1px solid rgba(182, 243, 107, .45); border-radius: 99px; background: rgba(182, 243, 107, .08); font-size: clamp(12px, 1.3vw, 15px); font-weight: 650; }
+
+/* HUD */
+.hud { view-transition-name: hud; }
+.hud { position: fixed; right: 0; bottom: 0; left: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px clamp(14px, 3vw, 34px) max(12px, env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(7, 8, 13, .82) 55%); }
+.progress { position: absolute; top: 0; right: 0; left: 0; height: 2px; background: rgba(255, 255, 255, .08); }
+.progress i { display: block; width: 0; height: 100%; background: linear-gradient(90deg, var(--lime), var(--cyan), var(--violet)); box-shadow: 0 0 14px var(--lime); transition: width .6s var(--ease); }
+.hud-brand { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--muted); font-size: 12px; }
+.hud-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mark { display: grid; width: 28px; height: 28px; flex: none; place-items: center; border-radius: 9px; background: var(--lime); color: #11170b; font: 900 12px var(--sans); letter-spacing: -.08em; }
+.hud-nav { display: flex; align-items: center; gap: 6px; }
+.hud-nav button { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--line); border-radius: 11px; background: rgba(255, 255, 255, .05); font-size: 15px; cursor: pointer; transition: all .2s; }
+.hud-nav button:hover:not(:disabled) { border-color: var(--lime); color: var(--lime); }
+.hud-nav button:disabled { opacity: .3; cursor: default; }
+.count { min-width: 62px; color: var(--muted); font: 12px var(--mono); text-align: center; }
+
+/* Panoramica */
+.overview { position: fixed; inset: 0; z-index: 8; overflow: auto; padding: clamp(20px, 5vw, 60px); background: rgba(7, 8, 13, .9); -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px); animation: fade .25s ease both; }
+.overview-inner { width: min(1100px, 100%); margin: 0 auto; }
+.overview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.ov-card { display: grid; gap: 8px; min-height: 96px; align-content: space-between; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-align: left; cursor: pointer; transition: all .2s; }
+.ov-card:hover, .ov-card.current { border-color: var(--lime); transform: translateY(-2px); }
+.ov-card small { color: var(--lime); font: 700 11px var(--mono); }
+.ov-card b { font-size: 14px; letter-spacing: -.02em; line-height: 1.25; }
+
+/* View Transitions */
+/* Solo il deck si anima: sfondo e barra restano fermi. */
+::view-transition-old(deck), ::view-transition-new(deck) { animation-duration: .8s; animation-timing-function: var(--ease); animation-fill-mode: both; mix-blend-mode: normal; }
+html[data-vt="push"]::view-transition-old(deck) { animation-name: vt-push-out; } html[data-vt="push"]::view-transition-new(deck) { animation-name: vt-push-in; }
+html[data-vt="push"][data-dir="-1"]::view-transition-old(deck) { animation-name: vt-push-out-r; } html[data-vt="push"][data-dir="-1"]::view-transition-new(deck) { animation-name: vt-push-in-r; }
+html[data-vt="zoom"]::view-transition-old(deck) { animation-name: vt-zoom-out; } html[data-vt="zoom"]::view-transition-new(deck) { animation-name: vt-zoom-in; }
+html[data-vt="fall"]::view-transition-old(deck) { animation-name: vt-fall-out; } html[data-vt="fall"]::view-transition-new(deck) { animation-name: vt-fall-in; }
+html[data-vt="blur"]::view-transition-old(deck) { animation-name: vt-blur-out; } html[data-vt="blur"]::view-transition-new(deck) { animation-name: vt-blur-in; }
+html[data-vt="iris"]::view-transition-old(deck) { animation-name: vt-iris-out; } html[data-vt="iris"]::view-transition-new(deck) { animation-name: vt-iris; animation-duration: 1s; }
+@keyframes vt-iris-out { to { opacity: 0; transform: scale(.92); } }
+@keyframes vt-push-out { to { opacity: 0; transform: translateX(-22%) scale(.94); } }
+@keyframes vt-push-in { from { opacity: 0; transform: translateX(22%) scale(.94); } }
+@keyframes vt-push-out-r { to { opacity: 0; transform: translateX(22%) scale(.94); } }
+@keyframes vt-push-in-r { from { opacity: 0; transform: translateX(-22%) scale(.94); } }
+@keyframes vt-zoom-out { to { opacity: 0; transform: scale(1.35); filter: blur(10px); } }
+@keyframes vt-zoom-in { from { opacity: 0; transform: scale(.72); } }
+@keyframes vt-fall-out { to { opacity: 0; transform: translateY(-18%) scale(.96); } }
+@keyframes vt-fall-in { from { opacity: 0; transform: translateY(24%); } }
+@keyframes vt-blur-out { to { opacity: 0; filter: blur(26px) saturate(2); } }
+@keyframes vt-blur-in { from { opacity: 0; filter: blur(26px) saturate(2); } }
+@keyframes vt-iris { from { clip-path: circle(0% at 50% 50%); } to { clip-path: circle(100% at 50% 50%); } }
+
+/* Schermi stretti */
+@media (max-width: 860px) {
+  .wrap.split { grid-template-columns: 1fr; }
+  .stats, .checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .road { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .anomalies { grid-template-columns: 1fr 1fr; } .term { grid-column: span 2; grid-row: auto; }
+  .causes { grid-template-columns: 1fr; } .orb { display: none; }
+  .galaxy-stage { height: 44vh; }
+  .mock { transform: none; } .mock-view { height: 34vh; }
+  .hud-brand span { display: none; }
+}
+@media (max-width: 560px) {
+  .slide { align-content: start; padding-top: 22px; }
+  #s-title, #s-end { align-content: safe center; }
+  .duo { grid-template-columns: 1fr; }
+  .rings { grid-template-columns: 1fr; } .ring { grid-template-columns: auto 1fr; justify-items: start; column-gap: 14px; text-align: left; } .ring svg { grid-row: span 2; width: 74px; } .ring b { margin: 0; align-self: end; }
+  .lane { grid-template-columns: 78px 1fr 78px; } .resp { grid-column: 1 / -1; }
+  .vs-row { grid-template-columns: 1fr 1fr; } .vs-row > span { grid-column: 1 / -1; }
+  .anom.bars { grid-column: span 2; } .anom.bars p { grid-template-columns: 1fr; gap: 4px; }
+  .mock-grid { grid-template-columns: repeat(2, 1fr); }
+  .m-row { grid-template-columns: 1fr; gap: 3px; } .m-row > span { text-align: left; }
+  .hud-nav button { width: 34px; height: 34px; }
+}
+
+/* Movimento ridotto: preferenza di sistema oppure ?motion=off */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  .slide.is-active .mock-page, .pipe i::after, .dot, .caret, .grad, body.no-gl::before { animation: none !important; }
+}
+html.still *, html.still *::before, html.still *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+html.still .slide.is-active .mock-page, html.still .pipe i::after, html.still .dot, html.still .caret, html.still .grad, html.still body.no-gl::before { animation: none !important; }
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<main id="deck" class="deck">
+
+<section class="slide" id="s-title" data-title="Il profilo invisibile" data-mood="lime" data-vt="zoom">
+  <canvas class="stars" id="stars-title" aria-hidden="true"></canvas>
+  <div class="wrap center">
+    <p class="kicker rise"><i class="dot"></i>Indagine tecnica · 27 novembre 2026</p>
+    <h1 class="mega rise" style="--i:1"><span class="ghost">Il profilo</span><br><span class="grad">invisibile.</span></h1>
+    <p class="lede rise" style="--i:3">Perché Google non mostra <code>github.com/maxeo</code>, che cosa dicono davvero le prove e come rendere scopribili <b data-bind="counts.total"></b> repository pubblici.</p>
+    <p class="hint rise" style="--i:5"><kbd>→</kbd> o <kbd>spazio</kbd> per iniziare · <kbd>O</kbd> panoramica · <kbd>F</kbd> schermo intero</p>
+  </div>
+</section>
+
+<section class="slide" id="s-mystery" data-title="Il sintomo" data-mood="violet" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>01 · Il sintomo</p>
+    <h2 class="rise" style="--i:1">Stessa ricerca, due risposte<span class="pt">.</span></h2>
+    <div class="searchbar rise" style="--i:2" aria-label="Query provate su Google"><span class="mag" aria-hidden="true">⌕</span><span id="typed"></span><i class="caret" aria-hidden="true"></i></div>
+    <div class="duo">
+      <article class="panel rise" style="--i:3">
+        <header><b class="eng eng-g">Google</b><span class="tag r">riferito dall'utente</span></header>
+        <div class="serp serp-empty" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="panel-main">Nessun risultato per il profilo o per i repository.</p>
+        <p class="panel-foot">Unica pagina mostrata: <code>maxeo.github.io/tynamic</code></p>
+      </article>
+      <article class="panel rise" style="--i:4">
+        <header><b class="eng eng-b">Bing</b><span class="tag r">riferito + 1 campione HTTP</span></header>
+        <div class="serp">
+          <div class="hit"><small>github.com › maxeo</small><b>maxeo (Matteo Burbui) · GitHub</b></div>
+          <div class="hit"><small>github.com › maxeo › maxeo</small><b>GitHub - maxeo/maxeo</b></div>
+        </div>
+        <p class="panel-foot">Il profilo compare tra i primi risultati per <code>maxeo github</code>.</p>
+      </article>
+    </div>
+    <p class="note rise" style="--i:6">Una ricerca senza risultati è un sintomo, non una diagnosi: da sola non prova alcuna penalizzazione.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-numbers" data-title="I numeri del profilo" data-mood="cyan" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>02 · Il profilo in cifre <span class="tag v">verificato · API pubblica</span></p>
+    <h2 class="rise" style="--i:1">Un account del 2011, quasi tutto nuovo<span class="pt">.</span></h2>
+    <div class="stats">
+      <div class="stat rise" style="--i:2"><b data-count="counts.total">0</b><span>repository pubblici</span></div>
+      <div class="stat rise" style="--i:3"><b data-count="counts.originals">0</b><span>originali</span></div>
+      <div class="stat rise" style="--i:4"><b data-count="counts.forks" class="c-rose">0</b><span>fork</span></div>
+      <div class="stat rise" style="--i:5"><b data-count="counts.archived" class="c-violet">0</b><span>archiviati</span></div>
+      <div class="stat rise" style="--i:6"><b><span data-count="counts.recent">0</span><em>/<span data-bind="counts.total"></span></em></b><span>creati dal 13 settembre 2026</span><i class="meter"><i data-meter="counts.recent"></i></i></div>
+      <div class="stat rise" style="--i:7"><b data-count="counts.stars">0</b><span>stella in totale</span></div>
+      <div class="stat rise" style="--i:8"><b data-count="profile.followers">0</b><span>follower</span></div>
+      <div class="stat rise" style="--i:9"><b data-count="profile.year" data-from="2026" data-plain>2026</b><span>anno di creazione dell'account</span></div>
+    </div>
+    <p class="note rise" style="--i:10">Bio vuota. L'unico sito collegato dal profilo è <code>maxeo.it</code>.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-timeline" data-title="Quindici anni in una riga" data-mood="lime" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>03 · La storia <span class="tag v">verificato · API + Wayback CDX</span></p>
+    <h2 class="rise" style="--i:1">Quindici anni in una riga<span class="pt">.</span></h2>
+    <div class="timeline rise" style="--i:2"><svg id="timeline" viewBox="0 0 1200 380" role="img" aria-label="Repository pubblici creati per anno dal 2011 al 2026 e catture della Wayback Machine"></svg></div>
+    <ul class="legend rise" style="--i:3">
+      <li><i class="sw sw-active"></i>originale attivo</li>
+      <li><i class="sw sw-archived"></i>originale archiviato</li>
+      <li><i class="sw sw-fork"></i>fork</li>
+      <li><i class="sw sw-wb"></i>cattura Wayback Machine</li>
+    </ul>
+    <p class="note rise" style="--i:4">Ogni mattoncino è un repository oggi pubblico, nell'anno in cui è stato creato. Una cattura d'archivio non equivale a una pagina indicizzata.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-galaxy" data-title="La galassia dei repository" data-mood="violet" data-vt="iris">
+  <div class="wrap split">
+    <div>
+      <p class="kicker rise"><i class="dot"></i>04 · La mappa</p>
+      <h2 class="rise" style="--i:1">La galassia dei repository<span class="pt">.</span></h2>
+      <ul class="legend col rise" style="--i:2">
+        <li><i class="sw sw-active"></i><b data-bind="counts.activeOriginals"></b> originali attivi</li>
+        <li><i class="sw sw-archived"></i><b data-bind="counts.archivedOriginals"></b> originali archiviati</li>
+        <li><i class="sw sw-fork"></i><b data-bind="counts.forks"></b> fork, sull'orbita esterna</li>
+      </ul>
+      <div class="info rise" style="--i:3" id="galaxy-info" aria-live="polite"><small>Passa sopra un pianeta o toccalo</small><b>maxeo</b><span>Ogni punto è un repository pubblico.</span></div>
+    </div>
+    <div class="galaxy-stage rise" style="--i:2" data-interactive><canvas id="galaxy" aria-hidden="true"></canvas></div>
+  </div>
+  <ul class="sr-only" id="galaxy-list"></ul>
+</section>
+
+<section class="slide" id="s-checks" data-title="I controlli eseguiti" data-mood="cyan" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>05 · Il metodo <span class="tag v">verificato</span></p>
+    <h2 class="rise" style="--i:1">Non ipotesi: richieste vere<span class="pt">.</span></h2>
+    <div class="checks">
+      <div class="check rise" style="--i:2"><i class="tick"></i><b><span data-bind="batches.ok"></span>/<span data-bind="batches.requests"></span></b><span>risposte <code>200</code> in due lotti</span></div>
+      <div class="check rise" style="--i:3"><i class="tick"></i><b>0</b><span>redirect</span></div>
+      <div class="check rise" style="--i:4"><i class="tick"></i><b>0</b><span>header <code>X-Robots-Tag</code></span></div>
+      <div class="check rise" style="--i:5"><i class="tick"></i><b>robots.txt</b><span>non blocca profilo né radici dei repository</span></div>
+      <div class="check rise" style="--i:6"><i class="tick"></i><b>canonical</b><span>il profilo punta a sé stesso</span></div>
+      <div class="check rise" style="--i:7"><i class="tick"></i><b>metadati</b><span>title, description e Open Graph presenti</span></div>
+      <div class="check rise" style="--i:8"><i class="tick"></i><b data-bind="counts.total"></b><span>repository <code>public</code> secondo l'API</span></div>
+      <div class="check warn rise" style="--i:9"><i class="tick"></i><b data-bind="matrix.noindexCells"></b><span>eccezioni nei meta <code>robots</code> →</span></div>
+    </div>
+    <p class="note rise" style="--i:10">Limite dichiarato: User-Agent simulati da un IP non Google. Il vero Googlebot potrebbe ricevere risposte diverse.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-matrix" data-title="La matrice dei crawler" data-mood="rose" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>06 · La prova <span class="tag v">verificato · 2 lotti su 2</span></p>
+    <h2 class="rise" style="--i:1"><span data-bind="matrix.urls"></span> pagine × 4 crawler<span class="pt">.</span></h2>
+    <div class="matrix rise" style="--i:2" id="matrix" data-interactive></div>
+    <p class="readout rise" style="--i:3" id="matrix-readout" aria-live="polite">Ogni colonna è una pagina: passa sopra una cella o toccala.</p>
+    <div class="matrix-foot rise" style="--i:4">
+      <ul class="legend"><li><i class="sw sw-ok"></i>nessuna direttiva</li><li><i class="sw sw-bad"></i><code>noindex, follow</code></li></ul>
+      <p><b class="c-red"><span data-bind="matrix.noindexCells"></span> celle su <span data-bind="matrix.cells"></span></b>: i tre fork, solo come Googlebot Smartphone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-crawler" data-title="Stessa pagina, HTML diverso" data-mood="rose" data-vt="blur">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>07 · La simulazione</p>
+    <h2 class="rise" style="--i:1">Stessa pagina, HTML diverso<span class="pt">.</span></h2>
+    <div class="sim rise" style="--i:2" id="sim" data-interactive>
+      <div class="sim-controls" role="group" aria-label="Pagina richiesta">
+        <button type="button" class="chip on" data-repo="ctop">maxeo/ctop · fork</button>
+        <button type="button" class="chip" data-repo="leggio">maxeo/leggio · originale</button>
+        <button type="button" class="chip ghost-chip" id="sim-replay">↻ Ripeti</button>
+      </div>
+      <div class="lane" data-agent="browser"><div class="client"><b>Browser</b><small>Chrome</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+      <div class="lane" data-agent="googlebot-smartphone"><div class="client"><b>Googlebot</b><small>Smartphone</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+      <div class="lane" data-agent="bingbot"><div class="client"><b>Bingbot</b><small>2.0</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+    </div>
+    <p class="note rise" style="--i:4">Google indicizza in modalità mobile-first: la risposta al crawler Smartphone è quella che conta di più. Gli upstream controllati non ricevono la direttiva.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-engines" data-title="Google e Bing a confronto" data-mood="violet" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>08 · Il confronto</p>
+    <h2 class="rise" style="--i:1">Che cosa sappiamo, motore per motore<span class="pt">.</span></h2>
+    <div class="versus" role="table" aria-label="Confronto tra Google e Bing">
+      <div class="vs-row vs-head rise" style="--i:2" role="row"><span role="columnheader"></span><b class="eng eng-g" role="columnheader">Google</b><b class="eng eng-b" role="columnheader">Bing</b></div>
+      <div class="vs-row rise" style="--i:3" role="row"><span role="rowheader">Risultati riferiti</span><p role="cell">Nessun profilo né repository per 4 query</p><p role="cell">Profilo tra i primi risultati</p></div>
+      <div class="vs-row rise" style="--i:4" role="row"><span role="rowheader">Campione automatico</span><p role="cell"><em class="c-amber">Inconcludente</em>: pagina senza risultati leggibili</p><p role="cell">Una risposta con profilo e README</p></div>
+      <div class="vs-row rise" style="--i:5" role="row"><span role="rowheader">Direttive sui fork</span><p role="cell"><em class="c-red">noindex</em> come Googlebot Smartphone</p><p role="cell"><em class="c-lime">Nessuna</em> come Bingbot</p></div>
+      <div class="vs-row rise" style="--i:6" role="row"><span role="rowheader">Stato per singola URL</span><p role="cell">Non ispezionabile: <code>github.com</code> non è una tua proprietà</p><p role="cell">Non rilevato</p></div>
+    </div>
+    <p class="note rise" style="--i:7">Un campione Bing e un test Google inconcludente non bastano a isolare la causa della differenza.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-anomalies" data-title="Le anomalie" data-mood="amber" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>09 · Le anomalie <span class="tag v">verificato</span></p>
+    <h2 class="rise" style="--i:1">Le porte d'ingresso sono chiuse<span class="pt">.</span></h2>
+    <div class="anomalies">
+      <div class="term rise" style="--i:2"><header><i></i><i></i><i></i><span>maxeo.it</span></header><pre id="term" aria-label="Esito della connessione a maxeo.it"></pre></div>
+      <div class="anom rise" style="--i:3"><b class="big c-amber">404</b><p><code>maxeo.github.io</code><br>Nessun sito alla radice: niente <code>robots.txt</code>, niente <code>sitemap.xml</code>.</p></div>
+      <div class="anom rise" style="--i:4"><b class="big c-violet">“ ”</b><p>Bio del profilo vuota.<br>Nessun testo che dica chi sei.</p></div>
+      <div class="anom bars rise" style="--i:5">
+        <p><span><b data-bind="counts.noHomepage"></b> senza homepage</span><i class="meter"><i data-meter="counts.noHomepage"></i></i></p>
+        <p><span><b data-bind="counts.noTopics"></b> senza topic</span><i class="meter"><i data-meter="counts.noTopics"></i></i></p>
+        <p><span><b data-bind="counts.noDescription"></b> senza descrizione</span><i class="meter"><i data-meter="counts.noDescription"></i></i></p>
+      </div>
+    </div>
+    <p class="note rise" style="--i:6">Il profilo collega un solo sito, ed è irraggiungibile: manca una pagina tua che raccolga e colleghi tutti i repository.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-causes" data-title="Cause verificate e ipotesi" data-mood="lime" data-vt="iris">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>10 · La diagnosi</p>
+    <h2 class="rise" style="--i:1">Quello che è provato. Quello che non lo è<span class="pt">.</span></h2>
+    <div class="causes">
+      <div class="col-v">
+        <h3 class="rise" style="--i:2"><span class="tag v">verificato</span></h3>
+        <p class="cause rise" style="--i:3">I 3 fork ricevono <code>noindex, follow</code> come Googlebot Smartphone, in due lotti su due.</p>
+        <p class="cause rise" style="--i:4">Profilo e <span data-bind="counts.originals"></span> originali: nessun blocco tecnico rilevato.</p>
+        <p class="cause rise" style="--i:5"><code>maxeo.it</code> rifiuta le connessioni; alla radice di Pages non c'è alcun sito.</p>
+        <p class="cause rise" style="--i:6">Nessuna prova di penalizzazione o di restrizioni sull'account.</p>
+      </div>
+      <div class="orb rise" style="--i:4" aria-hidden="true"><span>Assenza<br>da Google</span></div>
+      <div class="col-h">
+        <h3 class="rise" style="--i:2"><span class="tag h">ipotesi</span></h3>
+        <p class="cause rise" style="--i:3">Scoperta lenta: pochi link verso profilo e repository.</p>
+        <p class="cause rise" style="--i:4">Repository recenti e con pochi segnali per decidere la scansione.</p>
+        <p class="cause rise" style="--i:5">Una regola di GitHub sui fork per i crawler mobili.</p>
+        <p class="cause rise" style="--i:6">Criteri di selezione diversi tra Google e Bing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-plan" data-title="Il piano in sette passi" data-mood="cyan" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>11 · Il piano <span class="tag r">ogni passo richiede la tua approvazione</span></p>
+    <h2 class="rise" style="--i:1">Sette passi, in ordine di priorità<span class="pt">.</span></h2>
+    <ol class="road">
+      <li class="rise" style="--i:2"><b>Pubblicare il portfolio</b><span>su <code>maxeo.github.io</code>: una pagina scansionabile che porta a ogni repository</span></li>
+      <li class="rise" style="--i:3"><b>Search Console</b><span>proprietà, sitemap e richiesta di indicizzazione</span></li>
+      <li class="rise" style="--i:4"><b>Riaprire <code>maxeo.it</code></b><span>ripristinarlo o puntarlo al portfolio</span></li>
+      <li class="rise" style="--i:5"><b>Completare il profilo</b><span>bio, descrizioni, topic e homepage</span></li>
+      <li class="rise" style="--i:6"><b>Ticket a GitHub Support</b><span>chiedere conferma della regola sui fork</span></li>
+      <li class="rise" style="--i:7"><b>Link reciproci</b><span>README ↔ pagine del portfolio</span></li>
+      <li class="rise" style="--i:8"><b>Monitoraggio</b><span>a 4 e 12 settimane</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide" id="s-portfolio" data-title="Il portfolio generato" data-mood="lime" data-vt="zoom">
+  <div class="wrap split">
+    <div>
+      <p class="kicker rise"><i class="dot"></i>12 · La soluzione <span class="tag v">costruito e verificato in locale</span></p>
+      <h2 class="rise" style="--i:1">Un portfolio che si aggiorna da solo<span class="pt">.</span></h2>
+      <ul class="facts">
+        <li class="rise" style="--i:2"><b data-bind="counts.total"></b> pagine di progetto, una per repository, più la home</li>
+        <li class="rise" style="--i:3"><b data-bind="portfolio.pages"></b> URL in <code>sitemap.xml</code>, con <code>robots.txt</code></li>
+        <li class="rise" style="--i:4">JSON-LD <code>Person</code>, <code>ProfilePage</code>, <code>SoftwareSourceCode</code></li>
+        <li class="rise" style="--i:5"><b>0</b> dipendenze: solo Node e l'API pubblica</li>
+      </ul>
+      <div class="pipe rise" style="--i:6" aria-label="Flusso di generazione"><span>API GitHub</span><i></i><span>build</span><i></i><span>Pages</span><i></i><span>Search Console</span></div>
+    </div>
+    <div class="mock rise" style="--i:2" aria-hidden="true">
+      <header><i></i><i></i><i></i><span>maxeo.github.io</span></header>
+      <div class="mock-view"><div class="mock-page" id="mock-page">
+        <p class="mock-kicker">Portfolio pubblico</p>
+        <p class="mock-title">Progetti<br><span class="grad">in chiaro.</span></p>
+        <div class="mock-grid" id="mock-grid"></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-monitor" data-title="Come misurare il risultato" data-mood="violet" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>13 · La verifica nel tempo</p>
+    <h2 class="rise" style="--i:1">Misurare, non sperare<span class="pt">.</span></h2>
+    <div class="rings">
+      <div class="ring rise" style="--i:2"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:.08"/></svg><b>Giorno 0</b><span>pubblicazione, sitemap inviata, controllo URL</span></div>
+      <div class="ring rise" style="--i:3"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:.33"/></svg><b>4 settimane</b><span>Search Console, query <code>site:</code>, <code>verify-index</code></span></div>
+      <div class="ring rise" style="--i:4"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:1"/></svg><b>12 settimane</b><span>bilancio: proseguire, correggere o riaprire il ticket</span></div>
+    </div>
+    <p class="note rise" style="--i:5">Ogni controllo finisce in <code>data/index-history.json</code>. Nessuna promessa: l'indicizzazione resta una decisione del motore di ricerca.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-end" data-title="Prossime decisioni" data-mood="lime" data-vt="zoom">
+  <canvas class="stars" id="stars-end" aria-hidden="true"></canvas>
+  <div class="wrap center">
+    <p class="kicker rise"><i class="dot"></i>In sintesi</p>
+    <h1 class="mega small rise" style="--i:1"><span class="ghost">Da invisibile</span><br><span class="grad">a rintracciabile.</span></h1>
+    <p class="lede rise" style="--i:3">Nei test, sui fork GitHub risponde <code>noindex</code> al crawler mobile di Google. Per tutto il resto la strada è una sola: una pagina tua, raggiungibile, che porti a ogni progetto.</p>
+    <ul class="asks rise" style="--i:5">
+      <li>Pubblicare il portfolio</li><li>Aprire Search Console</li><li>Inviare il ticket a GitHub</li><li>Aggiornare bio e metadati</li>
+    </ul>
+    <p class="hint rise" style="--i:6">Report completo in <code>report/REPORT.md</code> · nulla è stato pubblicato o modificato su GitHub</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="hud">
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+  <span class="hud-brand"><i class="mark">m.</i><span id="hud-title"></span></span>
+  <nav class="hud-nav" aria-label="Navigazione della presentazione">
+    <button type="button" id="btn-prev" aria-label="Slide precedente">←</button>
+    <span class="count" id="counter" aria-live="polite">1 / 1</span>
+    <button type="button" id="btn-next" aria-label="Slide successiva">→</button>
+    <button type="button" id="btn-overview" aria-label="Panoramica delle slide" aria-expanded="false">▦</button>
+    <button type="button" id="btn-full" aria-label="Schermo intero">⛶</button>
+  </nav>
+</footer>
+
+<div class="overview" id="overview" hidden>
+  <div class="overview-inner"><p class="kicker"><i class="dot"></i>Panoramica</p><div class="overview-grid" id="overview-grid"></div></div>
+</div>
+
+<script id="deck-data" type="application/json">{"snapshotAt":"2026-11-27T19:58:42.570Z","checkedAt":"2026-11-27T18:54:30.092Z","profile":{"year":2011,"followers":1},"repos":[{"n":"Ava","t":"fork","a":false,"y":2026,"c":"2026-11-27","l":null,"up":"brownard/Ava"},{"n":"3dprint-supporto-muro-tablet","t":"active","a":false,"y":2026,"c":"2026-11-20","l":"HTML","up":null},{"n":"ha-vicohome","t":"active","a":false,"y":2026,"c":"2026-11-18","l":"Python","up":null},{"n":"ctop","t":"fork","a":false,"y":2026,"c":"2026-11-17","l":"Go","up":"eqms/ctop"},{"n":"3dprint-calendario-avvento","t":"active","a":false,"y":2026,"c":"2026-11-13","l":"HTML","up":null},{"n":"leggio","t":"active","a":false,"y":2026,"c":"2026-11-09","l":"HTML","up":null},{"n":"maxeo","t":"active","a":false,"y":2026,"c":"2026-11-05","l":null,"up":null},{"n":"ultima-alba-di-dalmasca","t":"active","a":false,"y":2026,"c":"2026-11-04","l":"JavaScript","up":null},{"n":"3dprint-supporto-telefono","t":"active","a":false,"y":2026,"c":"2026-10-31","l":"HTML","up":null},{"n":"3dprint-palline-traforate","t":"active","a":false,"y":2026,"c":"2026-10-29","l":"HTML","up":null},{"n":"3dprint-stand-controller-ps5","t":"active","a":false,"y":2026,"c":"2026-10-25","l":"HTML","up":null},{"n":"3dprint-organizer-modulare","t":"active","a":false,"y":2026,"c":"2026-09-27","l":"HTML","up":null},{"n":"3dprint-skinkocchiali","t":"active","a":false,"y":2026,"c":"2026-09-26","l":"HTML","up":null},{"n":"3dprint-gattolavello","t":"active","a":false,"y":2026,"c":"2026-09-26","l":"HTML","up":null},{"n":"3dprint-guide","t":"active","a":false,"y":2026,"c":"2026-09-13","l":"HTML","up":null},{"n":"3dprint-supporto-tablet","t":"active","a":false,"y":2026,"c":"2026-09-13","l":"HTML","up":null},{"n":"3dprint-sakura","t":"active","a":false,"y":2026,"c":"2026-09-13","l":"HTML","up":null},{"n":"autoconvert-tz-gf","t":"active","a":false,"y":2024,"c":"2024-07-06","l":"JavaScript","up":null},{"n":"net-deployer","t":"archived","a":true,"y":2022,"c":"2022-03-01","l":"C#","up":null},{"n":"challenge-airprice","t":"archived","a":true,"y":2021,"c":"2021-11-12","l":"PHP","up":null},{"n":"timer-alessandro","t":"archived","a":true,"y":2021,"c":"2021-10-13","l":"HTML","up":null},{"n":"tynamic","t":"archived","a":true,"y":2021,"c":"2021-08-11","l":null,"up":null},{"n":"faqw","t":"archived","a":true,"y":2021,"c":"2021-06-03","l":"PHP","up":null},{"n":"bootstrap-sass","t":"fork","a":true,"y":2017,"c":"2017-03-31","l":"Ruby","up":"twbs/bootstrap-sass"},{"n":"jQueryCssDynamic","t":"archived","a":true,"y":2017,"c":"2017-01-16","l":"JavaScript","up":null},{"n":"AnimeforcePremium","t":"archived","a":true,"y":2017,"c":"2017-01-11","l":"JavaScript","up":null},{"n":"WebFrame","t":"archived","a":true,"y":2016,"c":"2016-09-24","l":"PHP","up":null}],"counts":{"total":27,"originals":24,"forks":3,"archived":9,"activeOriginals":16,"archivedOriginals":8,"recent":17,"stars":1,"noDescription":4,"noTopics":7,"noHomepage":25},"matrix":{"agents":["browser","googlebot-desktop","googlebot-smartphone","bingbot"],"rows":[{"name":"profilo","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-supporto-muro-tablet","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"ha-vicohome","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-calendario-avvento","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"leggio","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"maxeo","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"ultima-alba-di-dalmasca","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-supporto-telefono","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-palline-traforate","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-stand-controller-ps5","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-organizer-modulare","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-skinkocchiali","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-gattolavello","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-guide","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-supporto-tablet","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"3dprint-sakura","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"autoconvert-tz-gf","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"net-deployer","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"challenge-airprice","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"timer-alessandro","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"tynamic","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"faqw","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"jQueryCssDynamic","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"AnimeforcePremium","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"WebFrame","fork":false,"cells":["ok","ok","ok","ok"]},{"name":"Ava","fork":true,"cells":["ok","ok","noindex","ok"]},{"name":"ctop","fork":true,"cells":["ok","ok","noindex","ok"]},{"name":"bootstrap-sass","fork":true,"cells":["ok","ok","noindex","ok"]}],"urls":28,"cells":112,"noindexCells":3},"batches":{"requests":256,"ok":256},"site":{"ip":"51.75.28.94","error":"ECONNREFUSED"},"wayback":[{"t":2018.4495433789955,"label":"WebFrame, ANIMATOSCANA","date":"giu 2018"},{"t":2018.5970319634703,"label":"maxeo.it","date":"ago 2018"},{"t":2020.6052511415523,"label":"profilo GitHub","date":"ago 2020"},{"t":2024.535616438356,"label":"maxeo.it","date":"lug 2024"}],"portfolio":{"pages":28}}</script>
+<script>(() => {
+  'use strict';
+
+  const D = JSON.parse(document.getElementById('deck-data').textContent);
+  const $ = (selector, scope = document) => scope.querySelector(selector);
+  const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
+  const root = document.documentElement;
+  const params = new URLSearchParams(location.search);
+  const motionQuery = matchMedia('(prefers-reduced-motion: reduce)');
+  const forcedStill = params.get('motion') === 'off';
+  const still = () => forcedStill || motionQuery.matches;
+  if (forcedStill) root.classList.add('still');
+
+  const TYPE_COLORS = { active: '#b6f36b', archived: '#7f86a3', fork: '#ff8fb1' };
+  const TYPE_LABELS = { active: 'originale attivo', archived: 'originale archiviato', fork: 'fork' };
+  const AGENT_LABELS = { browser: 'Browser', 'googlebot-desktop': 'Googlebot desktop', 'googlebot-smartphone': 'Googlebot Smartphone', bingbot: 'Bingbot' };
+  const read = (path) => path.split('.').reduce((value, key) => value?.[key], D);
+  const svgEl = (name, attrs = {}) => {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    return node;
+  };
+  const el = (name, className, text) => {
+    const node = document.createElement(name);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  const timers = () => {
+    const ids = new Set();
+    return {
+      after(ms, fn) { const id = setTimeout(() => { ids.delete(id); fn(); }, still() ? 0 : ms); ids.add(id); },
+      clear() { ids.forEach(clearTimeout); ids.clear(); },
+    };
+  };
+
+  /* ---------- Dati nel testo ---------- */
+  for (const node of $$('[data-bind]')) node.textContent = read(node.dataset.bind);
+  for (const node of $$('[data-meter]')) node.style.setProperty('--w', `${Math.round((read(node.dataset.meter) / D.counts.total) * 100)}%`);
+
+  /* ---------- Sfondo WebGL con ripiego CSS ---------- */
+  const MOODS = {
+    lime: [[.42, .72, .2], [.3, .34, .9]],
+    violet: [[.5, .36, 1], [.1, .58, .7]],
+    cyan: [[.1, .68, .64], [.42, .3, .92]],
+    rose: [[.95, .3, .46], [.42, .26, .82]],
+    amber: [[.92, .6, .2], [.62, .22, .52]],
+  };
+  const background = (() => {
+    const canvas = $('#bg');
+    const fallback = { setMood() {} };
+    let gl = null;
+    if (params.get('gl') !== 'off') {
+      try { gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' }); } catch { gl = null; }
+    }
+    if (!gl) { document.body.classList.add('no-gl'); return fallback; }
+    const compile = (type, source) => {
+      const shader = gl.createShader(type);
+      gl.shaderSource(shader, source);
+      gl.compileShader(shader);
+      return gl.getShaderParameter(shader, gl.COMPILE_STATUS) ? shader : null;
+    };
+    const vertex = compile(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}');
+    const fragment = compile(gl.FRAGMENT_SHADER, `precision mediump float;
+      uniform vec2 r;uniform float t;uniform vec3 a;uniform vec3 b;
+      float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+      float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+        return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}
+      float fbm(vec2 p){float v=0.,s=.5;for(int i=0;i<5;i++){v+=s*n(p);p=p*2.03+vec2(1.7,9.2);s*=.5;}return v;}
+      void main(){
+        vec2 p=(gl_FragCoord.xy-.5*r)/r.y;float tt=t*.045;
+        vec2 q=vec2(fbm(p*1.3+tt),fbm(p*1.3-tt+4.));
+        float f=fbm(p*1.7+q*1.8+vec2(tt*.7,-tt));
+        vec3 col=vec3(.027,.031,.051)+a*pow(f,3.)*.85+b*pow(q.x,4.)*.7;
+        float v=smoothstep(1.3,.2,length(p));col*=mix(.3,1.,v);
+        float s=h(floor(gl_FragCoord.xy/2.));
+        col+=step(.9988,s)*(.3+.3*sin(t*1.6+s*90.))*v;
+        gl_FragColor=vec4(col,1.);}`);
+    const program = gl.createProgram();
+    if (!vertex || !fragment) { document.body.classList.add('no-gl'); return fallback; }
+    gl.attachShader(program, vertex);
+    gl.attachShader(program, fragment);
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) { document.body.classList.add('no-gl'); return fallback; }
+    gl.useProgram(program);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const position = gl.getAttribLocation(program, 'p');
+    gl.enableVertexAttribArray(position);
+    gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
+    const uniforms = { r: gl.getUniformLocation(program, 'r'), t: gl.getUniformLocation(program, 't'), a: gl.getUniformLocation(program, 'a'), b: gl.getUniformLocation(program, 'b') };
+    let target = MOODS.lime;
+    const colors = [[...MOODS.lime[0]], [...MOODS.lime[1]]];
+    let lost = false;
+    canvas.addEventListener('webglcontextlost', (event) => { event.preventDefault(); lost = true; document.body.classList.add('no-gl'); });
+    const resize = () => {
+      const scale = Math.min(devicePixelRatio || 1, 1.5) * .55;
+      canvas.width = Math.max(2, Math.round(innerWidth * scale));
+      canvas.height = Math.max(2, Math.round(innerHeight * scale));
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    };
+    const draw = (now, ease) => {
+      for (let c = 0; c < 2; c += 1) for (let k = 0; k < 3; k += 1) colors[c][k] += (target[c][k] - colors[c][k]) * ease;
+      gl.uniform2f(uniforms.r, canvas.width, canvas.height);
+      gl.uniform1f(uniforms.t, now / 1000);
+      gl.uniform3fv(uniforms.a, colors[0]);
+      gl.uniform3fv(uniforms.b, colors[1]);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    };
+    const loop = (now) => {
+      if (lost) return;
+      if (!document.hidden && !still()) draw(now, .035);
+      requestAnimationFrame(loop);
+    };
+    addEventListener('resize', () => { resize(); if (still()) draw(20000, 1); });
+    resize();
+    requestAnimationFrame(loop);
+    return {
+      setMood(name) {
+        target = MOODS[name] ?? MOODS.lime;
+        if (still() && !lost) draw(20000, 1);
+      },
+    };
+  })();
+
+  /* ---------- Costellazione (titolo e chiusura) ---------- */
+  function constellation(canvas, count) {
+    const ctx = canvas.getContext('2d');
+    let width = 0; let height = 0; let frame = 0; let points = [];
+    const pointer = { x: -9999, y: -9999 };
+    const resize = () => {
+      const ratio = Math.min(devicePixelRatio || 1, 2);
+      width = canvas.clientWidth; height = canvas.clientHeight;
+      canvas.width = width * ratio; canvas.height = height * ratio;
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    };
+    const seed = () => {
+      points = Array.from({ length: count }, (_, index) => ({
+        x: Math.random() * width, y: Math.random() * height,
+        vx: (Math.random() - .5) * .28, vy: (Math.random() - .5) * .28,
+        repo: index < D.counts.total, type: D.repos[index]?.t,
+      }));
+    };
+    const render = () => {
+      ctx.clearRect(0, 0, width, height);
+      const reach = Math.min(170, width * .16 + 60);
+      for (let i = 0; i < points.length; i += 1) {
+        const a = points[i];
+        for (let j = i + 1; j < points.length; j += 1) {
+          const b = points[j];
+          const distance = Math.hypot(a.x - b.x, a.y - b.y);
+          if (distance < reach) {
+            ctx.strokeStyle = `rgba(182,243,107,${(1 - distance / reach) * .2})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+        const near = Math.hypot(a.x - pointer.x, a.y - pointer.y) < 150;
+        ctx.fillStyle = a.repo ? TYPE_COLORS[a.type] : 'rgba(255,255,255,.5)';
+        ctx.globalAlpha = a.repo ? (a.type === 'fork' ? .5 : .95) : .5;
+        ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = a.repo ? 14 : 0;
+        ctx.beginPath(); ctx.arc(a.x, a.y, (a.repo ? 2.6 : 1.3) * (near ? 1.8 : 1), 0, Math.PI * 2); ctx.fill();
+        ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+      }
+    };
+    const step = () => {
+      for (const point of points) {
+        const dx = point.x - pointer.x; const dy = point.y - pointer.y;
+        const distance = Math.hypot(dx, dy) || 1;
+        if (distance < 150) { point.x += (dx / distance) * .7; point.y += (dy / distance) * .7; }
+        point.x += point.vx; point.y += point.vy;
+        if (point.x < -20) point.x = width + 20; if (point.x > width + 20) point.x = -20;
+        if (point.y < -20) point.y = height + 20; if (point.y > height + 20) point.y = -20;
+      }
+      render();
+      frame = requestAnimationFrame(step);
+    };
+    const onMove = (event) => { const box = canvas.getBoundingClientRect(); pointer.x = event.clientX - box.left; pointer.y = event.clientY - box.top; };
+    const onResize = () => {
+      const before = { width, height };
+      resize();
+      // Le stelle seguono la nuova dimensione invece di restare nell'angolo.
+      for (const point of points) { point.x *= width / (before.width || width); point.y *= height / (before.height || height); }
+      render();
+    };
+    return {
+      enter() {
+        resize(); seed();
+        addEventListener('pointermove', onMove); addEventListener('resize', onResize);
+        if (still()) render(); else frame = requestAnimationFrame(step);
+      },
+      leave() { cancelAnimationFrame(frame); removeEventListener('pointermove', onMove); removeEventListener('resize', onResize); },
+    };
+  }
+
+  /* ---------- Scene ---------- */
+  const scenes = {};
+  scenes['s-title'] = constellation($('#stars-title'), 70);
+  scenes['s-end'] = constellation($('#stars-end'), 70);
+
+  // 01 · query digitate
+  scenes['s-mystery'] = (() => {
+    const output = $('#typed');
+    const queries = ['site:github.com/maxeo', 'site:github.com/maxeo/ctop', '"maxeo" github', '"maxeo/ctop"'];
+    const clock = timers();
+    const type = (index, length) => {
+      const query = queries[index % queries.length];
+      output.textContent = query.slice(0, length);
+      if (length < query.length) clock.after(55, () => type(index, length + 1));
+      else clock.after(1700, () => type(index + 1, 0));
+    };
+    return {
+      enter() { if (still()) output.textContent = queries[0]; else type(0, 0); },
+      leave() { clock.clear(); },
+    };
+  })();
+
+  // 02 · contatori
+  scenes['s-numbers'] = (() => {
+    const counters = $$('#s-numbers [data-count]');
+    let frame = 0;
+    return {
+      enter() {
+        const targets = counters.map((node) => ({ node, to: Number(read(node.dataset.count)), from: Number(node.dataset.from ?? 0) }));
+        const paint = (progress) => targets.forEach(({ node, to, from }) => { node.textContent = String(Math.round(from + (to - from) * progress)); });
+        if (still()) { paint(1); return; }
+        const start = performance.now() + 450;
+        const tick = (now) => {
+          const linear = Math.min(1, Math.max(0, (now - start) / 1500));
+          paint(1 - (1 - linear) ** 4);
+          if (linear < 1) frame = requestAnimationFrame(tick);
+        };
+        paint(0);
+        frame = requestAnimationFrame(tick);
+      },
+      leave() { cancelAnimationFrame(frame); },
+    };
+  })();
+
+  // 03 · timeline costruita dai dati
+  (() => {
+    const svg = $('#timeline');
+    const first = 2011; const last = 2026; const left = 60; const right = 1150; const baseline = 262;
+    const x = (year) => left + ((year - first) / (last - first)) * (right - left);
+    svg.append(svgEl('line', { class: 'tl-axis', x1: left - 26, y1: baseline, x2: right + 26, y2: baseline }));
+    let order = 0;
+    for (let year = first; year <= last; year += 1) {
+      const label = svgEl('text', { class: 'tl-year', x: x(year), y: baseline + 20 });
+      label.textContent = year;
+      svg.append(label);
+      const repos = D.repos.filter((repo) => repo.y === year).sort((a, b) => a.c.localeCompare(b.c));
+      repos.forEach((repo, index) => {
+        const block = svgEl('rect', { class: `tl-block t-${repo.t}`, x: x(year) - 15, y: baseline - 6 - (index + 1) * 13, width: 30, height: 10, rx: 2.5 });
+        block.style.setProperty('--i', order); order += 1;
+        const title = svgEl('title'); title.textContent = `${repo.n} · ${TYPE_LABELS[repo.t]}`;
+        block.append(title); svg.append(block);
+      });
+      if (repos.length) {
+        const count = svgEl('text', { class: 'tl-count', x: x(year), y: baseline - 16 - repos.length * 13 });
+        count.textContent = repos.length; count.style.setProperty('--i', 0);
+        svg.append(count);
+      }
+    }
+    const flag = svgEl('text', { class: 'tl-label', x: x(first) - 14, y: baseline - 22 });
+    flag.textContent = 'Account creato'; flag.style.setProperty('--i', 0);
+    svg.append(flag);
+    D.wayback.forEach((capture, index) => {
+      const cx = left + ((capture.t - first) / (last - first)) * (right - left);
+      const row = baseline + 50 + (index % 3) * 27;
+      const flip = cx > 960;
+      const guide = svgEl('line', { class: 'tl-guide tl-mark', x1: cx, y1: baseline + 28, x2: cx, y2: row - 8 });
+      const mark = svgEl('rect', { class: 'tl-mark', x: cx - 5, y: row - 8, width: 10, height: 10, transform: `rotate(45 ${cx} ${row - 3})` });
+      const label = svgEl('text', { class: 'tl-label', x: flip ? cx - 12 : cx + 12, y: row + 1, 'text-anchor': flip ? 'end' : 'start' });
+      label.textContent = `${capture.label} · ${capture.date}`;
+      for (const node of [guide, mark, label]) { node.style.setProperty('--i', index + 1); svg.append(node); }
+    });
+  })();
+
+  // 04 · galassia
+  scenes['s-galaxy'] = (() => {
+    const canvas = $('#galaxy');
+    const stage = canvas.parentElement;
+    const info = $('#galaxy-info');
+    const ctx = canvas.getContext('2d');
+    const rings = { active: .34, archived: .62, fork: .9 };
+    const speeds = { active: .16, archived: -.09, fork: .055 };
+    const groups = { active: [], archived: [], fork: [] };
+    for (const repo of D.repos) groups[repo.t].push(repo);
+    const nodes = Object.entries(groups).flatMap(([type, list]) => list.map((repo, index) => ({ repo, type, offset: (index / list.length) * Math.PI * 2 + (type === 'archived' ? .4 : 0), x: 0, y: 0 })));
+    $('#galaxy-list').append(...D.repos.map((repo) => el('li', '', `${repo.n}: ${TYPE_LABELS[repo.t]}`)));
+    let width = 0; let height = 0; let frame = 0; let clock = 0; let previous = 0; let hovered = null;
+    const describe = (node) => {
+      const [label, name, detail] = info.children;
+      if (!node) { label.textContent = 'Passa sopra un pianeta o toccalo'; name.textContent = 'maxeo'; detail.textContent = 'Ogni punto è un repository pubblico.'; return; }
+      const { repo } = node;
+      label.textContent = TYPE_LABELS[repo.t] + (repo.a && repo.t === 'fork' ? ' · archiviato' : '');
+      name.textContent = repo.n;
+      detail.textContent = [`creato nel ${repo.y}`, repo.l, repo.up ? `fork di ${repo.up}` : null].filter(Boolean).join(' · ');
+    };
+    const resize = () => {
+      const ratio = Math.min(devicePixelRatio || 1, 2);
+      width = stage.clientWidth; height = stage.clientHeight;
+      canvas.width = width * ratio; canvas.height = height * ratio;
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    };
+    const render = () => {
+      const cx = width / 2; const cy = height / 2;
+      const rx = Math.min(width / 2 - 14, height * .92); const ry = Math.min(height / 2 - 14, rx * .72);
+      ctx.clearRect(0, 0, width, height);
+      for (const [type, radius] of Object.entries(rings)) {
+        ctx.strokeStyle = type === 'fork' ? 'rgba(255,143,177,.3)' : 'rgba(255,255,255,.13)';
+        ctx.setLineDash(type === 'fork' ? [4, 7] : []);
+        ctx.beginPath(); ctx.ellipse(cx, cy, rx * radius, ry * radius, 0, 0, Math.PI * 2); ctx.stroke();
+      }
+      ctx.setLineDash([]);
+      const glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, ry * .3);
+      glow.addColorStop(0, 'rgba(182,243,107,.9)'); glow.addColorStop(.35, 'rgba(182,243,107,.25)'); glow.addColorStop(1, 'rgba(182,243,107,0)');
+      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(cx, cy, ry * .3, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#11170b'; ctx.font = `800 ${Math.max(11, ry * .075)}px Inter, "Segoe UI", sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('maxeo', cx, cy);
+      for (const node of nodes) {
+        const angle = node.offset + clock * speeds[node.type];
+        node.x = cx + Math.cos(angle) * rx * rings[node.type];
+        node.y = cy + Math.sin(angle) * ry * rings[node.type];
+      }
+      for (const node of [...nodes].sort((a, b) => a.y - b.y)) {
+        const active = node === hovered;
+        const depth = .75 + ((node.y - (cy - ry)) / (2 * ry)) * .5;
+        const radius = (node.type === 'fork' ? 7 : 5.5) * depth * (active ? 1.7 : 1);
+        ctx.fillStyle = TYPE_COLORS[node.type]; ctx.shadowColor = TYPE_COLORS[node.type]; ctx.shadowBlur = active ? 28 : 12;
+        ctx.globalAlpha = hovered && !active ? .35 : 1;
+        ctx.beginPath(); ctx.arc(node.x, node.y, radius, 0, Math.PI * 2); ctx.fill();
+        ctx.shadowBlur = 0;
+        if (active || node.type === 'fork') {
+          ctx.fillStyle = '#f2f3f7'; ctx.font = `600 ${active ? 13 : 11}px ui-monospace, Consolas, monospace`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+          ctx.fillText(node.repo.n, Math.min(width - 60, Math.max(60, node.x)), node.y - radius - 7);
+        }
+        ctx.globalAlpha = 1;
+      }
+    };
+    const loop = (now) => {
+      if (!hovered) clock += Math.min(64, now - previous) / 1000;
+      previous = now;
+      render();
+      frame = requestAnimationFrame(loop);
+    };
+    const pick = (event) => {
+      const box = canvas.getBoundingClientRect();
+      const px = event.clientX - box.left; const py = event.clientY - box.top;
+      let best = null; let bestDistance = event.pointerType === 'touch' ? 34 : 22;
+      for (const node of nodes) {
+        const distance = Math.hypot(node.x - px, node.y - py);
+        if (distance < bestDistance) { best = node; bestDistance = distance; }
+      }
+      if (best !== hovered) { hovered = best; describe(best); canvas.style.cursor = best ? 'pointer' : 'default'; if (still()) render(); }
+    };
+    const onResize = () => { resize(); render(); };
+    canvas.addEventListener('pointermove', pick);
+    canvas.addEventListener('pointerdown', pick);
+    canvas.addEventListener('pointerleave', (event) => { if (event.pointerType !== 'touch') { hovered = null; describe(null); if (still()) render(); } });
+    return {
+      enter() {
+        hovered = null; describe(null); resize();
+        addEventListener('resize', onResize);
+        if (still()) { clock = 3; render(); } else { previous = performance.now(); frame = requestAnimationFrame(loop); }
+      },
+      leave() { cancelAnimationFrame(frame); removeEventListener('resize', onResize); },
+    };
+  })();
+
+  // 06 · matrice
+  (() => {
+    const host = $('#matrix');
+    const readout = $('#matrix-readout');
+    const idle = readout.textContent;
+    host.style.setProperty('--cols', D.matrix.rows.length);
+    const columns = D.matrix.rows.map(() => []);
+    D.matrix.agents.forEach((agent, rowIndex) => {
+      const row = el('div', 'm-row');
+      if (agent === 'googlebot-smartphone') row.classList.add('hot');
+      const cells = el('div', 'm-cells');
+      D.matrix.rows.forEach((page, columnIndex) => {
+        const state = page.cells[rowIndex];
+        const cell = el('button', `m-cell${state === 'noindex' ? ' bad' : ''}`);
+        cell.type = 'button';
+        cell.style.setProperty('--c', columnIndex); cell.style.setProperty('--r', rowIndex);
+        const message = `${page.name}${page.fork ? ' (fork)' : ''} · ${AGENT_LABELS[agent]} → ${state === 'noindex' ? '200 con <meta name="robots" content="noindex, follow">' : state === 'ok' ? '200, nessuna direttiva robots' : 'risposta non valida'}`;
+        cell.setAttribute('aria-label', message);
+        const show = () => { readout.textContent = message; columns[columnIndex].forEach((item) => item.classList.add('col-hot')); };
+        const hide = () => { columns[columnIndex].forEach((item) => item.classList.remove('col-hot')); };
+        cell.addEventListener('pointerenter', show); cell.addEventListener('focus', show); cell.addEventListener('click', show);
+        cell.addEventListener('pointerleave', hide); cell.addEventListener('blur', hide);
+        columns[columnIndex].push(cell);
+        cells.append(cell);
+      });
+      row.append(el('span', '', AGENT_LABELS[agent]), cells);
+      host.append(row);
+    });
+    host.addEventListener('pointerleave', () => { readout.textContent = idle; });
+  })();
+
+  // 07 · simulazione delle richieste
+  scenes['s-crawler'] = (() => {
+    const sim = $('#sim');
+    const lanes = $$('.lane', sim);
+    const chips = $$('[data-repo]', sim);
+    const clock = timers();
+    let repo = 'ctop';
+    const stateFor = (agent) => {
+      const page = D.matrix.rows.find((row) => row.name === repo);
+      return page?.cells[D.matrix.agents.indexOf(agent)] ?? 'ok';
+    };
+    const play = () => {
+      clock.clear();
+      lanes.forEach((lane, index) => {
+        lane.className = 'lane';
+        const blocked = stateFor(lane.dataset.agent) === 'noindex';
+        const code = $('code', lane); const verdict = $('.verdict', lane);
+        code.textContent = `GET /maxeo/${repo}`; verdict.textContent = '';
+        const base = index * 420;
+        clock.after(base + 200, () => lane.classList.add('req'));
+        clock.after(base + 1000, () => lane.classList.add('hit-server'));
+        clock.after(base + 1300, () => { lane.classList.remove('req', 'hit-server'); lane.classList.add('res'); });
+        clock.after(base + 2100, () => {
+          lane.classList.add('done', blocked ? 'blocked' : 'ok');
+          code.textContent = blocked ? '200 · <meta name="robots" content="noindex, follow">' : '200 · nessun meta robots';
+          verdict.textContent = blocked ? 'noindex' : 'indicizzabile';
+        });
+      });
+    };
+    chips.forEach((chip) => chip.addEventListener('click', () => {
+      repo = chip.dataset.repo;
+      chips.forEach((item) => item.classList.toggle('on', item === chip));
+      play();
+    }));
+    $('#sim-replay').addEventListener('click', play);
+    return { enter() { clock.after(700, play); }, leave() { clock.clear(); } };
+  })();
+
+  // 09 · terminale
+  scenes['s-anomalies'] = (() => {
+    const output = $('#term');
+    const clock = timers();
+    const lines = [
+      ['', '$ node scripts/diagnose.mjs'],
+      ['dim', `dns   maxeo.it → ${D.site.ip}`],
+      ['', 'GET   https://maxeo.it/'],
+      ['err', `      ${D.site.error} ${D.site.ip}:443`],
+      ['', 'GET   http://maxeo.it/'],
+      ['err', `      ${D.site.error} ${D.site.ip}:80`],
+      ['dim', '# il DNS risponde, il server no'],
+    ];
+    const print = (index) => {
+      if (index >= lines.length) return;
+      const [tone, text] = lines[index];
+      const line = el('span', tone, `${text}\n`);
+      output.append(line);
+      clock.after(tone ? 380 : 620, () => print(index + 1));
+    };
+    return {
+      enter() { output.textContent = ''; clock.after(800, () => print(0)); },
+      leave() { clock.clear(); },
+    };
+  })();
+
+  // 12 · anteprima del portfolio
+  (() => {
+    const grid = $('#mock-grid');
+    for (const repo of D.repos) {
+      const card = el('div', `mock-card ${repo.t}`);
+      card.append(el('small', '', repo.t === 'fork' ? 'fork' : repo.t === 'archived' ? 'archiviato' : 'attivo'), el('b', '', repo.n));
+      grid.append(card);
+    }
+  })();
+
+  /* ---------- Motore delle slide ---------- */
+  const slides = $$('.slide');
+  const counter = $('#counter'); const progress = $('#progress'); const hudTitle = $('#hud-title');
+  const overview = $('#overview'); const overviewGrid = $('#overview-grid'); const overviewButton = $('#btn-overview');
+  const previousButton = $('#btn-prev'); const nextButton = $('#btn-next');
+  let current = -1;
+  let busy = false;
+
+  slides.forEach((slide, index) => {
+    slide.inert = true;
+    slide.setAttribute('aria-label', `${index + 1} di ${slides.length}: ${slide.dataset.title}`);
+    const card = el('button', 'ov-card');
+    card.type = 'button';
+    card.append(el('small', '', String(index + 1).padStart(2, '0')), el('b', '', slide.dataset.title));
+    card.addEventListener('click', () => { toggleOverview(false); go(index); });
+    overviewGrid.append(card);
+  });
+
+  function show(index, direction) {
+    const previous = slides[current];
+    const next = slides[index];
+    if (previous) {
+      previous.style.setProperty('--dir', -direction);
+      previous.classList.remove('is-active');
+      previous.inert = true;
+      scenes[previous.id]?.leave?.();
+    }
+    next.style.setProperty('--dir', direction);
+    next.classList.add('is-active');
+    next.inert = false;
+    next.scrollTop = 0;
+    current = index;
+    counter.textContent = `${index + 1} / ${slides.length}`;
+    hudTitle.textContent = next.dataset.title;
+    progress.style.width = `${(index / (slides.length - 1)) * 100}%`;
+    previousButton.disabled = index === 0;
+    nextButton.disabled = index === slides.length - 1;
+    $$('.ov-card', overviewGrid).forEach((card, cardIndex) => card.classList.toggle('current', cardIndex === index));
+    document.title = index === 0 ? 'Il profilo invisibile' : `${next.dataset.title} · Il profilo invisibile`;
+    if (location.hash !== `#${index + 1}`) history.replaceState(null, '', `#${index + 1}`);
+    background.setMood(next.dataset.mood);
+    scenes[next.id]?.enter?.();
+  }
+
+  function go(index, instant = false) {
+    const target = Math.max(0, Math.min(slides.length - 1, index));
+    if (target === current || busy) return;
+    const direction = target > current ? 1 : -1;
+    if (!instant && !still() && document.startViewTransition) {
+      busy = true;
+      root.dataset.vt = slides[target].dataset.vt || 'push';
+      root.dataset.dir = direction;
+      root.classList.add('vt');
+      const transition = document.startViewTransition(() => show(target, direction));
+      transition.finished.catch(() => {}).finally(() => { root.classList.remove('vt'); busy = false; });
+    } else {
+      show(target, direction);
+    }
+  }
+
+  function toggleOverview(force) {
+    const open = force ?? overview.hidden;
+    overview.hidden = !open;
+    overviewButton.setAttribute('aria-expanded', String(open));
+    if (open) $('.ov-card.current', overviewGrid)?.focus();
+  }
+
+  function toggleFullscreen() {
+    if (document.fullscreenElement) document.exitFullscreen?.();
+    else root.requestFullscreen?.().catch(() => {});
+  }
+
+  previousButton.addEventListener('click', () => go(current - 1));
+  nextButton.addEventListener('click', () => go(current + 1));
+  overviewButton.addEventListener('click', () => toggleOverview());
+  $('#btn-full').addEventListener('click', toggleFullscreen);
+  overview.addEventListener('click', (event) => { if (event.target === overview) toggleOverview(false); });
+
+  addEventListener('keydown', (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const key = event.key;
+    if (key === 'Escape') { toggleOverview(false); return; }
+    if (key === 'o' || key === 'O') { toggleOverview(); return; }
+    if (key === 'f' || key === 'F') { toggleFullscreen(); return; }
+    if (!overview.hidden) return;
+    const onControl = event.target instanceof Element && event.target.closest('button, a, input');
+    if (key === 'ArrowRight' || key === 'ArrowDown' || key === 'PageDown' || (key === ' ' && !onControl)) { event.preventDefault(); go(current + 1); }
+    else if (key === 'ArrowLeft' || key === 'ArrowUp' || key === 'PageUp' || key === 'Backspace') { event.preventDefault(); go(current - 1); }
+    else if (key === 'Home') { event.preventDefault(); go(0); }
+    else if (key === 'End') { event.preventDefault(); go(slides.length - 1); }
+  });
+
+  // Clic sulle aree libere della slide: destra avanti, sinistra indietro.
+  const deck = $('#deck');
+  let swipe = null;
+  deck.addEventListener('pointerdown', (event) => {
+    swipe = event.target.closest('[data-interactive], button, a') ? null : { x: event.clientX, y: event.clientY, time: performance.now() };
+  });
+  deck.addEventListener('pointerup', (event) => {
+    if (!swipe) return;
+    const dx = event.clientX - swipe.x; const dy = event.clientY - swipe.y;
+    const quick = performance.now() - swipe.time < 700;
+    swipe = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) { go(current + (dx < 0 ? 1 : -1)); return; }
+    if (quick && Math.abs(dx) < 8 && Math.abs(dy) < 8 && !String(getSelection())) go(current + (event.clientX > innerWidth * .3 ? 1 : -1));
+  });
+  deck.addEventListener('pointercancel', () => { swipe = null; });
+
+  addEventListener('hashchange', () => {
+    const index = Number.parseInt(location.hash.slice(1), 10) - 1;
+    if (Number.isInteger(index) && index !== current) go(index);
+  });
+  motionQuery.addEventListener?.('change', () => { const index = current; current = -1; scenes[slides[index].id]?.leave?.(); slides[index].classList.remove('is-active'); show(index, 1); });
+
+  const initial = Number.parseInt(location.hash.slice(1), 10) - 1;
+  go(Number.isInteger(initial) ? initial : 0, true);
+})();
+</script>
+</body>
+</html>

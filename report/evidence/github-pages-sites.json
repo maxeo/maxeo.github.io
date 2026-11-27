@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-11-27T18:23:10.734Z",
+  "userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+  "rootFiles": [
+    {
+      "url": "https://maxeo.github.io/",
+      "status": 404,
+      "finalUrl": "https://maxeo.github.io/",
+      "title": "Site not found &middot; GitHub Pages",
+      "description": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    },
+    {
+      "url": "https://maxeo.github.io/robots.txt",
+      "status": 404,
+      "finalUrl": "https://maxeo.github.io/robots.txt",
+      "title": "Site not found &middot; GitHub Pages",
+      "description": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    },
+    {
+      "url": "https://maxeo.github.io/sitemap.xml",
+      "status": 404,
+      "finalUrl": "https://maxeo.github.io/sitemap.xml",
+      "title": "Site not found &middot; GitHub Pages",
+      "description": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    }
+  ],
+  "pages": [
+    {
+      "repo": "leggio",
+      "url": "https://maxeo.github.io/leggio/",
+      "status": 200,
+      "finalUrl": "https://maxeo.github.io/leggio/",
+      "title": "Leggio",
+      "description": "Esempio del lettore Leggio: audiolibri con il testo sincronizzato.",
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": [
+        "https://github.com/maxeo/leggio"
+      ]
+    },
+    {
+      "repo": "ultima-alba-di-dalmasca",
+      "url": "https://maxeo.github.io/ultima-alba-di-dalmasca/",
+      "status": 200,
+      "finalUrl": "https://maxeo.github.io/ultima-alba-di-dalmasca/",
+      "title": "L'ultima alba di Dalmasca",
+      "description": "Audiolibro del romanzo di fan tratto da Final Fantasy XII.",
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": [
+        "https://github.com/maxeo/ultima-alba-di-dalmasca"
+      ]
+    },
+    {
+      "repo": "3dprint-guide",
+      "url": "https://maxeo.github.io/3dprint-guide/",
+      "status": 200,
+      "finalUrl": "https://maxeo.github.io/3dprint-guide/",
+      "title": "Guide di stampa 3D · maxeo",
+      "description": "Istruzioni di stampa e montaggio dei progetti 3D di maxeo, con vista 3D interattiva.",
+      "robotsMeta": null,
+      "canonical": null,
+      "hasJsonLd": false,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    },
+    {
+      "repo": "timer-alessandro",
+      "url": "https://maxeo.github.io/timer-alessandro/",
+      "status": 200,
+      "finalUrl": "https://maxeo.github.io/timer-alessandro/",
+      "title": "timer-alessandro",
+      "description": null,
+      "robotsMeta": null,
+      "canonical": "https://maxeo.github.io/timer-alessandro/",
+      "hasJsonLd": true,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    },
+    {
+      "repo": "tynamic",
+      "url": "https://maxeo.github.io/tynamic/",
+      "status": 200,
+      "finalUrl": "https://maxeo.github.io/tynamic/",
+      "title": "Tynamic | tynamic",
+      "description": null,
+      "robotsMeta": null,
+      "canonical": "https://maxeo.github.io/tynamic/",
+      "hasJsonLd": true,
+      "linksToGithubProfile": false,
+      "linksToGithubRepos": []
+    }
+  ]
+}

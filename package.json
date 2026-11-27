@@ -1,0 +1,15 @@
+{
+  "name": "maxeo-github-indexing-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Report sull'indicizzazione GitHub e portfolio statico dei repository pubblici",
+  "scripts": {
+    "diagnose": "node scripts/diagnose.mjs",
+    "wayback": "node scripts/wayback.mjs",
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "build": "node scripts/build.mjs && node scripts/build-presentation.mjs && node scripts/verify-build.mjs",
+    "build:presentation": "node scripts/build-presentation.mjs",
+    "serve": "node scripts/serve.mjs",
+    "verify-index": "node scripts/verify-index.mjs"
+  }
+}

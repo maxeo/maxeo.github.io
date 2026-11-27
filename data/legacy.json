@@ -1,0 +1,35 @@
+{
+  "source": "Wayback Machine CDX, consultato il 27 novembre 2026",
+  "items": [
+    {
+      "id": "animatoscana",
+      "name": "ANIMATOSCANA",
+      "kind": "repository-archive",
+      "capturedAt": "2018-06-13",
+      "summary": "La Wayback Machine conserva una cattura della pagina GitHub del 13 giugno 2018. Il repository non compare nello snapshot dei 27 repository pubblici acquisito il 27 novembre 2026.",
+      "archiveUrl": "https://web.archive.org/web/20180613045717/https://github.com/maxeo/ANIMATOSCANA"
+    },
+    {
+      "id": "maxeo-it",
+      "name": "maxeo.it",
+      "kind": "personal-site-archive",
+      "capturedAt": "2018-08-05 / 2024-07-13",
+      "summary": "Sono registrate catture della homepage del sito personale nel 2018 e nel 2024. Al controllo del 27 novembre 2026 il dominio rifiutava le connessioni HTTP e HTTPS.",
+      "archiveUrl": "https://web.archive.org/web/20240713061811/https://maxeo.it/",
+      "captures": [
+        "https://web.archive.org/web/20180805230330/https://maxeo.it/",
+        "https://web.archive.org/web/20240713061811/https://maxeo.it/"
+      ]
+    }
+  ],
+  "repositoryCaptures": {
+    "WebFrame": {
+      "capturedAt": "2018-06-12",
+      "archiveUrl": "https://web.archive.org/web/20180612210457/https://github.com/maxeo/WebFrame"
+    },
+    "maxeo": {
+      "capturedAt": "2020-08-08",
+      "archiveUrl": "https://web.archive.org/web/20200808162759/https://github.com/maxeo"
+    }
+  }
+}

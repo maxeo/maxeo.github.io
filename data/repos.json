@@ -1,0 +1,1031 @@
+{
+  "fetchedAt": "2026-11-27T19:58:42.570Z",
+  "source": "GitHub REST API (solo dati pubblici)",
+  "featured": [
+    {
+      "name": "leggio",
+      "title": "Leggio",
+      "summary": "Lettore web di audiolibri con il testo sincronizzato, per uno o più libri. Si installa con npm e si pubblica su GitHub Pages, con esempio da sfogliare.",
+      "imageAlt": "Il lettore con il testo che segue la voce",
+      "image": "leggio.svg"
+    },
+    {
+      "name": "ultima-alba-di-dalmasca",
+      "title": "L'ultima alba di Dalmasca",
+      "summary": "Romanzo di fan da Final Fantasy XII, scritto con modelli AI sotto la mia direzione, con lettore per l'audiolibro. Opera non ufficiale e non commerciale.",
+      "imageAlt": "Copertina animata con un'alba",
+      "image": "ultima-alba-di-dalmasca.svg"
+    },
+    {
+      "name": "3dprint-guide",
+      "title": "Guide di stampa 3D",
+      "summary": "Oggetti progettati in Blender e stampati in 3D, ognuno con la sua guida interattiva di stampa e montaggio e il modello da ruotare ed esplodere.",
+      "imageAlt": "Guide di stampa 3D: dieci progetti che si alternano montati ed esplosi",
+      "image": "3dprint-guide.svg"
+    },
+    {
+      "name": "ha-vicohome",
+      "title": "VicoHome per Home Assistant",
+      "summary": "Integrazione per camere e campanelli VicoHome: live WebRTC nel player di Home Assistant, eventi istantanei via push, archivio locale delle registrazioni e una scheda con gli eventi e le loro foto.",
+      "imageAlt": "Eventi del campanello con foto, icona e ora",
+      "image": "ha-vicohome.svg"
+    },
+    {
+      "name": "ctop",
+      "title": "ctop",
+      "summary": "Fork mantenuto di ctop, il top per i container Docker: correzioni di sicurezza, Go aggiornato e build per Linux, macOS e Windows.",
+      "imageAlt": "Tabella dei container con le barre della CPU",
+      "image": "ctop.svg"
+    },
+    {
+      "name": "autoconvert-tz-gf",
+      "title": "autoconvert-tz-gf",
+      "summary": "Google Apps Script che rigenera un Google Form dagli orari di un foglio di calcolo: chi risponde sceglie il proprio fuso e vede le disponibilità già convertite nella sua ora locale.",
+      "imageAlt": "Orari di un foglio di calcolo convertiti nelle sezioni di un Google Form, una per fuso orario",
+      "image": "autoconvert-tz-gf.svg"
+    }
+  ],
+  "profile": {
+    "login": "maxeo",
+    "name": "Matteo Burbui",
+    "bio": null,
+    "blog": "maxeo.it",
+    "location": null,
+    "avatar_url": "https://avatars.githubusercontent.com/u/1086727?v=4",
+    "html_url": "https://github.com/maxeo",
+    "public_repos": 27,
+    "followers": 1,
+    "following": 2,
+    "created_at": "2011-09-28T12:03:56Z",
+    "links": [
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://it.linkedin.com/in/matteo-burbui-667828213"
+      },
+      {
+        "id": "greasyfork",
+        "label": "Greasy Fork",
+        "url": "https://greasyfork.org/it/users/88678-mattealex"
+      },
+      {
+        "id": "web",
+        "label": "Sito web",
+        "url": "https://maxeo.it"
+      }
+    ]
+  },
+  "repositories": [
+    {
+      "name": "Ava",
+      "full_name": "maxeo/Ava",
+      "html_url": "https://github.com/maxeo/Ava",
+      "description": "An Android voice assistant for Home Assistant using the ESPHome protocol",
+      "homepage": null,
+      "created_at": "2026-11-27T17:14:29Z",
+      "updated_at": "2026-11-27T17:14:30Z",
+      "pushed_at": "2026-11-27T17:24:09Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": true,
+      "type": "fork",
+      "topics": [],
+      "language": null,
+      "languages": {
+        "Kotlin": 330614,
+        "C": 166241,
+        "C++": 52238,
+        "Starlark": 4215,
+        "CMake": 3213,
+        "Makefile": 1678
+      },
+      "license": "Apache-2.0",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": {
+        "full_name": "brownard/Ava",
+        "html_url": "https://github.com/brownard/Ava",
+        "description": "An Android voice assistant for Home Assistant using the ESPHome protocol"
+      },
+      "demo": null,
+      "readme": {
+        "length": 5115,
+        "truncated": false,
+        "text": "# Android Voice Assistant (Ava)\n\nExperimental Android voice assistant for [Home Assistant][homeassistant] that uses the [ESPHome][esphome] protocol.\n\nIntended for turning your existing Android wall panel or similar into a local voice assistant for controlling your smart home using Home Assistant.\n\n⚠️**Warning: This app is intended for 'static' local devices like a wall panel on a trusted network, it is not suitable for your mobile device (though it probably will work) for the following reasons**⚠️\n- It exposes a port to allow incoming connections from Home Assistant with no authentication whatsoever (the device is the server in the ESPHome API) so shouldn't be used on any untrusted networks. Additionally the device needs to be reachable from Home Assistant for the app to function, which probably means the device will need to remain on the local network.\n- It is constantly using the microphone to listen for the wake word, which is not only a privacy issue but also a battery drain. Android does not allow non-system apps to listen 'passively' like the built in assistants.\n\nRequires Android 8 or above.\n\n[![paypal](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?business=EU5MC92FG3JF6&no_recurring=0&currency_code=GBP)\n\n# Implemented\n- Local wake word detection using up to two microWakeWord models\n- Stop word detection\n- Custom wake word support\n- Voice commands\n- Announcements and conversations\n- Media player\n- Microphone mute switch\n- Wake/preannounce sounds\n- Timers\n- [Tasker integration](docs/TASKER.md)\n- [Audio processing](docs/AUDIO_PROCESSING.md)\n\n# Todo\n- Improved Assist feedback on screen\n- Display media playback status on screen\n\n# Setup\n- Install and run the app\n- Optionally change the satellite name and port settings\n- Start the satellite service, it will continue to run in the background until manually stopped.\n- In Home Assistant:\n  - Add or open the ESPHome integration\n  - The satellite should be auto-detected in most cases, if not, manually add the satellite using the device's IP address and configured port (Default: 6053)\n  - Complete the voice assistant setup wizard\n \n# App Settings\nOnce connected, the satellite is fully configurable from within Home Assistant as a ESPHome voice satellite and media player, however some settings can also be changed from within the app.\n\n- Name: The display name of the satellite. Requires service restart\n- Port: The port to listen on. Requires service restart\n- Autostart service: Whether to automatically start the satellite service on application start\n- Wake word 1 and Wake word 2: The wake words to use (second is optional). Note that changing this in the app does immediately change the wake word, however currently the change is not reflected in Home Assistant. It is recommended to change the wake word from Home Assistant to ensure the configuration remains in sync.\n- Custom wake words: Specify a directory on the device containing custom wake word models\n- Enable wake sound: Whether to play a sound when the satellite is woken by a wake word\n- Custom timer sound: Specify an audio file to play instead of the default one\n- Repeat timer sound: By default, the timer sound is repeated until stopped by the user\n\n# Logs\n\nLogs for the app can be sent to and displayed in Home Assistant's logs to help troubleshooting. See here for instructions on how to enable - [Obtaining logs from the device](https://www.home-assistant.io/integrations/esphome/#obtaining-logs-from-the-device)\n\n# Custom wake word models\nThe app includes a default [set of wake words](https://github.com/brownard/Ava/tree/master/app/src/main/assets/wakeWords), however you can also specify a directory containing custom wake words supported by microWakeWord.  \nCreate a directory on your device, copy the wake word model(s) as well as valid json file(s) describing each model ([example](https://github.com/brownard/Ava/blob/master/app/src/main/assets/wakeWords/okay_nabu.json)), a minimum valid example json is:\n```\n{\n  \"type\": \"micro\",\n  \"wake_word\": \"Custom Wake Word\",\n  \"model\": \"custom_wakeword.tflite\",\n  \"micro\": {\n    \"probability_cutoff\": 0.97,\n    \"sliding_window_size\": 5\n  }\n}\n```\nChoose the directory in the 'Custom wake words' setting in the app. The wake word(s) in the directory should now be selectable in the app, however you will need to restart the service in order for the new wake words to show in Home Assistant.  \n**If your custom wake words do not appear, double check you have included a valid json file with at least the properties shown above.**\n\n# Development\n1. Clone the repo\n2. Open in Android Studio\n\n# Debugging on an emulated device\nYou will need to redirect incoming connections on the server port to the emulated device\n1. From a terminal run `telnet localhost 5554` to telnet into the emulator\n2. Enter your auth token if required\n3. Run `redir add tcp:6053:6053` to add a redirect for the server port (default 6053) to allow incoming connections to be routed to the device\n\n<!-- Links -->\n[homeassistant]: https://www.home-assistant.io/\n[esphome]: https://esphome.io/\n"
+      }
+    },
+    {
+      "name": "3dprint-supporto-muro-tablet",
+      "full_name": "maxeo/3dprint-supporto-muro-tablet",
+      "html_url": "https://github.com/maxeo/3dprint-supporto-muro-tablet",
+      "description": "Supporto a muro per tablet Teclast T65 come pannello Home Assistant (stampa 3D)",
+      "homepage": null,
+      "created_at": "2026-11-20T15:38:36Z",
+      "updated_at": "2026-11-20T15:39:23Z",
+      "pushed_at": "2026-11-20T15:39:18Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 365164,
+        "Python": 39476
+      },
+      "license": null,
+      "default_branch": "main",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/supporto-muro-tablet/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 2490,
+        "truncated": false,
+        "text": "# Supporto Muro Tablet T65\n\nCornice da parete per il tablet Teclast T65 (13,4\") usato come pannello di Home Assistant, montata su una scatola 503 aperta. Bordo bianco a filo (concept 4 in `concept/parete/`): il tablet entra da dietro nella cornice, tre fermi lo tengono sul vetro (due sopra, uno sotto, così la fotocamera frontale resta libera), il fondo si avvita al muro e la cornice si aggancia sopra.\n\n**Guida di stampa e montaggio:** [guida.html](guida.html) · online: https://maxeo.github.io/3dprint-guide/supporto-muro-tablet/guida.html\n\n## Pezzi\n\n| Sigla | File | Ingombro di stampa, mm | PLA, g (pieno) |\n|---|---|---|---|\n| P01 | `stl/P01_Fondo.stl` | 240 × 226,4 × 11 | 360 |\n| P02 | `stl/P02_Cornice_Sx.stl` | 171,2 × 231 × 16 | 42 |\n| P03 | `stl/P03_Cornice_Dx.stl` | 177,3 × 231 × 16 | 45 |\n\nLa cornice (340 × 231 × 16) non sta sul piatto da 250 × 250, quindi si stampa in due metà con la faccia sul piatto, senza supporti. Le metà si uniscono con un giunto a cuneo a 45° nascosto, sopra e sotto, chiuso da due viti M3×6 dal retro. Due viti M3×10 da sotto fissano la cornice al fondo. Il fondo va al muro con le viti della 503 (interasse 83,5) e due tasselli.\n\n## Cavo di alimentazione\n\nUna spina USB-C dritta non entra nella tasca da 12,5 mm a sinistra: serve un cavo con la spina a 90° laterale, per esempio UGREEN 20855 (USB-A → USB-C, 0,5 m). Il cavo sale lungo il bordo, passa dietro il tablet e arriva nel canale del fondo fino alla scatola, dove sta l'alimentatore USB-A.\n\n## Rigenerare\n\n```\n\"C:/Program Files/Blender Foundation/Blender 5.2/blender.exe\" -b --factory-startup --python blender/costruisci.py\n\"C:/Program Files/Blender Foundation/Blender 5.2/5.2/python/bin/python.exe\" dati/scrivi_spec.py\n\"C:/Program Files/Blender Foundation/Blender 5.2/5.2/python/bin/python.exe\" \"%USERPROFILE%/.claude/skills/guida-stampa-3d/scripts/build_guide.py\" dati/guida_spec.json\n```\n\n`costruisci.py` scrive gli STL, `blender/Supporto_Muro_Tablet_T65.blend` e `dati/geometria.json` con pesi, spigoli aperti e i controlli di interferenza (tablet, fotocamera posteriore, fondo e metà della cornice).\n\n## Note\n\n- Non ancora stampato. Posizione della presa USB-C, sporgenza della spina, posizione della scatola (`Y_SCATOLA`) e rilievo della fotocamera posteriore sono stime da verificare sul tablet vero.\n- I tasti di accensione e volume restano coperti: per usarli si toglie la cornice.\n- Mockup e schermata sono su una casa e una dashboard di esempio (`dati/dashboard_finta.html`).\n"
+      }
+    },
+    {
+      "name": "ha-vicohome",
+      "full_name": "maxeo/ha-vicohome",
+      "html_url": "https://github.com/maxeo/ha-vicohome",
+      "description": "VicoHome cameras and doorbells for Home Assistant: native WebRTC live view, instant push events, local recordings archive, events dashboard card",
+      "homepage": null,
+      "created_at": "2026-11-18T00:10:57Z",
+      "updated_at": "2026-11-18T00:11:15Z",
+      "pushed_at": "2026-11-18T00:13:43Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [],
+      "language": "Python",
+      "languages": {
+        "Python": 135555,
+        "JavaScript": 29595
+      },
+      "license": "MIT",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 7904,
+        "truncated": true,
+        "text": "# VicoHome for Home Assistant\n\n**English** · [Italiano](README.it.md)\n\nCustom integration for **VicoHome** cameras and doorbells (A4x/Addx platform), with a\n**native WebRTC live view** in the Home Assistant player.\n\nStatus: **0.6.0, experimental**. Tested on 17/11/2026 with a DB2 doorbell (battery powered): live view with\naudio, also with the doorbell on another network; recorded live views and clips archived locally.\n\n## What it does\n\nFor every camera in the account (shared ones included):\n\n| Entity | Source |\n|---|---|\n| Camera with **live view** (WebRTC) and still image | live: signaling through the cloud, video straight camera → browser; image: cloud cover or photo of the last event |\n| Battery, Wi-Fi signal, IP, Wi-Fi network | `/device/listuserdevices` |\n| Last event (AI tags, photo and HLS video in the attributes) | `/library/newselectlibrary` |\n| Recent event (on for 2 minutes after an event), charging, online, awake | same |\n| **Event** `event.*_activity`: `ring` (doorbell), `person`, `vehicle`, `pet`, `package`, `motion`, `live` (camera started, once the file is saved) | **instant FCM push** (measured ~1 s from the button press); as a fallback, new library items (30 s polling) |\n| Dashboard card **VicoHome: events** (`custom:vicohome-events-card`): events and live views with photo, label and time, as a list or a grid grouped by day; filter by period (today, yesterday, last 24 hours, 7 or 30 days, a single day or a range from the calendar) and by type, \"Load more\" to go back in time; tap one to open the video in a dialog | websocket command `vicohome/events` (archive + cloud, URLs signed for 1 hour); the JS is served from `/vicohome_static/` and always loaded |\n| **Local archive** (7 days by default, configurable) in `/config/vicohome/<entry>/`: every finished event is downloaded as MP4 + JPEG, and every live view watched is recorded | events: the library HLS remuxed by ffmpeg without re-encoding (the initial audio track stalls the player); live: ffmpeg reads the RTSP of the go2rtc bridge (video copied, audio to AAC) |\n| **Media browser** → VicoHome → camera: local archive + cloud clips not downloaded yet (☁) | archive served by `/api/vicohome/archive/...`, cloud clips remuxed on the fly by `/api/vicohome/clip/...` |\n\nPolling (every 30 s) only reads the cloud and **does not wake** battery cameras.\nThe live view does wake the camera: keeping it open drains the battery.\n\n## How the live view works\n\nTo be able to record, the live view goes through a **private go2rtc** (the binary shipped with HA, started\nby the integration on localhost with a STUN server; it does not touch the go2rtc managed by HA):\n\n```\nbrowser ──WebRTC──► go2rtc (ports 11985 API, 18564 RTSP, 18565 WebRTC) ──WebRTC/WHEP──► HA ──wss A4x──► cloud ──► camera\n                       │\n                       └──RTSP──► ffmpeg ──► /config/vicohome/<entry>/YYYYMMDD-hhmmss_<sn>_live.mp4\n```\n\n- go2rtc pulls the camera from `/api/vicohome/whep/<key>/...` (random key at every start): HA forwards\n  the offer over the A4x signaling (compressed \"KISS\" SDP) and returns the camera's answer.\n- The camera always answers audio = mid 0 and video = mid 1, while go2rtc offers video first: the offer\n  is reordered and the answer mapped back to go2rtc's mids.\n- A camera that is waking up may announce itself twice (`PEER_IN`): the offer is then sent again.\n- When the live view closes, ffmpeg finalizes the file and the link to the camera is closed (it goes back to sleep).\n- **Microphone on** (`sendrecv` audio with an SSRC in the browser's offer): the live view goes straight\n  browser ↔ camera, without recording. The same direct path is the fallback if go2rtc does not start.\n  Here HA only relays the signaling: audio is announced `sendrecv` with an SSRC and the camera's answer\n  is reordered like the browser's offer.\n\n## Push notifications\n\nHA registers with Firebase Cloud Messaging using the public FCM identity of the Android app (as the Ring\nintegration does) and hands the token to the cloud with `/user/setusertoken` (`msgType` `\"101\"`).\nVicoHome pushes (`type` `\"3\"` = doorbell, with `serialNumber` and `traceId`) fire the event entity at once;\nthe same `traceId` later comes from the library and is ignored.\nThe `firebase-messaging` client is extended because VicoHome pushes carry a `crypto-key` header with several\nfields; a watchdog restarts it if it stops. FCM credentials are stored in `.storage/vicohome.<entry>.fcm`.\n\n## Account\n\nVicoHome allows **one session per account**: every login signs the same account out of the app.\nUse a **secondary account** and share the cameras to it from the main app.\n\n## Installation\n\n**HACS**: HACS → ⋮ menu → Custom repositories → `https://github.com/maxeo/ha-vicohome`, category\nIntegration; then install **VicoHome** and restart HA.\n\n**Manual**: copy `custom_components/vicohome` into `/config/custom_components/`, restart HA,\nthen Settings → Devices & services → Add integration → **VicoHome**.\n\nLanguages: **English, Italian and German** (setup, options, entities, media browser and events card);\nother languages fall back to English. The card follows the user's profile language, the media browser\nthe server's.\n\n**Options** (⚙ Configure on the integration):\n- **What to record**: doorbell, person, vehicle, pet, package, motion, camera started (live view opened from HA)\n  (multiple choice; without \"camera started\" the live view goes straight camera → browser, without go2rtc);\n- **Retention**: from 1 day to 1 year, \"Forever\" (manual cleanup of `config/vicohome`) or\n  \"Custom…\" (a second step asks for the number of days, up to 3650).\n\nThe events card is always available in \"Add card\" (**VicoHome: events**); add it by hand to the dashboard\nyou prefer. Configuration (all fields are optional):\n\n```yaml\ntype: custom:vicohome-events-card\ncamera: camera.front_gate_doorbell             # omitted: all cameras\nevent_entity: event.front_gate_doorbell_activity  # refreshes at every new event\nlimit: 12                         "
+      }
+    },
+    {
+      "name": "ctop",
+      "full_name": "maxeo/ctop",
+      "html_url": "https://github.com/maxeo/ctop",
+      "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds.",
+      "homepage": null,
+      "created_at": "2026-11-17T00:09:08Z",
+      "updated_at": "2026-11-17T08:55:24Z",
+      "pushed_at": "2026-11-17T15:23:37Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": true,
+      "type": "fork",
+      "topics": [],
+      "language": "Go",
+      "languages": {
+        "Go": 283951,
+        "PowerShell": 9501,
+        "Shell": 6678,
+        "Makefile": 1737,
+        "Ruby": 1659,
+        "Dockerfile": 492
+      },
+      "license": "MIT",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": {
+        "full_name": "eqms/ctop",
+        "html_url": "https://github.com/eqms/ctop",
+        "description": "Top-like interface for container metrics — actively maintained fork of bcicen/ctop with security fixes, Go 1.22+, and multi-platform CI/CD builds."
+      },
+      "demo": null,
+      "readme": {
+        "length": 14923,
+        "truncated": true,
+        "text": "<p align=\"center\"><img width=\"200px\" src=\"/_docs/img/logo.png\" alt=\"ctop\"/></p>\n\n# ctop\n\nTop-like interface for container metrics\n\n<p align=\"center\"><img src=\"_docs/img/grid.gif\" alt=\"ctop\"/></p>\n\n---\n\n## Project Overview\n\n`ctop` is a terminal-based monitoring tool for containers. It displays real-time metrics (CPU, memory, network, I/O) for multiple containers in a compact overview as well as a [single container view](_docs/single.md) for detailed inspection.\n\nSupported container runtimes: **Docker** and **runC**.\n\n### Fork Information\n\nThis is a maintained fork of [bcicen/ctop](https://github.com/bcicen/ctop), originally created by [VektorLab](https://github.com/vektorlab).\n\n`ctop` is an indispensable tool in my daily work with containers — compact, fast and to the point. Unfortunately, the original project is no longer actively maintained. Since I use this tool on a regular basis and don't want to let it go, I maintain it here as an independent fork: with up-to-date dependencies, security fixes and modern Go.\n\nChanges in this fork:\n- Security fixes (shell injection, file permissions, debug server binding, secret redaction in UI and debug logs)\n- Supply-chain hardening (SHA-pinned CI actions, Dependabot, digest-pinned Docker base image)\n- Updated to Go 1.22 with modern stdlib packages (`log/slog`, `os.ReadDir`)\n- Replaced unmaintained dependencies (`op/go-logging`, `nu7hatch/gouuid`, `pkg/errors`)\n- GitHub Actions CI/CD with multi-platform builds (Linux amd64/arm64/arm, macOS amd64/arm64, Windows amd64)\n- Docker images published to GHCR (`ghcr.io/maxeo/ctop`)\n\n## Installation\n\n### Install or update with `install.sh` (Linux & macOS)\n\nDownloads the latest release for the system and architecture (amd64, arm64, armv6/armv7), verifies its SHA256 checksum (it stops if the checksum cannot be checked, unless `--no-verify`) and replaces an existing `ctop` in place (otherwise `/usr/local/bin`). `sudo` is used only when the target directory is not writable. Works with `curl` or `wget` and POSIX `sh` (Debian/Ubuntu, Fedora/RHEL, Alpine, Arch, Raspberry Pi OS, macOS).\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/maxeo/ctop/master/install.sh | sh\n```\n\nOptions (after `sh -s --`):\n\n```bash\n# specific version, into a user directory without sudo\ncurl -fsSL https://raw.githubusercontent.com/maxeo/ctop/master/install.sh | sh -s -- --version 0.8.9 --dir ~/.local/bin\n\n# without curl\nwget -qO- https://raw.githubusercontent.com/maxeo/ctop/master/install.sh | sh\n\n# uninstall\ncurl -fsSL https://raw.githubusercontent.com/maxeo/ctop/master/install.sh | sh -s -- --uninstall\n```\n\n| Option | Meaning |\n|--------|---------|\n| `-v`, `--version X` | install version X (default: latest release) |\n| `-d`, `--dir DIR` | target directory (default: where `ctop` already is, otherwise `/usr/local/bin`) |\n| `-a`, `--arch ARCH` | `amd64`, `arm64` or `arm` (default: from `uname -m`) |\n| `-r`, `--repo O/N` | GitHub repository (default: `maxeo/ctop`) |\n| `--no-verify` | skip the SHA256 check |\n| `--uninstall` | remove `ctop` |\n\n> If `ctop` lives in `/usr/bin` and comes from a package manager (apt, snap, brew), uninstall it there instead: the next package update would overwrite the file again.\n\n### Install or update with `install.ps1` (Windows)\n\nThe same for Windows, in PowerShell (Windows PowerShell 5.1 or PowerShell 7), without administrator rights: downloads `ctop-<version>-windows-amd64.exe` (Windows on ARM runs it through emulation), verifies its SHA256 checksum, installs it as `ctop.exe` where it already is (otherwise `%LOCALAPPDATA%\\Programs\\ctop`) and adds that folder to the user's `PATH`. A running `ctop.exe` is replaced too.\n\n```powershell\nirm https://raw.githubusercontent.com/maxeo/ctop/master/install.ps1 | iex\n```\n\nOptions:\n\n```powershell\n# specific version, into another folder\n& ([scriptblock]::Create((irm https://raw.githubusercontent.com/maxeo/ctop/master/install.ps1))) -Version 0.8.12 -Dir C:\tools\n\n# uninstall (also removes the folder from the user's PATH)\n& ([scriptblock]::Create((irm https://raw.githubusercontent.com/maxeo/ctop/master/install.ps1))) -Uninstall\n```\n\n| Option | Environment variable | Meaning |\n|--------|----------------------|---------|\n| `-Version X` | `CTOP_VERSION` | install version X (default: latest release) |\n| `-Dir DIR` | `CTOP_DIR` | target folder (default: where `ctop.exe` already is, otherwise `%LOCALAPPDATA%\\Programs\\ctop`) |\n| `-Repo O/N` | `CTOP_REPO` | GitHub repository (default: `maxeo/ctop`) |\n| `-NoVerify` | `CTOP_NO_VERIFY=1` | skip the SHA256 check |\n| `-NoPath` | `CTOP_NO_PATH=1` | do not add the folder to the user's `PATH` |\n| `-Uninstall` | `CTOP_UNINSTALL=1` | remove `ctop.exe` |\n\n> `curl ... | sh` does not work in PowerShell, which has no `sh`: use `install.ps1` there.\n\n### Download binaries manually\n\nGet the latest binaries from the [Releases page](https://github.com/maxeo/ctop/releases):\n\n| Platform | Architecture | File |\n|----------|-------------|------|\n| Linux | amd64 | `ctop-<version>-linux-amd64` |\n| Linux | arm64 | `ctop-<version>-linux-arm64` |\n| Linux | armv6 / armv7 (Raspberry Pi) | `ctop-<version>-linux-arm` |\n| macOS | Intel | `ctop-<version>-darwin-amd64` |\n| macOS | Apple Silicon | `ctop-<version>-darwin-arm64` |\n| Windows | amd64 | `ctop-<version>-windows-amd64.exe` |\n\n> **macOS Note**: When downloading via a browser, macOS sets the quarantine flag and Gatekeeper blocks execution. Fix:\n> ```bash\n> # Remove quarantine flag\n> xattr -d com.apple.quarantine ./ctop-0.8.9-darwin-arm64\n> chmod +x ./ctop-0.8.9-darwin-arm64\n> ```\n> When installing via `install.sh` (above), no quarantine flag is set.\n\n### Homebrew (macOS & Linux)\n\nThere is no Homebrew tap for this fork yet: `brew install eqms/ctop/ctop` installs the upstream `eqms/ctop` build, not this one. Use `install.sh` (above) instead, also on macOS.\n\n### Docker\n\n```bash\ndocker run --rm -ti \\\n  --name=ctop \\\n  --volume /var/run/docker.sock:/var/run/docker.sock:ro \\\n  ghcr.io/maxeo/ctop:latest\n```\n\n## Usage"
+      }
+    },
+    {
+      "name": "3dprint-calendario-avvento",
+      "full_name": "maxeo/3dprint-calendario-avvento",
+      "html_url": "https://github.com/maxeo/3dprint-calendario-avvento",
+      "description": "Calendario dell'Avvento stampabile: albero di Natale a scivolo con 25 bussolotti",
+      "homepage": null,
+      "created_at": "2026-11-13T14:22:25Z",
+      "updated_at": "2026-11-13T14:23:25Z",
+      "pushed_at": "2026-11-15T22:57:50Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 4065953,
+        "Python": 124045
+      },
+      "license": null,
+      "default_branch": "main",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/calendario-avvento/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 2627,
+        "truncated": false,
+        "text": "# Calendario dell'Avvento · albero a scivolo\n\nAlbero di Natale da stampare in PETG che fa da calendario dell'Avvento: il nastro verde è uno scivolo chiuso a\nserpentina. I 25 bussolotti (Ø42, tappo numerato a vite: dentro ci sta un Ferrero Rocher) si caricano dall'ingresso in alto, prima la 1 e per ultima\nla 25, scendono da soli e ogni giorno si sfila quello in basso a sinistra. Il 25 contiene la chiave del cassetto\nnascosto nel tronco.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/calendario-avvento/guida.html\n\nOppure apri **[guida.html](guida.html)** (offline) per la vista 3D, i passaggi di montaggio e la lista di stampa.\n\n## Pezzi (`stl/`)\n\n| File | Pezzo | Quantità |\n|---|---|---|\n| P01_Nastro_1…4 | corpi del nastro (pareti del canale), uno per livello, si stampano sul retro | 1 ciascuno |\n| P23_Telaio_davanti_1…3, P24_Telaio_dietro_1…3 | telai con bordini e colonnine, perni stampati nel pezzo | 1 ciascuno |\n| P02_Corpo_capsula | corpo dei bussolotti 1–24 | 24 |\n| P03_Tappo_01…24 | tappi a vite con il numero inciso | 1 ciascuno |\n| P04_Corpo_capsula_25, P05_Tappo_25 | bussolotto 25 (rosso) | 1 |\n| P06_Tronco, P07_Cassetto | tronco con tenone, cassetto con serratura | 1 |\n| P08_Chiave | chiave del cassetto | 1 |\n| P09_Stella | stella | 1 |\n| P10_Pallina_sopra, P14_Pallina_sotto | palline Ø36 in due metà avvitate | 10 |\n| P15_Gancio | gancio a vite per appendere le palline | 10 |\n| P16_Numero_01…25 | numeri da inserire nel solco dei tappi (facoltativi, altro colore) | 1 ciascuno |\n| P11_Base | base con il pupazzo e i fori dei regali | 1 |\n| P12_Regalo | regalo con due fori sotto e il solco del nastro (uno verde, due rossi) | 3 |\n| P17_Perno_regalo | perno che ferma il regalo sulla base | 6 |\n| P20_Nastro_regalo | nastro a croce da infilare nel solco del regalo (due verdi, uno rosso) | 3 |\n| P18_Cappello | cappello nero del pupazzo, sul perno in cima alla testa | 1 |\n| P19_Naso, P21_Occhio | naso giallo avvitato (filetto Ø3 passo 1), occhi neri Ø2,4 a incastro | 1 + 2 |\n\nStampante di riferimento: Anycubic Kobra S1 (piatto 250 × 250). Ogni pezzo sta in 230 × 230 mm; nessuno richiede supporti.\n\n## Rigenerare\n\n```\n\"C:/Program Files/Blender Foundation/Blender 5.2/blender.exe\" -b --factory-startup --python blender/costruisci.py\n<python> dati/scrivi_spec.py\n<python> <skill guida-stampa-3d>/scripts/build_guide.py dati/guida_spec.json\n```\n\n`blender/costruisci.py` è parametrico (misure in cima) e scrive il `.blend`, gli STL e `dati/geometria.json` con i\ncontrolli (gioco del canale, pendenza, capienza, filetti, chiave). La guida legge i numeri da `geometria.json`.\n"
+      }
+    },
+    {
+      "name": "leggio",
+      "full_name": "maxeo/leggio",
+      "html_url": "https://github.com/maxeo/leggio",
+      "description": "Lettore web di audiolibri con il testo sincronizzato: sito statico, uno o piu' libri.",
+      "homepage": null,
+      "created_at": "2026-11-09T15:21:05Z",
+      "updated_at": "2026-11-12T10:06:10Z",
+      "pushed_at": "2026-11-13T21:05:49Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [],
+      "language": "HTML",
+      "languages": {
+        "HTML": 146214,
+        "JavaScript": 28757,
+        "Python": 4809
+      },
+      "license": "MIT",
+      "default_branch": "main",
+      "has_pages": true,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/leggio/",
+        "label": "Demo online"
+      },
+      "readme": {
+        "length": 11645,
+        "truncated": true,
+        "text": "# Leggio\n\nLettore di audiolibri con il testo sincronizzato.\n\nLeggio è un lettore web per uno o più libri. È un sito statico (va bene GitHub Pages), si installa come app e funziona anche senza rete per i capitoli salvati.\n\nOgni libro ha un modo:\n\n| Modo | Cosa serve | Com'è il lettore |\n|---|---|---|\n| `sincronizzato` | audio e testo con i sottotitoli della lettura | evidenzia la frase e la parola che la voce sta leggendo |\n| `audio` | solo l'audio | audiolibro senza testo |\n| `testo` | solo il testo | libro da leggere, senza il lettore audio |\n\nCon più libri il sito apre uno **scaffale**: le carte dei libri, e da lì si entra nel libro. I libri si elencano in `catalogo.json` e possono stare anche su un altro dominio.\n\nNello scaffale ci sono la ricerca per titolo e autore, i filtri per modo (compaiono solo se nello scaffale c'è più di un modo), l'ordine (del catalogo, titolo, autore, durata, aperti di recente, da finire) e tre viste: carte, elenco e copertine. Ordine e vista si ricordano; la ricerca no.\n\nFunzioni: elenco dei capitoli diviso in parti, testo che segue la voce, velocità, salti avanti e indietro, timer di spegnimento, segnalibri, capitoli salvati sul dispositivo, temi chiaro e scuro, traguardi, esportazione e importazione dei progressi. I progressi stanno per libro; tema, carattere e comandi valgono per tutto lo scaffale.\n\nI traguardi sono divisi in due tab. **Libri in corso** chiede prima quale libro guardare e poi mostra i traguardi dei suoi capitoli, con i nomi scelti dal libro in `traguardi`: dentro un libro quello aperto è già scelto. **Generali** conta il tempo, i giorni di fila e i libri finiti di tutto lo scaffale, sommando i progressi di ogni libro, e sta con le impostazioni invece che con un libro. Senza un libro aperto parte il tab Generali, dentro un libro quello dei libri in corso. Con un libro solo le tab spariscono: i traguardi dei capitoli e quelli generali stanno in una lista sola, senza «Il primo libro», che ripeterebbe il traguardo finale.\n\n**[Esempio](https://maxeo.github.io/leggio/)**: uno scaffale con quattro libri, uno per modo.\n\nNato per [L'ultima alba di Dalmasca](https://maxeo.github.io/ultima-alba-di-dalmasca/), che lo usa.\n\n## Struttura\n\n```\ndocs/         lo scaffale di esempio pubblicato su GitHub Pages\nlettore/      il lettore: modello di index.html, service worker, icona, caratteri\nstrumenti/\n  prepara.js    capitoli in Markdown + audio + sottotitoli → dati del libro\n  crea-sito.js  copia il lettore nel sito e lo personalizza con catalogo.json o libro.json\n  server.js     server locale per provare il sito\n  leggio.js     un comando solo per i tre strumenti: leggio prepara | sito | prova\n  icone.py      icone PNG (iPhone, Android) da icona.svg\n```\n\nUn sito con un libro solo tiene i dati nella sua cartella. Uno scaffale ha `catalogo.json` nella radice e una cartella per libro:\n\n```\nsito/\n  catalogo.json\n  index.html, sw.js, manifest.webmanifest, icone, caratteri/\n  libri/\n    primo/    libro.json, capitoli.json, audio/, testi/\n    secondo/  libro.json, capitoli.json, testi/\n```\n\n## Uso\n\n1. Crea la cartella del libro con un `libro.json` (vedi sotto).\n2. Prepara i dati del libro:\n\n   ```bash\n   node strumenti/prepara.js percorso/del/libro\n   ```\n\n3. Crea il lettore nella radice del sito (dove c'è `catalogo.json`, oppure il `libro.json` del libro solo):\n\n   ```bash\n   node strumenti/crea-sito.js percorso/del/sito\n   ```\n\n4. Provalo:\n\n   ```bash\n   node strumenti/server.js percorso/del/sito 8780\n   ```\n\nCon più libri, il passo 2 si ripete per ogni cartella di `libri/`.\n\nDa un altro progetto gli stessi passi sono `npx leggio prepara`, `npx leggio sito` e `npx leggio prova`: vedi sotto.\n\nServe solo Node.js 18 o successivo. `prepara.js` usa anche ffmpeg per comprimere l'audio; con `\"ffmpeg\": false` copia l'audio com'è e non serve.\n\n## Integrare Leggio in un sito che esiste già\n\nLeggio non tocca i dati: i capitoli li prepari come vuoi, anche con i tuoi script, e Leggio ci mette sopra il lettore. In un altro progetto si installa come strumento:\n\n```bash\nnpm install --save-dev github:maxeo/leggio\nnpx leggio sito docs\n```\n\n`leggio sito` scrive `index.html`, `sw.js`, `manifest.webmanifest`, `caratteri/` e le icone nella cartella del sito e lascia il resto com'è: basta che ci sia un `libro.json` (un libro solo) oppure un `catalogo.json` (scaffale). Per aggiornare il lettore: `npm update leggio` e di nuovo `npx leggio sito docs`.\n\nIl sito di un libro solo tiene tutto in una cartella:\n\n```\ndocs/\n  libro.json        titolo, autore, chiave, modo\n  capitoli.json     indice dei capitoli\n  audio/NNN.mp3     testi/NNN.json\n  index.html, sw.js, manifest.webmanifest, icona.svg, caratteri/   <- leggio sito\n```\n\nIn un sito già pubblicato la `chiave` di `libro.json` deve restare quella del lettore di prima: dà il nome ai progressi salvati nel browser, e cambiarla li fa perdere ai lettori. Il service worker ripulisce da sé le vecchie cache del lettore, mentre i capitoli salvati sul dispositivo restano se la chiave non cambia.\n\n## catalogo.json\n\n```json\n{\n  \"titolo\": \"Nome dello scaffale\",\n  \"sottotitolo\": \"Riga sotto il titolo.\",\n  \"descrizione\": \"Descrizione per i motori di ricerca e l'app installata.\",\n  \"lingua\": \"it\",\n  \"chiave\": \"scaffale\",\n  \"avviso\": \"Note legali in fondo allo scaffale.\",\n  \"libri\": [\n    {\n      \"chiave\": \"primo\",\n      \"base\": \"libri/primo/\",\n      \"titolo\": \"Titolo del libro\",\n      \"autore\": \"Nome dell'autore\",\n      \"sottotitolo\": \"Riga sotto il titolo del libro.\",\n      \"modo\": \"sincronizzato\",\n      \"copertina\": \"copertina.jpg\",\n      \"avviso\": \"Note legali in fondo al libro.\",\n      \"traguardi\": { \"primaParte\": \"Nome del traguardo della prima parte\", \"fine\": \"Nome del traguardo finale\" }\n    },\n    { \"chiave\": \"altrove\", \"base\": \"https://altro.esempio/libro/\", \"titolo\": \"Libro su un altro sito\", \"modo\": \"audio\" }\n  ]\n}\n```\n\n`base` è la cartella dei dati del libro (`capitoli.json`, `audio/`, `testi/`), relativa al sito oppure un indirizzo compl"
+      }
+    },
+    {
+      "name": "maxeo",
+      "full_name": "maxeo/maxeo",
+      "html_url": "https://github.com/maxeo/maxeo",
+      "description": "Profilo GitHub di maxeo",
+      "homepage": null,
+      "created_at": "2026-11-05T13:21:55Z",
+      "updated_at": "2026-11-10T10:18:47Z",
+      "pushed_at": "2026-11-20T16:46:17Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [],
+      "language": null,
+      "languages": {},
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 6470,
+        "truncated": true,
+        "text": "<img src=\"assets/banner.svg\" alt=\"Matteo Burbui: sviluppo .NET e agenti AI, software e web dal 2010, stampa 3D e storie da ascoltare\" width=\"100%\">\n\n# Matteo Burbui · maxeo\n\nSviluppatore full stack con esperienza dal 2010, tra software aziendale, web e sistemi Linux. Oggi lavoro in ambito .NET e su agenti AI aziendali. Nel tempo libero progetto oggetti da stampare in 3D e sperimento con la narrativa.\n\n[LinkedIn](https://it.linkedin.com/in/matteo-burbui-667828213) · [Repository](https://github.com/maxeo?tab=repositories)\n\n## Cosa faccio oggi\n\nIn **Skynet Technology** mi occupo di sviluppo .NET e di progetti interni con agenti AI per customer care, backoffice e risoluzione di ticket e chiamate.\n\n## Progetti recenti\n\n<table>\n<tr>\n<td width=\"33%\" valign=\"top\"><a href=\"https://github.com/maxeo/leggio\"><img src=\"assets/leggio.svg\" alt=\"Il lettore con il testo che segue la voce\" width=\"100%\"></a><br><b><a href=\"https://github.com/maxeo/leggio\">Leggio</a></b><br>Lettore web di audiolibri con il testo sincronizzato, per uno o più libri. Si installa con npm e si pubblica su GitHub Pages, con <a href=\"https://maxeo.github.io/leggio/\">esempio da sfogliare</a>.</td>\n<td width=\"33%\" valign=\"top\"><a href=\"https://github.com/maxeo/ultima-alba-di-dalmasca\"><img src=\"assets/romanzo.svg\" alt=\"Copertina animata con un'alba\" width=\"100%\"></a><br><b><a href=\"https://github.com/maxeo/ultima-alba-di-dalmasca\">L'ultima alba di Dalmasca</a></b><br>Romanzo di fan da <i>Final Fantasy XII</i>, scritto con modelli AI sotto la mia direzione, con <a href=\"https://maxeo.github.io/ultima-alba-di-dalmasca/\">lettore per l'audiolibro</a>. Opera non ufficiale e non commerciale.</td>\n<td width=\"33%\" valign=\"top\"><a href=\"https://maxeo.github.io/3dprint-guide/\"><img src=\"assets/guide-3d-10p.svg\" alt=\"Guide di stampa 3D: dieci progetti che si alternano montati ed esplosi\" width=\"100%\"></a><br><b><a href=\"https://maxeo.github.io/3dprint-guide/\">Guide di stampa 3D</a></b><br>Oggetti progettati in Blender e stampati in 3D, ognuno con la sua <a href=\"https://maxeo.github.io/3dprint-guide/\">guida interattiva</a> di stampa e montaggio e il modello da ruotare ed esplodere.</td>\n</tr>\n<tr>\n<td width=\"33%\" valign=\"top\"><a href=\"https://github.com/maxeo/ha-vicohome\"><img src=\"assets/vicohome.svg\" alt=\"Eventi del campanello con foto, icona e ora\" width=\"100%\"></a><br><b><a href=\"https://github.com/maxeo/ha-vicohome\">VicoHome per Home Assistant</a></b><br>Integrazione per camere e campanelli VicoHome: live WebRTC nel player di Home Assistant, eventi istantanei via push, archivio locale delle registrazioni e una scheda con gli eventi e le loro foto.</td>\n<td width=\"33%\" valign=\"top\"><a href=\"https://github.com/maxeo/ctop\"><img src=\"assets/ctop.svg\" alt=\"Tabella dei container con le barre della CPU\" width=\"100%\"></a><br><b><a href=\"https://github.com/maxeo/ctop\">ctop</a></b><br>Fork mantenuto di <a href=\"https://github.com/bcicen/ctop\">ctop</a>, il <i>top</i> per i container Docker: correzioni di sicurezza, Go aggiornato e build per Linux, macOS e Windows.</td>\n<td width=\"33%\" valign=\"top\"><a href=\"https://github.com/maxeo/autoconvert-tz-gf\"><img src=\"assets/autoconvert-tz.svg\" alt=\"Orari di un foglio di calcolo convertiti nelle sezioni di un Google Form, una per fuso orario\" width=\"100%\"></a><br><b><a href=\"https://github.com/maxeo/autoconvert-tz-gf\">autoconvert-tz-gf</a></b><br>Google Apps Script che rigenera un Google Form dagli orari di un foglio di calcolo: chi risponde sceglie il proprio fuso e vede le disponibilità già convertite nella sua ora locale.</td>\n</tr>\n</table>\n\n## Esperienza\n\n- **Skynet Technology:** sviluppo .NET e agenti AI aziendali. Ruolo attuale.\n- **iCall S.r.l.,** dal 2018: full stack developer e system engineer, con soluzioni per grandi aziende seguite dal progetto alla gestione.\n- **Max Media Comunicazione,** 2016-2018: web developer per e-commerce e piattaforme web, insieme ai designer.\n- **Freelance,** 2015-2016: sviluppo web per varie aziende.\n- **I Folletti del Bosco,** 2014-2015: educatore e amministratore, con sito e piattaforme web gestionali per la struttura.\n- **OGA S.r.l.,** 2010-2014: tipografia, sviluppo di un e-commerce di etichette e di software per gestire la produzione.\n\n## Competenze\n\n<img src=\"assets/competenze.svg\" alt=\".NET, C#, PHP, JavaScript, Vue, Symfony, Laravel, Docker, Linux, Git e Blender\" width=\"100%\">\n\n- **Linguaggi:** C#/.NET, PHP, JavaScript, SQL, HTML, CSS\n- **Framework:** ASP.NET Core, Blazor, Entity Framework Core, Windows Forms, Symfony, Laravel, CodeIgniter, Laminas, Vue.js, Ionic, jQuery\n- **Sistemi e strumenti:** Linux (Debian, Ubuntu, CentOS), Windows Server, Docker, Portainer, Git, SVN, FreePBX\n- **API e integrazioni:** REST, SOAP, JSON, bot Telegram, estensioni Chrome\n- **Piattaforme:** Vicidial, SuiteCRM, osTicket, OpenCart, Metabase\n- **Grafica e video:** Photoshop, Illustrator, Premiere, After Effects\n\n**Lingue:** italiano madrelingua, inglese professionale, giapponese base.\n\n## Progetti passati\n\n**Su GitHub**\n\n- [WebFrame](https://github.com/maxeo/WebFrame): framework PHP MVC personale, con la vista divisa tra struttura e grafica\n- [tynamic](https://github.com/maxeo/tynamic): libreria JavaScript per tabelle virtuali\n- [faqw](https://github.com/maxeo/faqw): gestione di FAQ con Symfony e Docker\n- [challenge-airprice](https://github.com/maxeo/challenge-airprice): API PHP con frontend Vue e Docker\n- [timer-alessandro](https://github.com/maxeo/timer-alessandro): timer web, disponibile anche come estensione Chrome\n- [net-deployer](https://github.com/maxeo/net-deployer): piccolo strumento di deploy in C#\n- [jQueryCssDynamic](https://github.com/maxeo/jQueryCssDynamic): plugin jQuery per modificare il CSS in modo dinamico\n- [Script utente su Greasy Fork](https://greasyfork.org/it/users/88678-mattealex)\n\n**Dal vecchio portfolio** ([archivio](https://web.archive.org/web/20190718181618/https://www.maxeo.net/en/works-done))\n\n- **Fyoulletto,** 2009-2010: il mio primo gestionale, per "
+      }
+    },
+    {
+      "name": "ultima-alba-di-dalmasca",
+      "full_name": "maxeo/ultima-alba-di-dalmasca",
+      "html_url": "https://github.com/maxeo/ultima-alba-di-dalmasca",
+      "description": "L'ultima alba di Dalmasca: romanzo di fan in italiano tratto da Final Fantasy XII, con audiolibro. Opera non ufficiale e non commerciale.",
+      "homepage": null,
+      "created_at": "2026-11-04T23:11:12Z",
+      "updated_at": "2026-11-12T16:01:01Z",
+      "pushed_at": "2026-11-13T21:06:37Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "audiolibro",
+        "fan-fiction",
+        "final-fantasy-xii",
+        "italiano",
+        "romanzo"
+      ],
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 225339,
+        "Python": 29225,
+        "CSS": 15960,
+        "Shell": 14999,
+        "Dockerfile": 659
+      },
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "has_pages": true,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/ultima-alba-di-dalmasca/",
+        "label": "Demo online"
+      },
+      "readme": {
+        "length": 7116,
+        "truncated": true,
+        "text": "# L'ultima alba di Dalmasca\n\nRomanzo di fan in italiano tratto da *Final Fantasy XII*, con audiolibro.\n\nIl regno di Dalmasca è caduto, il suo re è morto durante la firma della pace e l'uomo accusato di averlo ucciso marcisce in una segreta. A Rabanastre, intanto, un ragazzo di nome Vaan ruba agli occupanti imperiali e sogna di volare. Il romanzo racconta come queste storie finiscono per incrociarsi, con una voce narrante ironica che conosce tutti i personaggi e non sempre ne ha una grande opinione.\n\nLa trama principale e i suoi finali seguono il gioco. Scene, dialoghi e collegamenti tra gli episodi sono scritti da zero, e le missioni secondarie sono state spostate, fuse o tagliate perché servissero alla storia.\n\n## Leggere\n\nIl testo completo è in [`Romanzo/romanzo.md`](Romanzo/romanzo.md): circa 320.000 parole in 113 capitoli, divisi in un Prologo, dodici Parti, un Epilogo e un'Appendice. I singoli capitoli sono in [`Romanzo/capitoli/`](Romanzo/capitoli).\n\n| Parte | Titolo | Capitoli |\n|---|---|---|\n| Prologo | Il crepuscolo di Dalmasca | 1-6 |\n| I | Il ladro di Rabanastre | 7-17 |\n| II | Le segrete e il traditore | 18-27 |\n| III | La città celeste e il Leviatano | 28-39 |\n| IV | Il sepolcro del Re Dinasta | 40-50 |\n| V | La spada di una regina | 51-57 |\n| VI | Le figlie del Bosco | 58-63 |\n| VII | Il santuario fra le nuvole | 64-73 |\n| VIII | La strada per Archades | 74-81 |\n| IX | Draklor e Balfonheim | 82-84 |\n| X | Il Grande Cristallo | 85-90 |\n| XI | Il Faro di Ridorana | 91-100 |\n| XII | L'ultima alba di Dalmasca | 101-110 |\n| | Epilogo | 111-112 |\n| | Appendice apocrifa | 113 |\n\n## Ascoltare\n\n**[Apri il lettore](https://maxeo.github.io/ultima-alba-di-dalmasca/)**\n\nL'audiolibro è in lavorazione, un file per capitolo: il lettore mostra i capitoli pronti e quelli in arrivo. Ricorda dove sei arrivato, segue il testo mentre la voce legge, gestisce i segnalibri e salva i capitoli sul dispositivo per ascoltarli senza rete. Puoi anche scaricarli come file mp3. Nell'elenco, scorrendo una riga verso sinistra azzeri il capitolo; tenendola premuta scegli il punto di arrivo.\n\nDal menu trovi anche i traguardi: tempo ascoltato, serie di giorni e medaglie. Puoi inoltre cambiare:\n\n- **Aspetto:** tema chiaro, scuro o di sistema, luce notturna regolabile e colore.\n- **Lettura:** dimensione, carattere, interlinea ed evidenziazione della frase.\n- **Ascolto:** velocità da 0,5× a 3×, uno o più pulsanti di salto e passaggio automatico al capitolo successivo.\n- **Lettore:** barre e pulsanti da mostrare, compreso il download del file, che parte nascosto. Solo play e pausa restano sempre.\n- **Ascolto senza rete:** capitoli salvati e spazio occupato, con salvataggio di una Parte o di tutta l'opera.\n\nLe impostazioni e i progressi restano nel browser; i progressi si possono esportare e importare. I caratteri Literata, Lora, EB Garamond e Atkinson Hyperlegible si scaricano da Google Fonts solo se li scegli.\n\nL'audio è generato in locale con [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) e il modello XTTS. È una voce sintetica: qualche pronuncia può risultare imprecisa.\n\n## Com'è fatto\n\nIl romanzo è stato scritto con modelli di intelligenza artificiale sotto la direzione dell'autore, partendo da una cronaca della storia del gioco. Il lavoro è passato da più giri di revisione su voce, continuità e fili narrativi.\n\n| Cartella | Contenuto |\n|---|---|\n| `Original/` | La cronaca di partenza, lasciata intatta, e l'elenco di correzioni e mancanze |\n| `Romanzo/capitoli/` | I capitoli, uno per file |\n| `Romanzo/lavoro/` | Materiali di lavoro: scaletta, personaggi, agganci e note di revisione. Contengono anticipazioni e usano la vecchia numerazione delle Parti, da I a XIII |\n| `Audiolibro/` | Script per generare e pubblicare l'audio, dizionario di pronuncia dei nomi |\n| `docs/` | Il lettore [Leggio](https://github.com/maxeo/leggio), i testi sincronizzati e la cartella locale degli MP3 |\n\nPer rigenerare il testo unico:\n\n```bash\nbash Romanzo/lavoro/assembla.sh\n```\n\nPer generare l'audio servono Docker e una GPU NVIDIA. I capitoli già pronti vengono saltati, quindi lo stesso comando riprende anche dopo un'interruzione:\n\n```bash\ndocker build -t e2a-locale:cu126 Audiolibro\nbash Audiolibro/genera.sh 1 113\n```\n\n### Modalità autore sul PC\n\nAvvia il server dalla cartella del progetto con `node Audiolibro/autore/server.js` e apri [Leggio autore sul capitolo 4](http://localhost:8765/?write=true#4).\n\n1. **Correggi.** Seleziona il passaggio, anche su più paragrafi. Dal menu del clic destro scegli **Correggi passaggio** o **Correggi paragrafi selezionati**. Lascia una riga vuota per creare un nuovo paragrafo.\n2. **Salva la bozza.** **Salva bozza locale** conserva la modifica sul PC. Nel lettore i paragrafi modificati hanno uno sfondo evidenziato. **Mostra diff inline** rivela aggiunte e rimozioni parola per parola.\n3. **Rivedi.** Apri il pannello dal contatore in alto o dal pulsante **Autore**. Il contatore mostra le parole aggiunte e rimosse e stima quante parole di audio sono da aggiornare. Ogni scheda ha un’anteprima cliccabile che porta al testo. **Mostra altro** espande il diff nella scheda. La matita riapre l’editor e **Ripristina** chiede conferma sul posto.\n4. **Applica e aggiorna.** In fondo al pannello, **Applica bozza al testo** scrive la correzione nel romanzo. Quando vuoi sincronizzare la voce, conferma **Aggiorna audio del capitolo**. Il server accoda il lavoro in background e il lettore continua a usare l’audio precedente finché quello nuovo è pronto.\n\nPer lavorare con un agente, usa la CLI con il server in esecuzione.\n\n```sh\nnode Audiolibro/autore/cli.js selezione\nnode Audiolibro/autore/cli.js diff 4\nnode Audiolibro/autore/cli.js stato 4\nnode Audiolibro/autore/cli.js prese --selezione\n```\n\n`selezione` legge il passaggio selezionato nell’editor attivo. Se la selezione corrisponde a una frase dell’audio in uso, `prese --selezione` prepara letture alternative. Per tutti i comandi usa `node Audiolibro/au"
+      }
+    },
+    {
+      "name": "3dprint-supporto-telefono",
+      "full_name": "maxeo/3dprint-supporto-telefono",
+      "html_url": "https://github.com/maxeo/3dprint-supporto-telefono",
+      "description": null,
+      "homepage": null,
+      "created_at": "2026-10-31T12:07:15Z",
+      "updated_at": "2026-11-01T12:31:52Z",
+      "pushed_at": "2026-11-01T12:31:48Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 1257222,
+        "Python": 81068
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/supporto-telefono/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 4828,
+        "truncated": false,
+        "text": "# Supporto Telefono\n\nSupporto pieghevole da scrivania per telefono, ispirato a quello delle foto in `originale/`: base, braccio telescopico a tratti, prolunghe da aggiungere quante se ne vuole, piatto con appoggio regolabile. Le due cerniere sono viti stampate strette da pomelli zigrinati filettati (frizione regolabile a mano); ogni tratto del braccio ha una morsa a pomello; l'appoggio scorre su una guida a T nel piatto e si blocca col suo pomello. Tutto stampato, viti e dadi compresi: non serve viteria.\n\n**Guida di stampa e montaggio:** [guida.html](guida.html) · online: https://maxeo.github.io/3dprint-guide/supporto-telefono/guida.html\n\n## Pezzi\n\n| Sigla | File | Ingombro di stampa, mm | Copie |\n|---|---|---|---|\n| P01 | `stl/P01_Base.stl` | 185 × 90 × 27,5 | 1 |\n| P02 | `stl/P02_Guaina.stl` | 110 × 35 × 20 | 1 |\n| P03 | `stl/P03_Slitta.stl` | 107 × 30 × 20 | 1 |\n| P04 | `stl/P04_Piatto.stl` | 150 × 80 × 32 | 1 |\n| P05 | `stl/P05_Appoggio.stl` | 35,5 × 20,3 × 70 | 1 |\n| P06 | `stl/P06_Pomello.stl` (cerniere, madrevite Ø10) | Ø22 × 13 | 2 |\n| P07 | `stl/P07_Prolunga.stl` | 185 × 35 × 20 | quante ne vuoi (anche 0) |\n| P08 | `stl/P08_Vite_Cerniera.stl` (Ø10 × 57, testa tonda e collo quadro) | Ø18 × 61 | 2 |\n| P09 | `stl/P09_Vite_Appoggio.stl` (Ø8, testa quadra) | 12,6 × 12,6 × 16,9 | 1 |\n| P10 | `stl/P10_Pomello_Appoggio.stl` (madrevite Ø8) | Ø22 × 13 | 1 |\n| P11 | `stl/P11_Pomello_Morsa.stl` (pomello con vite Ø8 × 12) | Ø22 × 23 | 1 + 1 per prolunga |\n| P12 | `stl/P12_Dado_Morsa.stl` (dado esagonale 13, madrevite Ø8) | 13 × 15 × 5 | 1 + 1 per prolunga |\n| P14 | `stl/P14_Rondella_Dentata.stl` (cerniera bassa, 36 denti) | 19 × 19,9 × 2,2 | 1 |\n| P13 | `stl/P13_Galletto.stl` (facoltativo: al posto di P06 sulla cerniera bassa) | 33 × 22 × 30,7 | 0–1 |\n\nFiletti trapezoidali passo 2,5 (come le palline), 0,35 mm di gioco radiale; nei pomelli P06 e P10 la madrevite cieca lascia circa 3 mm liberi oltre la punta della vite, perché il cielo del foro stampato cala un poco e la vite non deve battere sul fondo; viti e pomelli si stampano in piedi senza supporti. Viti e dadi pieni, strato 0,16 mm. Facoltativi: 4 piedini adesivi Ø10.\n\nTutti i pezzi si stampano senza supporti (PETG, 0,2 mm; parametri proposti nella guida, da verificare).\n\n## Misure principali\n\n- Mensola dal tavolo, braccio dritto: 125–230 mm senza prolunghe, 225–370 con una, 325–510 con due, 425–650 con tre (dal tutto chiuso al tutto sfilato con l’appoggio in alto). Nella guida si sceglie il numero di prolunghe (di solito 1).\n- Ogni tratto (guaina o prolunga) sfila fino a 40 mm; la vite del pomello della morsa (P11, nel dado P12) corre in una scanalatura che fa da fermo.\n- Barre con una nervatura davanti che corre nella fessura del canale: arriva a filo, così prolunghe e slitta si stampano coricate senza supporti.\n- Appoggio: corsa di 69 mm lungo il piatto; telefono fino a 14 mm con la cover; asola per il cavo, aperta fino in cima alla sponda per infilarlo e sfilarlo dall'alto.\n- Chiuso (senza prolunghe): 185 × 90 × 58 mm.\n- Cerniera bassa a scatti di 10°: la nocca della guaina ha 36 denti radiali (alti 0,65 mm) sulla faccia destra e la rondella P14, ferma sulla base col suo piede, gli stessi girati. Il pomello deve solo tenerli in presa; allentato di mezzo giro lascia 0,85 mm di gioco e il braccio cambia scatto. Chi ha già stampato il supporto ristampa solo P02 e P14.\n- Galletto P13 (facoltativo): mozzo lungo fino al bordo della base e alette fuori, rifilate a 16,5 mm dall'asse per non toccare il tavolo; si avvita sulla stessa vite P08 al posto del P06. Lo genera `blender/alternative.py` (dopo `costruisci.py`), con i suoi controlli in `dati/alternative.json`.\n\n## Rigenerare\n\n```\n\"C:/Program Files/Blender Foundation/Blender 5.2/blender.exe\" -b --factory-startup --python blender/costruisci.py\n\"C:/Program Files/Blender Foundation/Blender 5.2/5.2/python/bin/python.exe\" dati/scrivi_spec.py\n\"C:/Program Files/Blender Foundation/Blender 5.2/5.2/python/bin/python.exe\" \"%USERPROFILE%/.claude/skills/guida-stampa-3d/scripts/build_guide.py\" dati/guida_spec.json\n```\n\n`costruisci.py` scrive gli STL, `blender/Supporto_Telefono.blend` (collezioni PEZZI_MONTATI; nascoste CON_PROLUNGHE, PIEGATO e PEZZI_STAMPA) e `dati/geometria.json` con pesi, spigoli aperti e i controlli: nessuna interferenza fra i pezzi (viti comprese, coi filetti in fase) aperto, con tre prolunghe e chiuso; altezze della mensola; baricentro del telefono rispetto alla base.\n\n## Note\n\n- Non ancora stampato: giochi di cerniere e barre (`GIOCO_NOCCA`, `GIOCO_SLITTA`) e il gioco dei filetti (`F_GIOCO`) sono valori di partenza.\n- Con le prolunghe, o con l'appoggio tutto in alto, tieni il braccio dritto: con il braccio a 100° (uno scatto oltre il dritto) e l'appoggio in alto il baricentro di un telefono da 200 g cade 14,6 mm fuori dalla base.\n"
+      }
+    },
+    {
+      "name": "3dprint-palline-traforate",
+      "full_name": "maxeo/3dprint-palline-traforate",
+      "html_url": "https://github.com/maxeo/3dprint-palline-traforate",
+      "description": null,
+      "homepage": null,
+      "created_at": "2026-10-29T09:13:14Z",
+      "updated_at": "2026-11-01T10:35:19Z",
+      "pushed_at": "2026-10-29T09:14:46Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 4999389,
+        "Python": 49796
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/palline/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 2756,
+        "truncated": false,
+        "text": "# Palline Traforate\n\nQuattordici palline cave Ø55 mm per il gatto, ognuna con un sonaglio Ø18 dentro (più grande di ogni foro, quindi non esce). Cinque motivi vengono dalla foto di riferimento, gli altri sono nuovi. Apri **guida.html** per la vista 3D, il montaggio e la lista di stampa.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/palline/guida.html\n\n## Contenuto\n\n- `guida.html`: istruzioni, parametri di stampa e vista 3D interattiva\n- `stl/`: i pezzi da stampare, già orientati per la stampa\n  - undici palline a vite, due metà ciascuna: `P..A` = `<motivo>_Madrevite` (sopra, filetto interno e svasatura a 45°) e `P..B` = `<motivo>_Vite` (sotto, collare filettato, cono e spalla; si stampa capovolta)\n    - dalla foto: `P01_Spirale`, `P03_Anelli`, `P04_Griglia` (foro Ø14 sui poli), `P05_Fessure`\n    - nuovi: `P06_Zampette` (impronte di zampa), `P07_Pesciolini`, `P08_Stelle`, `P09_Cuori`, `P10_Topolini`, `P11_Lische` (spine di pesce), `P12_NidoApe` (esagoni sulla spirale aurea)\n  - tre palline in un pezzo unico, perché il disegno attraversa l'equatore: `P02_Voronoi` (dalla foto), `P13_Elica` (12 fessure che girano di mezzo giro da polo a polo), `P14_Rete` (rombi fra lossodromiche incrociate). Il sonaglio si infila durante una pausa di stampa: quota in `dati/geometria.json`\n  - `P15_Sonaglio`: da stampare 14 volte\n- Giunto: filetto trapezoidale passo 2,5, profondità 0,9, due giri, 0,35 mm di gioco radiale; sta 2 mm sotto l'equatore e si ferma su una battuta piana da 0,8 mm\n- `blender/Palline_Traforate.blend`: le palline montate (`PALLINE_MONTATE`) e i pezzi in posa di stampa (`PEZZI_STAMPA`, nascosta)\n- `blender/costruisci.py`: genera .blend, STL e `dati/geometria.json`; controlla che ogni pezzo sia chiuso, che il sonaglio resti più grande del foro più largo e la nervatura più sottile\n- `dati/`: `geometria.json` (ingombri, pesi, fori, giunto), `scrivi_spec.py` (scrive lo spec dalle misure) e `guida_spec.json` (sorgente della guida)\n- `originale/`: la foto di riferimento\n\nRigenerare i pezzi e la guida:\n\n```\nblender -b --factory-startup --python blender/costruisci.py\npython dati/scrivi_spec.py\npython ~/.claude/skills/guida-stampa-3d/scripts/build_guide.py dati/guida_spec.json\n```\n\nLo script gira anche nel Blender aperto via MCP (`exec(open(r\"<progetto>\\blender\\costruisci.py\", encoding=\"utf-8\").read())`), ma ci mette circa 3 minuti: oltre il timeout dell'MCP. Meglio lanciarlo headless e poi aprire il .blend.\n\n## Note\n\n- Nessuna pallina è ancora stata stampata: il gioco del filetto (`TH_GAP`) e i parametri di stampa della guida sono da provare. Conviene stampare prima una sola coppia.\n- Le metà a vite si stampano senza supporti; i tre pezzi unici vogliono supporti ad albero solo dal piatto.\n"
+      }
+    },
+    {
+      "name": "3dprint-stand-controller-ps5",
+      "full_name": "maxeo/3dprint-stand-controller-ps5",
+      "html_url": "https://github.com/maxeo/3dprint-stand-controller-ps5",
+      "description": null,
+      "homepage": null,
+      "created_at": "2026-10-25T22:23:47Z",
+      "updated_at": "2026-11-01T10:35:20Z",
+      "pushed_at": "2026-10-25T23:33:54Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 1127298,
+        "Python": 39580
+      },
+      "license": null,
+      "default_branch": "main",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/stand-ps5/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 3118,
+        "truncated": false,
+        "text": "# Stand Controller PS5\n\nStand da scrivania ricavato dal \"Dual PS5 Controller stand\": un controller sul braccio alto, cuffie sul gancio, portapenne avvitato alla base al posto del controller basso, culla per la custodia delle HUAWEI FreeBuds 3 dietro il montante e porta-telecomando agganciato a un fianco. Apri **guida.html** per la vista 3D, il montaggio e la lista di stampa.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/stand-ps5/guida.html\n\n## Contenuto\n\n- `guida.html`: istruzioni, parametri di stampa e vista 3D interattiva\n- `stl/`: i 5 pezzi da stampare, una copia ciascuno, orientati per la stampa\n  - `P01_Base` (basamento): base originale allargata da Ø180 a Ø190 + madrevite incassata Ø41,8 profonda 6 mm (passo 2,5) + sede della culla (24,8 × 65,2 × 4 mm) + due fori svasati per le viti\n  - `P02_Sostegno` (montante): holder originale senza il braccio basso, con due fori guida Ø3,3 per le viti e una guida a coda di rondine su ciascun fianco (10 mm in faccia, profonda 4, chiusa in basso)\n  - `P03_Portapenne`: a botte Ø45–48 × 90, parete forata a celle di Voronoi, vite Ø41 sul fondo (gioco radiale 0,4 mm)\n  - `P04_Portatelecomando`: tasca inclinata di 20° per un telecomando 37,5 × 14,3 × 150,7 mm, con lingua a coda di rondine (0,2 mm di gioco); va su un fianco a scelta, girato di 180°\n  - `P05_Culla_FreeBuds`: culla della custodia, alta 34 mm sopra la base, con tacco da 3,7 mm incastrato nella sede della base (0,1 mm di gioco per lato)\n- Viteria: 2 viti autofilettanti a testa svasata 4 × 20 mm, da sotto la base nel piede del montante; la sede del tenone ha 0,15 mm di gioco per lato\n- `blender/Stand_Controller_PS5.blend`: assieme (collezione `PEZZI_MONTATI`), originali (`ORIGINALE`, nascosta) e accessori di riferimento (`RIFERIMENTI`: DualSense, custodia FreeBuds 3, cinque penne, cuffie d'esempio, telecomando)\n- `blender/costruisci.py`: genera .blend, STL e `dati/geometria.json` dagli originali (anche come testo nel .blend)\n- `blender/accessori.py`: forme semplificate degli accessori, solo per vedere gli ingombri; il controller è appoggiato alla quota in cui tocca il braccio\n- `dati/`: `guida_spec.json` (sorgente della guida) e `geometria.json` (ingombri, volumi, giochi, mesh chiuse)\n- `originale/`: i due 3mf scaricati, le loro mesh in STL, l'anteprima e `riferimento_portapenne_voronoi.stl`, il vaso a Voronoi da cui viene lo stile del portapenne (semplificato da 5,8 milioni a 29 000 triangoli)\n\nRigenerare i pezzi e la guida:\n\n```\nblender -b --factory-startup --python blender/costruisci.py\npython ~/.claude/skills/guida-stampa-3d/scripts/build_guide.py dati/guida_spec.json\n```\n\n## Note\n\n- Custodia FreeBuds 3: Ø60,9 × 21,8 mm dalla scheda Huawei; tasca Ø62 × 23 mm. Da verificare sulla custodia reale: se non va si ristampa solo la culla.\n- Nessun pezzo nuovo è ancora stato stampato: filetto e culla sono da provare.\n- Per montare o spostare il porta-telecomando va tolto il controller: la lingua entra dall'alto, dove la guida esce dal bordo anteriore del montante.\n- La colonna sdraiata misura 248,8 mm: sul piatto da 250 va messa in diagonale.\n"
+      }
+    },
+    {
+      "name": "3dprint-organizer-modulare",
+      "full_name": "maxeo/3dprint-organizer-modulare",
+      "html_url": "https://github.com/maxeo/3dprint-organizer-modulare",
+      "description": null,
+      "homepage": null,
+      "created_at": "2026-09-27T09:27:04Z",
+      "updated_at": "2026-11-01T10:35:28Z",
+      "pushed_at": "2026-09-27T14:36:02Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 771224,
+        "Python": 38375,
+        "JavaScript": 29615
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/organizer/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 9277,
+        "truncated": true,
+        "text": "# Organizer Modulare\n\nBase parametrica per un organizer autoreggente e impilabile. La pagina in `originale/` è una traccia concettuale.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/organizer/guida.html\n\n## File\n\n- `Organizer_Modulare_Parametrico.blend`: scena Blender con tre livelli standard (250 × 240 mm, passo 106 mm) e script incorporato nel Text Editor.\n- `organizer_parametrico.py`: sorgente dello stesso generatore, da eseguire in Blender.\n- `HANDOFF.md`: obiettivi, stato e prossimi passi.\n\n## Cambiare tipologia e dimensioni\n\nIn Blender apri il Text Editor, seleziona `organizer_parametrico.py`, modifica la riga `CONFIG` in fondo e premi **Alt+P**. Lo script rigenera solo la collezione `Organizer_Generato`. Usa misure in millimetri.\n\nEsempio:\n\n```python\nCONFIG = make_config(\"mezzo\", width_mm=170, depth_mm=220,\n                     tray_height_mm=55, clearance_above_mm=60,\n                     levels=2, dividers_long=2, dividers_cross=3,\n                     drawer_open_fraction=0.25)\n```\n\nPreset disponibili: `standard`, `mezzo`, `basso`, `alto`, `compatto` (200 × 200). Tutti i preset hanno ogni pezzo entro un piatto 230 × 230 mm (`PRINT_BED_MM`); l’export Blender avvisa se un pezzo lo supera. Nella guida il pulsante **Stampante** (in alto a destra, accanto al tema) imposta l’area di stampa reale X × Y × Z, con alcune stampanti comuni: il pulsante diventa rosso e il pannello Configura elenca i pezzi che non entrano in nessuna orientazione a 90°. Divisori: `dividers_long` e `dividers_cross` (modalità `modulare`) oppure `divider_mode=\"disegno\"` con `divider_layout` (vedi *Divisori*); i vecchi `open`, `lane`, `grid` valgono 0+0, 1+0, 1+3. Si possono modificare anche `wall_mm`, `side_clearance_mm`, `vertical_clearance_mm`, `post_mm`, `joint_mm` e `joint_clearance_mm`. Il secondo cassetto è quello mostrato estratto; se c'è un solo livello, si estrae il primo.\n\nIl modello distingue telaio, guide, cassetti e divisori in collezioni. La struttura standard misura 318 mm di altezza, più 6 mm di tenoni superiori. Le sedi sono 0,35 mm più larghe del tenone per lato.\n\n## Stato del prototipo\n\nQuesta è una base geometrica per sviluppare le varianti. I traversi hanno tenoni 6 × 5 × 8 mm con un dente a L di 3 × 1,5 mm in punta; i montanti hanno sedi cieche 6,7 × 8,5 mm alte 5,7 + 1,5 mm con una tasca sul fondo. Il traverso si inserisce sollevato e poi si abbassa di 1,5 mm: resta agganciato e sopra il tenone rimane una luce di 1,5 mm. Longherone basso, guida a L e fermo posteriore sono un unico pezzo per lato (`Longherone_guida_S/D`). Il gioco nominale dei tenoni è 0,35 mm per lato. Prima di stampare bisogna misurare lo spazio reale, calibrare i giochi con provini, verificare scorrimento e portata e suddividere i pezzi che superano il piano di stampa.\n\n## STL e guida HTML\n\n`stl/` contiene gli 11 STL del primo modulo standard, con sigle per gruppo: **C** cassetto, **D** divisori, **G** guide, **R** ruote, **T** telaio (numerate dentro il gruppo; nel configuratore i divisori diventano D01, D02, …). I pezzi uguali hanno un solo file: longherone alto (T01), montante anteriore (T02) e traversa posteriore (T05) si stampano due volte per livello. I longheroni guida (G01/G02) e i montanti posteriori (T03/T04) sono speculari e restano distinti. Per la torre a tre livelli: tre copie di ogni file, sei per i pezzi doppi. `stl/manifest.json` registra quote e posizioni di montaggio.\n\nPer rigenerare gli STL dopo una modifica a `CONFIG`, decommenta la riga `export_first_level_stls(...)` in fondo allo script e premi Alt+P. Il formato è millimetri, con Z=0 sul piano di stampa. La guida offline è `guida.html`; la sua sorgente è `dati/guida_spec.json`.\n\n**Stato:** STL preliminari. Lo standard è pensato per un piatto 230 × 230 mm: cassetto 205 × 224,9 mm compresa la presa frontale, traverse 222 mm, longheroni 212 mm, montanti 22 × 22 × 112 mm da stampare in piedi. I giunti sono modellati ma non ancora calibrati con una stampa; non attribuire una portata alla torre senza prova fisica.\n\nLa presa del cassetto è una mezza C integrata nella parete frontale: il guscio esterno curva fino a circa 15 mm di sporgenza e sfuma ai lati. La tasca è aperta fino al bordo superiore e attraversa la parete verso l'interno del cassetto, così si possono infilare le dita. Il guscio resta unito sotto e ai lati. Anche questa zona richiede un provino per verificarne comodità e resistenza.\n\n## Ruote\n\nLo standard ha 4 ruote Ø10 × 3 mm sotto il cassetto, due per lato (`wheels=4`). Nel pannello Configura (*Ruote sotto il cassetto*) si sceglie nessuna, 4, 6, 8 o 10: le due estreme stanno vicino a fronte e fondo, le altre a metà fra due sedi dei divisori, distribuite il più possibile in modo uniforme. Senza ruote il cassetto scivola sulla mensola come prima. Ogni ruota sta in un supporto ricavato dentro il cassetto, lontano dalle sedi dei divisori, e gira su un perno Ø3,42 × 8,7 mm (stesso accoppiamento tarato dei perni Sakura: sede quadrata da 3,4, foro della ruota 3,8). Il perno si infila dall’esterno della sponda fino a filo; a cassetto montato resta bloccato dalla guida, a 0,5 mm. La ruota sporge 2 mm sotto il fondo: la mensola della guida si abbassa di conseguenza e si allarga verso l’interno, così il cassetto resta alla stessa quota e il modulo non cresce. Pezzi: `R01_Perno_ruota` e `R02_Ruota_cassetto`, da stampare 4 per cassetto (12 per tre livelli). Nella guida le ruote compaiono tutte e quattro grazie al campo `instances` dello spec. Non ancora provate in stampa.\n\n## Scanalature modulari\n\nIl cassetto ha sedi verticali su tutti e quattro i lati, a passo 20 mm. Nello standard ci sono 9 posizioni per ciascun lato, larghe 3,0 mm e profonde 1,0 mm: resta una parete esterna di 2,2 mm. I divisori sono spessi 2,4 mm ed entrano nelle sedi delle pareti. Verificare il gioco reale con un provino prima della stampa completa.\n\n## Divisori\n\nGli incastri sono a mezzo legno e da un lato solo: i longitudinali (fronte-fondo) hanno gli in"
+      }
+    },
+    {
+      "name": "3dprint-skinkocchiali",
+      "full_name": "maxeo/3dprint-skinkocchiali",
+      "html_url": "https://github.com/maxeo/3dprint-skinkocchiali",
+      "description": "SkinkOcchiali: modulo porta occhiali e patch stampato in 3D, revisione 14",
+      "homepage": null,
+      "created_at": "2026-09-26T14:33:28Z",
+      "updated_at": "2026-11-01T10:35:22Z",
+      "pushed_at": "2026-10-20T13:26:00Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [],
+      "language": "HTML",
+      "languages": {
+        "HTML": 1092725
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/skinkocchiali/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 5514,
+        "truncated": false,
+        "text": "# SkinkOcchiali\n\nVersione attuale: revisione 14. Apri **guida.html** per la vista 3D interattiva, il movimento del vassoio, gli STL e le istruzioni.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/skinkocchiali/guida.html\n\n- `stl/P01`–`P06`: sei pezzi da stampare, una copia ciascuno, millimetri e Z=0.\n- `stl/P07_Chiave_meandro.stl`: chiave a S da 2 mm che unisce P06 a P01, **due copie**; sta in tasche aperte sotto P06, invisibili da sopra.\n- `stl/P08_Fermo_L.stl`: fermo a L che blocca P02 dal lato Sud, tre perni nelle tre file di fori di P01.\n- `dati/guida_spec.json`: sorgente della guida (skill guida-stampa-3d).\n- `blender/SkinkOcchiali_v14.blend`: assieme modificabile; fotogrammi 1–60 per il sollevamento di 25 mm.\n- `documenti/LEGGIMI_STAMPA_E_MONTAGGIO.txt`, `documenti/mappa_montaggio.svg`: istruzioni offline.\n- `prove/`: guida e cursore corti ricavati dalla geometria reale.\n- `originale/`: bozza e documenti originali, più assieme v14 di riferimento da NON stampare come pezzo unico.\n- `documenti/progetto_sistema_modulare_mobile_v14.md`: specifiche aggiornate.\n- `dati/verifica_geometria.json` e `dati/verifica_STL.json`: controlli digitali.\n\nNord = destra, Sud = sinistra guardando il frontale. Nell'assieme: X cresce verso destra, Y verso il fondo, Z verso l'alto. Le parti sono state riflesse in profondità rispetto alla bozza per correggere l'inversione della vista frontale.\n\nIl nuovo porta patch ha pareti piene e una sola fessura funzionale. Il fondo mobile e l'asticella frontale sono un unico pezzo separato. Il cursore si estrae dall'alto: non ha un blocco in posizione sollevata.\n\nVerifica digitale completata; accoppiamento e scorrimento da tarare con i provini sulla propria stampante. Il progetto conserva la struttura della bozza e non costituisce una riprogettazione completa per stampa senza supporti.\n\nAggiornamento su richiesta: asta P05 accorciata da 88,7 a 29,57 mm (un terzo). Presa, vassoio e corsa di 25 mm invariati.\n\nAggiornamento del 14 settembre 2026: lato Sud di P01 aperto, parete posteriore dietro P02/P03, fermi superiori agli angoli della grata, nasello di P06 arrotondato e giunto P01–P06 a chiave a meandro (P07). P02 e P03 sono profondi 77,3 mm, invertiti (P02 a Sud, P03 a Nord) e fissati su tre file di fori; nuovo fermo a L P08; tasca del porta patch a portapenne, alta e lasca.\n\nAggiornamento del 27 settembre 2026: le fessure a S di P06 sono diventate tasche aperte solo sotto (2,2 mm, piano intero sopra) e la chiave P07 è scesa a 2 mm di spessore; P08 ha il terzo perno a Y = 42,5 mm.\n\n\nAGGIORNAMENTO 1 OTTOBRE 2026\nAltezza totale aumentata da 218,7 a 220,3 mm (+1,6 mm).\nAllungati solo i quattro fermi superiori di P01 e i due fermi corrispondenti\nnel provino T04_Fetta_Sud_completa.stl, ora alto 220,3 mm.\nQuota della grata, base, incastri e altri pezzi invariati. T01, T02 e T03 invariati.\nLa misura interna del mobile di 219 mm nei documenti precedenti non e stata aggiornata: aumento del modulo confermato dall'utente.\n\n\nAGGIORNAMENTO 1 OTTOBRE 2026 - PROVINO T04 PIU SOTTILE\nT04 ridotto da 16 a 8 mm di larghezza: fetta X = 0-8 mm,\nprofondita 100 mm (grata compresa), altezza 220,3 mm.\nLa geometria e tagliata, non scalata. T03 e il modulo finale restano invariati.\nIl taglio intercetta il secondo foro di ogni fila (X = 7 mm) e le tasche a\nmeandro; per provare gli incastri completi usare T03.\n\n\nProvino T05 aggiunto il 1 ottobre 2026: riquadro 20 x 20 x 3 mm della tasca sotto P06, da provare con la chiave P07 esistente.\n\n\n2 ottobre 2026: aggiunte in prove tre chiavi a S P07 da 16,1 x 19,1 mm, spesse 1,7 / 1,4 / 1,2 mm (T06, T07, T08).\n\n\n2 ottobre 2026: aggiunta chiave di prova T09, 16,25 x 19,25 x 1,6 mm.\n\n\n2 ottobre 2026: aggiunta chiave di prova T10 con profilo piu aderente (+0,10 mm per lato rispetto a T09), spessore 1,6 mm.\n\n\n2 ottobre 2026: T11 con grata estesa di 11 mm fino a chiudere i quadretti; corpo largo 45 mm, ingombro totale 56 x 100 x 52,5 mm, soffitto a 5 mm dalla grata e piedino da 12 mm.\n\n\n2 ottobre 2026: aggiunta chiave di prova T11, ulteriore aumento del profilo di 0,10 mm per lato rispetto a T10; 16,65 x 19,65 x 1,6 mm. Taratura sul gioco fisico, con lieve interferenza CAD nominale.\n\n\n2 ottobre 2026: aggiunto T12, test bridge numerato con campate da 2 a 25 mm, da stampare senza supporti con il profilo della grata.\n\n\n3 ottobre 2026: aggiunto T12, test bridge numerato con campate da 2 a 15 mm, da stampare senza supporti con il profilo della grata.\n\n\n3 ottobre 2026: aggiunto T12, test bridge numerato con campate da 2 a 15 mm, da stampare senza supporti con il profilo della grata.\n\n\n20 ottobre 2026: P01 aggiornato.\n- Grata: aggiunte barre a X = 30, 50, 70, 90 e 106,5 mm; tutte le colonne sono ora strette (4,5–8 mm) e in stampa i ponti non superano gli 8 mm.\n- Tasca del porta patch: il fondo scende da Z = 5 a Z = 3,2 mm (0,2 mm sopra P06), a Z = 4,2 mm sopra il bordino Nord di P06 (X 105,6–108,4).\n- STL P01 rigenerato (volume 180 844 mm³, mesh chiusa); guida.html rigenerata. Provino T11 aggiornato con le stesse modifiche; T03 e T04 (X 0–16 e 0–8 mm) non toccano le zone modificate e restano validi.\n\n\n20 ottobre 2026 (2): parete esterna Nord di P01 da 0,8 a 2 mm, come la parete interna accanto.\n- Fessura della Sezione 1 invariata (2,4 mm); P01 largo 116,2 mm, assieme 151,2 × 126,1 × 220,3 mm.\n- Fermi superiori Nord spostati di 1,2 mm (X 106,2–116,2), stessa misura di prima; bordo Nord della grata da 4,2 mm.\n- Stessa modifica sul provino T11, ora 57,2 × 100 × 52,5 mm.\n"
+      }
+    },
+    {
+      "name": "3dprint-gattolavello",
+      "full_name": "maxeo/3dprint-gattolavello",
+      "html_url": "https://github.com/maxeo/3dprint-gattolavello",
+      "description": "GattoLavello: porta-saponi con gatto stampato in 3D, kit compatto in 7 pezzi a incastro",
+      "homepage": null,
+      "created_at": "2026-09-26T07:15:28Z",
+      "updated_at": "2026-11-01T10:35:26Z",
+      "pushed_at": "2026-09-27T14:36:10Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [],
+      "language": "HTML",
+      "languages": {
+        "HTML": 3897624
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/gattolavello/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 1159,
+        "truncated": false,
+        "text": "# GattoLavello\n\nPorta-saponi da appoggio con un gatto, stampato in 3D. Kit compatto in 7 pezzi a incastro, tutti entro 230 mm (piatto 250 × 250 mm), senza perni da stampare a parte.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/gattolavello/guida.html\n\nLa guida online è una copia pubblica di [guida.html](guida.html), pubblicata dal repo\n[3dprint-guide](https://github.com/maxeo/3dprint-guide).\n\n## Contenuto\n\n- `guida.html`: istruzioni, parametri di stampa e vista 3D interattiva\n- `stl/`: i 7 pezzi da stampare, una copia ciascuno\n  - `G1`, `G2`: gatto (parete e coda; testa, petto e zampe)\n  - `V1`, `V2`: vasca posteriore e anteriore\n  - `R1`: ripiano superiore; `S1`, `S2`: grate della vasca\n- `blender/GattoLavello_compatto_kit.blend`: file Blender del kit (collezione `KIT_STAMPA_compatto`)\n- `documenti/`: anteprime e `HANDOFF.md` (stato del progetto)\n- `dati/`: `geometria.json`, `verifica_stl.json`, `guida_spec.json` (sorgente della guida) e `vista_guida/` (mesh alleggerite per la vista 3D)\n- `originale/`: gatto di riferimento `21.stl`, immagini `riferimento_1…5.png` e pagina di partenza\n\nBlend e STL sono in Git LFS.\n"
+      }
+    },
+    {
+      "name": "3dprint-guide",
+      "full_name": "maxeo/3dprint-guide",
+      "html_url": "https://github.com/maxeo/3dprint-guide",
+      "description": "Guide HTML di stampa e montaggio dei progetti 3D (GitHub Pages)",
+      "homepage": "https://maxeo.github.io/3dprint-guide/",
+      "created_at": "2026-09-13T10:50:29Z",
+      "updated_at": "2026-11-01T12:31:44Z",
+      "pushed_at": "2026-11-20T16:46:01Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 25899526,
+        "JavaScript": 17303,
+        "Python": 10973,
+        "Shell": 3993
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": true,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/",
+        "label": "Guide interattive"
+      },
+      "readme": {
+        "length": 2020,
+        "truncated": false,
+        "text": "# Guide di stampa 3D\n\nGuide HTML di stampa e montaggio dei progetti 3D, pubblicate con GitHub Pages:\nhttps://maxeo.github.io/3dprint-guide/\n\n| Progetto | Guida | Sorgenti (privati) |\n|---|---|---|\n| Sakura | https://maxeo.github.io/3dprint-guide/sakura/guida.html | [3dprint-sakura](https://github.com/maxeo/3dprint-sakura) |\n| Supporto per tablet | https://maxeo.github.io/3dprint-guide/supporto-tablet/guida.html | [3dprint-supporto-tablet](https://github.com/maxeo/3dprint-supporto-tablet) |\n| GattoLavello compatto | https://maxeo.github.io/3dprint-guide/gattolavello/guida.html | [3dprint-gattolavello](https://github.com/maxeo/3dprint-gattolavello) |\n| SkinkOcchiali | https://maxeo.github.io/3dprint-guide/skinkocchiali/guida.html | [3dprint-skinkocchiali](https://github.com/maxeo/3dprint-skinkocchiali) |\n| Organizer modulare | https://maxeo.github.io/3dprint-guide/organizer/guida.html | [3dprint-organizer-modulare](https://github.com/maxeo/3dprint-organizer-modulare) |\n| Stand Controller PS5 | https://maxeo.github.io/3dprint-guide/stand-ps5/guida.html | [3dprint-stand-controller-ps5](https://github.com/maxeo/3dprint-stand-controller-ps5) |\n| Palline Traforate | https://maxeo.github.io/3dprint-guide/palline/guida.html | [3dprint-palline-traforate](https://github.com/maxeo/3dprint-palline-traforate) |\n| Supporto Telefono | https://maxeo.github.io/3dprint-guide/supporto-telefono/guida.html | [3dprint-supporto-telefono](https://github.com/maxeo/3dprint-supporto-telefono) |\n| Calendario dell'Avvento | https://maxeo.github.io/3dprint-guide/calendario-avvento/guida.html | [3dprint-calendario-avvento](https://github.com/maxeo/3dprint-calendario-avvento) |\n| Supporto Muro Tablet T65 | https://maxeo.github.io/3dprint-guide/supporto-muro-tablet/guida.html | [3dprint-supporto-muro-tablet](https://github.com/maxeo/3dprint-supporto-muro-tablet) |\n\nI sorgenti dei progetti stanno nei repo privati `3dprint-*`. Le cartelle qui sono copie:\nper aggiornarle eseguire `./aggiorna_guide.sh`, poi commit e push.\n"
+      }
+    },
+    {
+      "name": "3dprint-supporto-tablet",
+      "full_name": "maxeo/3dprint-supporto-tablet",
+      "html_url": "https://github.com/maxeo/3dprint-supporto-tablet",
+      "description": "Supporto per tablet stampato in 3D, diviso in pezzi a incastro",
+      "homepage": null,
+      "created_at": "2026-09-13T10:04:09Z",
+      "updated_at": "2026-11-01T10:35:23Z",
+      "pushed_at": "2026-09-29T21:07:07Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 852104,
+        "Python": 22642
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/supporto-tablet/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 2532,
+        "truncated": false,
+        "text": "# Supporto per tablet\n\nSupporto per tablet stampato in 3D (V7), in 9 pezzi a incastro senza perni.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/supporto-tablet/guida.html\n\nLa guida online è una copia pubblica di [guida.html](guida.html), pubblicata dal repo\n[3dprint-guide](https://github.com/maxeo/3dprint-guide).\n\n## Contenuto\n\n- `guida.html`, [documenti/ISTRUZIONI.md](documenti/ISTRUZIONI.md), `documenti/QUANTITA_DA_STAMPARE.txt`: istruzioni, geometria e quantità (misure in `dati/`)\n- `stl/pezzi_singoli/`: STL dei 9 pezzi da stampare\n- `stl/supporto_assemblato.stl`, `stl/tutti_i_pezzi_separati.stl`, `blender/supporto_22cm.blend`: modello completo\n- `prove/`: provini degli incastri\n- `originale/`: modello di partenza\n\n## Varianti con meno pezzi\n\nNella guida il pulsante **Varianti** (in alto, accanto a Stampante) unisce moduli in un solo pezzo: vista 3D, passaggi, mappa e lista di stampa si aggiornano; la scelta resta salvata nel browser e si può condividere con `guida.html#variante=S04,B06`.\n\n| Sigla | Unisce | Stampa X × Y × Z, mm | Note |\n|---|---|---|---|\n| A03 | S03 + A01 + A02 | 189,22 × 117,89 × 170 | supporto di circa 57 mm fra i due appoggi |\n| S04 | S02 + S03 + A01 + A02 | 189,22 × 187,76 × 170 | come A03 |\n| S05 | S01 + S02 + S03 + A01 + A02 | 253,13 × 187,76 × 170 | non entra in un piatto da 220–230 mm |\n| B06 | B03 + B01 | 146,20 × 86,20 × 98 | sbalzo basso sotto il piede, circa 20 mm |\n\nParte alta e base si scelgono separatamente: da 9 pezzi si arriva a 4 (S05 + B06 + B04 + B05). I pezzi uniti conservano gli incastri esterni tarati (G015) e lo stesso orientamento di stampa dei moduli; gli incastri interni spariscono e il loro gioco è riempito.\n\nGli STL sono in `stl/varianti/` e le misure in `dati/varianti.json`, generati da `blender/varianti.py` (anche come testo nel `.blend`: Alt+P) o da riga di comando:\n\n```\nblender -b blender/supporto_22cm.blend --python blender/varianti.py\n```\n\nLo script unisce i solidi V7 nella posa di montaggio e riempie le fessure dei giunti interni con l'intersezione dei due pezzi spostati di ±0,35 mm in 26 direzioni: niente sporgenze oltre le superfici esterne. Controllato: un solo solido chiuso per variante, ingombri uguali a quelli dei pezzi di partenza. Nessuna prova di stampa eseguita.\n\nNel `.blend` la scena **Montaggio** ha `Standard_9_pezzi` (Base, Schienale, Appoggio), `Varianti` (esclusa dalla vista: accendila nell'Outliner) e `Riferimento`; la scena **Stampa** ha i moduli orientati, i provini e `Varianti_stampa`.\n"
+      }
+    },
+    {
+      "name": "3dprint-sakura",
+      "full_name": "maxeo/3dprint-sakura",
+      "html_url": "https://github.com/maxeo/3dprint-sakura",
+      "description": "Sakura: pannello decorativo stampato in 3D in 6 moduli da 7 mm con giunti a perno",
+      "homepage": null,
+      "created_at": "2026-09-13T10:02:42Z",
+      "updated_at": "2026-11-01T10:35:25Z",
+      "pushed_at": "2026-09-27T14:36:17Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "3d-printing"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 266855
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/3dprint-guide/sakura/guida.html",
+        "label": "Guida interattiva"
+      },
+      "readme": {
+        "length": 871,
+        "truncated": false,
+        "text": "# Sakura\n\nPannello decorativo 410 × 520 × 7 mm stampato in 3D, diviso in 6 moduli uniti da 21 perni Ø3,42 mm.\n\n**Guida di stampa e montaggio:** https://maxeo.github.io/3dprint-guide/sakura/guida.html\n\nLa guida online è una copia pubblica di [guida.html](guida.html), pubblicata dal repo\n[3dprint-guide](https://github.com/maxeo/3dprint-guide).\n\n## Contenuto\n\n- `guida.html`, `documenti/LEGGIMI_STAMPA_E_MONTAGGIO.txt`, `documenti/mappa_montaggio.svg`: istruzioni e impostazioni di stampa\n- `dati/guida_spec.json`: sorgente di `guida.html`, da rigenerare con `build_guide.py` della skill guida-stampa-3d\n- `stl/P01`…`P06_*_7mm.stl`: moduli, una copia ciascuno\n- `stl/PERNO_D3.42_L15_stampare_21_copie.stl`: perno, 21 copie (in `stl/` anche le varianti Ø3,45–3,55)\n- `prove/`: provini e giunto usati per tarare le sedi\n- `originale/`: pannello intero prima della divisione\n"
+      }
+    },
+    {
+      "name": "autoconvert-tz-gf",
+      "full_name": "maxeo/autoconvert-tz-gf",
+      "html_url": "https://github.com/maxeo/autoconvert-tz-gf",
+      "description": "Google Apps Script che rigenera un Google Form da un foglio di calcolo gestendo i fusi orari",
+      "homepage": null,
+      "created_at": "2024-07-06T16:56:04Z",
+      "updated_at": "2026-11-18T08:19:53Z",
+      "pushed_at": "2024-08-01T18:29:33Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false,
+      "type": "active",
+      "topics": [
+        "legacy"
+      ],
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 10308
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 2670,
+        "truncated": false,
+        "text": "# Script di Aggiornamento del Google Form\n\nLo script di aggiornamento del Google Form è progettato per gestire le operazioni del form in base ai dati recuperati da un foglio di lavoro in Google Spreadsheet. Questo script è scritto in ECMAScript 6 e utilizza le Google Apps Script Services per interagire con Google Form e Google Spreadsheet.\n\n## Funzionalità Principali\n\n1. **Aggiornamento delle domande del Google Form:** Lo script elimina tutte le domande esistenti nel form e crea nuove domande basate sui dati recuperati dal foglio di lavoro.\n\n2. **Gestione delle Timezone:** Lo script gestisce le domande basate sulla timezone degli utenti. Per ogni timezone, crea una nuova sezione nel form.\n\n3. **Preparazione dei Dati:** Lo script ha un metodo per preparare i dati recuperati dal foglio di lavoro, formattando e riorganizzando i dati come richiesto.\n\n## Come utilizzare lo script\n\n1. **Struttura del Google Spreadsheet:** Lo script richiede che il tuo foglio di lavoro di Google Spreadsheet sia strutturato in un modo specifico per funzionare correttamente. Nella prima pagina del tuo Google Spreadsheet, devi avere una tabella con le seguenti colonne e tipo di dati:\n\n   | Data disponibilità | Ora disponibilità from     | Persone                               |\n   |--------------------|----------------------------|---------------------------------------|\n   | (Data)             | (Orario nel formato HH:MM) | (Stringa separata da virgole di nomi) |\n\n   Esempio:\n\n   | Data disponibilità | Ora disponibilità from | Persone             |\n   |--------------------|------------------------|---------------------|\n   | 2024-07-01         | 16:00                  | Mario, Luigi, Peach |\n   | 2024-07-01         | 17:00                  | Mario, Luigi, Peach |\n   | 2024-07-01         | 18:00                  | Mario, Luigi, Peach |\n\n2. **Recuperare `formId` e `sheetId`:** Questi sono gli ID univoci del tuo Google Form e Google Spreadsheet. Dovresti sostituire questi valori con i tuoi ID univoci. Puoi trovare l'ID del tuo Google Form nell'URL mentre stai modificando il form, e l'ID del Google Spreadsheet nell'URL mentre stai visualizzando il foglio di lavoro.\n\n3. **Esecuzione dello script:** Una volta impostato l'ID del form e del foglio di lavoro, puoi eseguire lo script. Lo script aggiornerà il Google Form sulla base dei dati presenti nel foglio di lavoro.\n\n## Contribuire\n\nLe segnalazioni di bug, le richieste di funzionalità e i contributi di codice sono i benvenuti. Se stai contribuendo con del codice, assicurati di seguire le linee guida di stile del codice in uso.\n\n## Licenza\n\nQuesto progetto è con licenza sotto i termini della licenza MIT.\n"
+      }
+    },
+    {
+      "name": "net-deployer",
+      "full_name": "maxeo/net-deployer",
+      "html_url": "https://github.com/maxeo/net-deployer",
+      "description": "small and simple tool to deploy ",
+      "homepage": null,
+      "created_at": "2022-03-01T22:07:35Z",
+      "updated_at": "2026-09-13T10:08:54Z",
+      "pushed_at": "2022-03-01T22:18:23Z",
+      "stargazers_count": 0,
+      "forks_count": 2,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "C#",
+      "languages": {
+        "C#": 7537
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 48,
+        "truncated": false,
+        "text": "# net-deployer\nsmall and simple tool to deploy \n"
+      }
+    },
+    {
+      "name": "challenge-airprice",
+      "full_name": "maxeo/challenge-airprice",
+      "html_url": "https://github.com/maxeo/challenge-airprice",
+      "description": "Challenge Airprice: API PHP con frontend Vue e ambiente Docker",
+      "homepage": null,
+      "created_at": "2021-11-12T22:22:00Z",
+      "updated_at": "2026-09-13T10:08:55Z",
+      "pushed_at": "2021-11-23T16:51:17Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "PHP",
+      "languages": {
+        "PHP": 1096075,
+        "Vue": 94159,
+        "Blade": 8092,
+        "Shell": 7677,
+        "Dockerfile": 2307,
+        "HTML": 1667
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 200,
+        "truncated": false,
+        "text": "## DEMO\nhttps://vue.airprice.lavori.ovh/\n\n### Demo credentials\n\n `user` admin\n\n `password` admin\n\n### Query of algorithm\nhttps://github.com/maxeo/challenge-airprice/blob/master/extra/example-query.sql"
+      }
+    },
+    {
+      "name": "timer-alessandro",
+      "full_name": "maxeo/timer-alessandro",
+      "html_url": "https://github.com/maxeo/timer-alessandro",
+      "description": "Timer web distribuito anche come estensione Chrome",
+      "homepage": null,
+      "created_at": "2021-10-13T20:32:32Z",
+      "updated_at": "2026-09-13T10:08:56Z",
+      "pushed_at": "2021-11-13T17:24:16Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "HTML",
+      "languages": {
+        "HTML": 5132,
+        "PHP": 4134,
+        "Shell": 2061,
+        "Dockerfile": 374
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": true,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/timer-alessandro/",
+        "label": "Demo online"
+      },
+      "readme": {
+        "length": 144,
+        "truncated": false,
+        "text": "# timer-alessandro\n\n## DEMO\nhttps://maxeo.github.io/timer-alessandro/demo/\n\n## CRX\nhttps://github.com/maxeo/timer-alessandro/raw/master/app.crx\n"
+      }
+    },
+    {
+      "name": "tynamic",
+      "full_name": "maxeo/tynamic",
+      "html_url": "https://github.com/maxeo/tynamic",
+      "description": "Libreria JavaScript per il rendering dinamico di tabelle virtuali",
+      "homepage": null,
+      "created_at": "2021-08-11T12:25:16Z",
+      "updated_at": "2026-09-13T10:08:57Z",
+      "pushed_at": "2021-08-16T12:53:05Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": null,
+      "languages": {},
+      "license": null,
+      "default_branch": "master",
+      "has_pages": true,
+      "parent": null,
+      "demo": {
+        "url": "https://maxeo.github.io/tynamic/",
+        "label": "Demo online"
+      },
+      "readme": {
+        "length": 3811,
+        "truncated": false,
+        "text": "# Tynamic\n\nThe library is implementation in pure JavaScript. With this library you can render a virtual table dynamically.\n\nYou can get start with interactive version here: https://maxeo.github.io/tynamic/demo/\n\n## Usage\n\n### Standard bootstrap table without library\n\n```html\n<table id=\"test1\" class=\"table table-dark table-striped\">\n    <thead>\n    <tr>\n        <th>#</th>\n        <th>First</th>\n        <th>Last</th>\n        <th>Handle</th>\n    </tr>\n    </thead>\n    <tbody>\n    <tr>\n        <td>1</td>\n        <td>Mark</td>\n        <td>Otto</td>\n        <td>@mdo</td>\n    </tr>\n    <tr>\n        <td>2</td>\n        <td>Jacob</td>\n        <td>Thornton</td>\n        <td>@fat</td>\n    </tr>\n    <tr>\n        <td>3</td>\n        <td colspan=\"2\">Larry the Bird</td>\n        <td>@twitter</td>\n    </tr>\n    </tbody>\n</table>\n```\n\n![Screenshot](demo/screenshot/demo-001.png)\n\n### Standard bootstrap table with library:\n\n#### HTML\n\n```html\n<table id=\"test2\" class=\"table table-dark table-striped\">\n</table>\n```\n\n#### JAVASCRIPT\n\n```javascript\ntynamic.updateTable(\n    document.getElementById(\"test2\"),\n    {\n        'head': ['#', 'First', 'Last', 'Handle'],\n        'body': [\n            [1, 'Mark', 'Otto', '@mdo'],\n            [2, 'Jacob', 'Thornton', '@fat'],\n            [3, {'html': 'Larry the Bird', 'attr': {'colSpan': 2}}, '@twitter'],\n        ]\n    },\n)\n```\n\n#### RESULT\n\n![Screenshot](demo/screenshot/demo-001.png)\n\n### Alternative usage:\n\n#### HTML\n\n```html\n<table id=\"test3\" class=\"table table-dark table-striped\">\n</table>\n```\n\n#### JAVASCRIPT\n\n```javascript\ntynamic.updateTable(\n    document.getElementById(\"test3\"),\n    {\n        'data': [\n            {\n                '#': 1,\n                'First': 'Mark',\n                'Last': 'Otto',\n                'Handle': '@mdo',\n            },\n            {\n                '#': 2,\n                'First': 'Jacob',\n                'Last': 'Thornton',\n                'Handle': '@fat',\n            },\n            {\n                '#': 3,\n                'First': {'html': 'Larry the Bird', 'attr': {'colSpan': 2}},\n                'Handle': '@twitter',\n            },\n        ]\n    },\n)\n```\n\n#### RESULT\n\n![Screenshot](demo/screenshot/demo-001.png)\n\n### Custom usage:\n\n#### HTML\n\n```html\n<table id=\"test4\" class=\"table table-dark\">\n</table>\n```\n\n#### JAVASCRIPT\n\n```javascript\ntynamic.updateTable(\n    document.getElementById(\"test4\"),\n    {\n        'head': {\n            'class': \"table-light\",\n            'data': [{'html': '#', 'class': 'bg-danger'}, 'First', 'Last', 'Handle'],\n        },\n        'body': {\n            'class': 'table-dark',\n            'data': [\n                [{'tag': 'th', 'html': 1}, {'html': 'Mark', 'class': 'bg-warning text-dark'}, 'Otto', '@mdo'],\n                [2, 'Jacob', {'html': 'Thornton', 'attr': {'title': 'custom', 'style': 'color:red'}}, '@fat'],\n                [3, {'html': 'Larry the Bird', 'attr': {'colSpan': 2}}, {'html': '<button class=\"btn btn-success\">button green</button>', 'f': 'clickMe'}],\n            ]\n        }\n    }, {\n        clickMe: function (data, td) {\n            let btn = td.querySelector('button');\n            btn.addEventListener('click', function () {\n                if (btn.classList.contains('btn-success')) {\n                    btn.innerHTML = 'button red';\n                    btn.classList.remove('btn-success');\n                    btn.classList.add('btn-danger');\n                } else {\n                    btn.innerHTML = 'button green';\n                    btn.classList.add('btn-success');\n                    btn.classList.remove('btn-danger');\n                }\n\n            })\n        }\n    }\n)\n```\n\n#### RESULT\n\n![Screenshot](demo/screenshot/demo-002.png)\n\n\n\n\n### Try yourself:\n\nYou can [Click here](https://jsfiddle.net/maxeo/phmyq3us/4/) to test you custom code"
+      }
+    },
+    {
+      "name": "faqw",
+      "full_name": "maxeo/faqw",
+      "html_url": "https://github.com/maxeo/faqw",
+      "description": "Applicazione Symfony per la gestione di FAQ con ambiente Docker",
+      "homepage": null,
+      "created_at": "2021-06-03T22:01:16Z",
+      "updated_at": "2026-09-13T10:08:59Z",
+      "pushed_at": "2021-06-03T22:28:00Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "PHP",
+      "languages": {
+        "PHP": 4032,
+        "Shell": 2809,
+        "Dockerfile": 2363,
+        "Twig": 574
+      },
+      "license": null,
+      "default_branch": "main",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 17,
+        "truncated": false,
+        "text": "### Get started:\n"
+      }
+    },
+    {
+      "name": "bootstrap-sass",
+      "full_name": "maxeo/bootstrap-sass",
+      "html_url": "https://github.com/maxeo/bootstrap-sass",
+      "description": "Official Sass port of Bootstrap 2 and 3.",
+      "homepage": "http://getbootstrap.com/css/#sass",
+      "created_at": "2017-03-31T14:15:54Z",
+      "updated_at": "2026-09-13T10:09:05Z",
+      "pushed_at": "2017-03-01T17:44:54Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": true,
+      "type": "fork",
+      "topics": [
+        "legacy"
+      ],
+      "language": "Ruby",
+      "languages": {
+        "Ruby": 63696,
+        "CSS": 31663,
+        "HTML": 3162,
+        "JavaScript": 1936,
+        "Shell": 298
+      },
+      "license": "MIT",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": {
+        "full_name": "twbs/bootstrap-sass",
+        "html_url": "https://github.com/twbs/bootstrap-sass",
+        "description": "Official Sass port of Bootstrap 2 and 3."
+      },
+      "demo": null,
+      "readme": {
+        "length": 13343,
+        "truncated": true,
+        "text": "# Bootstrap for Sass\n[![Gem Version](https://badge.fury.io/rb/bootstrap-sass.svg)](http://badge.fury.io/rb/bootstrap-sass)\n[![npm version](https://img.shields.io/npm/v/bootstrap-sass.svg?style=flat)](https://www.npmjs.com/package/bootstrap-sass)\n[![Bower Version](https://badge.fury.io/bo/bootstrap-sass.svg)](http://badge.fury.io/bo/bootstrap-sass)\n[![Build Status](https://img.shields.io/travis/twbs/bootstrap-sass.svg)](https://travis-ci.org/twbs/bootstrap-sass)\n\n`bootstrap-sass` is a Sass-powered version of [Bootstrap](https://github.com/twbs/bootstrap) 3, ready to drop right into your Sass powered applications.\n\nThis is Bootstrap 3. For Bootstrap 4 use the [Bootstrap Ruby gem](http://github.com/twbs/bootstrap-rubygem) if you use Ruby, and the [main repo](http://github.com/twbs/bootstrap) otherwise.\n\n## Installation\n\nPlease see the appropriate guide for your environment of choice:\n\n* [Ruby on Rails](#a-ruby-on-rails).\n* [Compass](#b-compass-without-rails) not on Rails.\n* [Bower](#c-bower).\n* [npm / Node.js](#d-npm--nodejs).\n\n### a. Ruby on Rails\n\n`bootstrap-sass` is easy to drop into Rails with the asset pipeline.\n\nIn your Gemfile you need to add the `bootstrap-sass` gem, and ensure that the `sass-rails` gem is present - it is added to new Rails applications by default.\n\n```ruby\ngem 'bootstrap-sass', '~> 3.3.6'\ngem 'sass-rails', '>= 3.2'\n```\n\n`bundle install` and restart your server to make the files available through the pipeline.\n\nImport Bootstrap styles in `app/assets/stylesheets/application.scss`:\n\n```scss\n// \"bootstrap-sprockets\" must be imported before \"bootstrap\" and \"bootstrap/variables\"\n@import \"bootstrap-sprockets\";\n@import \"bootstrap\";\n```\n\n`bootstrap-sprockets` must be imported before `bootstrap` for the icon fonts to work.\n\nMake sure the file has `.scss` extension (or `.sass` for Sass syntax). If you have just generated a new Rails app,\nit may come with a `.css` file instead. If this file exists, it will be served instead of Sass, so rename it:\n\n```console\n$ mv app/assets/stylesheets/application.css app/assets/stylesheets/application.scss\n```\n\nThen, remove all the `*= require_self` and `*= require_tree .` statements from the sass file. Instead, use `@import` to import Sass files.\n\nDo not use `*= require` in Sass or your other stylesheets will not be [able to access][antirequire] the Bootstrap mixins or variables.\n\nRequire Bootstrap Javascripts in `app/assets/javascripts/application.js`:\n\n```js\n//= require jquery\n//= require bootstrap-sprockets\n```\n\n`bootstrap-sprockets` and `bootstrap` [should not both be included](https://github.com/twbs/bootstrap-sass/issues/829#issuecomment-75153827) in `application.js`.\n\n`bootstrap-sprockets` provides individual Bootstrap Javascript files (`alert.js` or `dropdown.js`, for example), while\n`bootstrap` provides a concatenated file containing all Bootstrap Javascripts.\n\n#### Bower with Rails\n\nWhen using [bootstrap-sass Bower package](#c-bower) instead of the gem in Rails, configure assets in `config/application.rb`:\n\n```ruby\n# Bower asset paths\nroot.join('vendor', 'assets', 'bower_components').to_s.tap do |bower_path|\n  config.sass.load_paths << bower_path\n  config.assets.paths << bower_path\nend\n# Precompile Bootstrap fonts\nconfig.assets.precompile << %r(bootstrap-sass/assets/fonts/bootstrap/[\\w-]+\\.(?:eot|svg|ttf|woff2?)$)\n# Minimum Sass number precision required by bootstrap-sass\n::Sass::Script::Value::Number.precision = [8, ::Sass::Script::Value::Number.precision].max\n```\n\nReplace Bootstrap `@import` statements in `application.scss` with:\n\n```scss\n$icon-font-path: \"bootstrap-sass/assets/fonts/bootstrap/\";\n@import \"bootstrap-sass/assets/stylesheets/bootstrap-sprockets\";\n@import \"bootstrap-sass/assets/stylesheets/bootstrap\";\n```\n\nReplace Bootstrap `require` directive in `application.js` with:\n\n```js\n//= require bootstrap-sass/assets/javascripts/bootstrap-sprockets\n```\n\n#### Rails 4.x\n\nPlease make sure `sprockets-rails` is at least v2.1.4.\n\n#### Rails 3.2.x\n\nbootstrap-sass is no longer compatible with Rails 3. The latest version of bootstrap-sass compatible with Rails 3.2 is v3.1.1.0.\n\n### b. Compass without Rails\n\nInstall the gem:\n\n```console\n$ gem install bootstrap-sass\n```\n\nIf you have an existing Compass project:\n\n1. Require `bootstrap-sass` in `config.rb`:\n\n    ```ruby\n    require 'bootstrap-sass'\n    ```\n\n2. Install Bootstrap with:\n\n    ```console\n    $ bundle exec compass install bootstrap -r bootstrap-sass\n    ```\n\nIf you are creating a new Compass project, you can generate it with bootstrap-sass support:\n\n```console\n$ bundle exec compass create my-new-project -r bootstrap-sass --using bootstrap\n```\n\nor, alternatively, if you're not using a Gemfile for your dependencies:\n\n```console\n$ compass create my-new-project -r bootstrap-sass --using bootstrap\n```\n\nThis will create a new Compass project with the following files in it:\n\n* [styles.sass](/templates/project/styles.sass) - main project Sass file, imports Bootstrap and variables.\n* [_bootstrap-variables.sass](/templates/project/_bootstrap-variables.sass) - all of Bootstrap variables, override them here.\n\nSome bootstrap-sass mixins may conflict with the Compass ones.\nIf this happens, change the import order so that Compass mixins are loaded later.\n\n### c. Bower\n\nbootstrap-sass Bower package is compatible with node-sass 3.2.0+. You can install it with:\n\n```console\n$ bower install bootstrap-sass\n```\n\nSass, JS, and all other assets are located at [assets](/assets).\n\nBy default, `bower.json` main field list only the main `_bootstrap.scss` and all the static assets (fonts and JS).\nThis is compatible by default with asset managers such as [wiredep](https://github.com/taptapship/wiredep).\n\n#### Node.js Mincer\n\nIf you use [mincer][mincer] with node-sass, import Bootstrap like so:\n\nIn `application.css.ejs.scss` (NB **.css.ejs.scss**):\n\n```scss\n// Import mincer asset paths helper integration\n@import \"bootstrap-mincer\";\n@import \"bootstrap\";\n```\n\nIn `application.js`:\n\n```js\n//= require bootstrap-"
+      }
+    },
+    {
+      "name": "jQueryCssDynamic",
+      "full_name": "maxeo/jQueryCssDynamic",
+      "html_url": "https://github.com/maxeo/jQueryCssDynamic",
+      "description": "Plugin jQuery per aggiungere, sostituire e rimuovere proprietà CSS in modo dinamico",
+      "homepage": null,
+      "created_at": "2017-01-16T13:04:41Z",
+      "updated_at": "2026-09-13T10:09:07Z",
+      "pushed_at": "2017-01-16T16:20:39Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1591
+      },
+      "license": "GPL-3.0",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 1920,
+        "truncated": false,
+        "text": "# Usage\n\n## Base\nWith CssDynamic you can add properties like standard css method of jQuery\n\n**Syntax:**\n````javascript\n//jQuery standard\n$(element).css(property,value)\n//jQuery dynamic\n$(element).cssDynamic(property,value)\n````\nYou can also pass an object like new standard of jQuery 3\n\n**Syntax:**\n````javascript\n//jQuery standard\n$(element).css({\n   property1:value1,\n   property1:value1\n})\n//jQuery dynamic\n$(element).cssDynamic({\n   property1:value1,\n   property1:value1\n})\n````\nThe below parameter represents the actions that may perform (default is `add`). The actions can be:\n* [add](#add)\n* [new](#new)\n* [remove](#remove)\n* [rename](#rename)\n* [renew](#renew)\n\n## Add\nYou can add a new rule to an existing stylesheet (you can use the follow parameter to select it).\nIf it doesn't exist it create the stylesheet\n\n**Exemple:**\n````javascript\n$('.myClass').cssDynamic('color','#DDD','add', 'idStylesheet')\n\n//another use\n\n$('.myClass').cssDynamic({\n   'color':'#DDD',\n   'font-weight':'bold'\n},'add', 'idStylesheet')\n\n//or\n\n$('.myClass').cssDynamic('color','#DDD')\n/* `add` like action and `cssDynamic` like id of stylesheet are default parameters */\n\n````\n## New\nWith this action you can create new stylesheet and it will be placed in the end of body\n\n**Exemple:**\n````javascript\n$('.myClass').cssDynamic('color','#DDD','new', 'newIdStylesheet')\n/* `cssDynamic` is default id parameter */\n````\n##Remove\nIt's easy to remove \"cssDynamic\" with this syntax:\n````javascript\n$().cssDynamic('remove', 'idStylesheetToRemove')\n/* `cssDynamic` is default id parameter */\n````\n##Rename\nYou can also rename a stylesheet id with another one\n````javascript\n$().cssDynamic('rename', 'oldIdStylesheet','newIdStylesheet')\n````\n##Renew\nThis action deletes an old stylesheet (by id) and it replace the old stylesheet with the newest\n\n**Exemple:**\n````javascript\n$('.myClass').cssDynamic('color','#DDD','renew', 'idStylesheet')\n````\n"
+      }
+    },
+    {
+      "name": "AnimeforcePremium",
+      "full_name": "maxeo/AnimeforcePremium",
+      "html_url": "https://github.com/maxeo/AnimeforcePremium",
+      "description": "Permette di godere in maniera ottimale della piattaforma Animeforce, skippando alcune pagine intermedie e avendo il download diretto delle puntate",
+      "homepage": null,
+      "created_at": "2017-01-11T10:46:46Z",
+      "updated_at": "2026-09-13T10:09:04Z",
+      "pushed_at": "2018-09-30T19:39:12Z",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 47002,
+        "PHP": 1258
+      },
+      "license": "GPL-3.0",
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": null
+    },
+    {
+      "name": "WebFrame",
+      "full_name": "maxeo/WebFrame",
+      "html_url": "https://github.com/maxeo/WebFrame",
+      "description": "Framework PHP MVC personale con cui era realizzato il sito maxeo.it",
+      "homepage": null,
+      "created_at": "2016-09-24T09:02:52Z",
+      "updated_at": "2026-09-13T10:09:08Z",
+      "pushed_at": "2016-11-23T15:54:05Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": true,
+      "fork": false,
+      "type": "archived",
+      "topics": [
+        "legacy"
+      ],
+      "language": "PHP",
+      "languages": {
+        "PHP": 141209,
+        "CSS": 70548,
+        "JavaScript": 22319,
+        "ApacheConf": 2432,
+        "HTML": 1324
+      },
+      "license": null,
+      "default_branch": "master",
+      "has_pages": false,
+      "parent": null,
+      "demo": null,
+      "readme": {
+        "length": 758,
+        "truncated": false,
+        "text": "# WebFrame\n## Spiegazione generale\nSi tratta del framework con cui è fatto quest il sito internet. Avevo iniziato a scriverlo autonomamente per conto mio, di recente ho aperto il progetto su Github. Usa l'interfaccia standard **Control Model View** dividento a sua volta la View in due parti \"**Bone**\" e \"**Skin**\": la prima che si occupa di dare la struttura della pagina, la seconda contiene gli elementi grafici che la compongono.\n## Le classi\nAll'interno del progetto sono disponibili le seguenti classi:\n* Captcha\n* Connection\n* DBConnection\n* FileManage\n* Notification\n* Pageloader\n* SettingsManage\n* User\n\n### Captcha\nLa classe si occupa di gestire e creare i captcha. I dati per il settaggio sono presi dalla variabile globale `$settings`.\n\n`[...]`\n"
+      }
+    }
+  ]
+}

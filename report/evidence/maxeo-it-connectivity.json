@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-11-27T17:33:04.695Z",
+  "host": "maxeo.it",
+  "dns": [
+    {
+      "address": "51.75.28.94",
+      "family": 4
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://maxeo.it/",
+      "status": null,
+      "finalUrl": null,
+      "error": "TypeError: fetch failed",
+      "cause": {
+        "code": "ECONNREFUSED",
+        "message": "connect ECONNREFUSED 51.75.28.94:80"
+      }
+    },
+    {
+      "url": "https://maxeo.it/",
+      "status": null,
+      "finalUrl": null,
+      "error": "TypeError: fetch failed",
+      "cause": {
+        "code": "ECONNREFUSED",
+        "message": "connect ECONNREFUSED 51.75.28.94:443"
+      }
+    }
+  ],
+  "tcpChecks": [
+    {
+      "host": "maxeo.it",
+      "port": 80,
+      "connected": false,
+      "error": {
+        "code": "ECONNREFUSED",
+        "message": "connect ECONNREFUSED 51.75.28.94:80"
+      }
+    },
+    {
+      "host": "maxeo.it",
+      "port": 443,
+      "connected": false,
+      "error": {
+        "code": "ECONNREFUSED",
+        "message": "connect ECONNREFUSED 51.75.28.94:443"
+      }
+    }
+  ]
+}

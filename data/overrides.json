@@ -1,0 +1,20 @@
+{
+  "featured": [
+    "ha-vicohome",
+    "ctop",
+    "leggio",
+    "3dprint-guide"
+  ],
+  "pages": {
+    "leggio": "https://maxeo.github.io/leggio/",
+    "ultima-alba-di-dalmasca": "https://maxeo.github.io/ultima-alba-di-dalmasca/",
+    "timer-alessandro": "https://maxeo.github.io/timer-alessandro/",
+    "tynamic": "https://maxeo.github.io/tynamic/"
+  },
+  "descriptions": {
+    "3dprint-supporto-telefono": "Supporto pieghevole da scrivania per telefono, stampabile in 3D e regolabile.",
+    "3dprint-palline-traforate": "Quattordici palline cave traforate da 55 mm con sonaglio interno e guida di stampa 3D.",
+    "3dprint-stand-controller-ps5": "Stand da scrivania stampato in 3D per controller PS5, cuffie e accessori.",
+    "3dprint-organizer-modulare": "Organizer parametrico, modulare, autoreggente e impilabile, stampabile in 3D."
+  }
+}

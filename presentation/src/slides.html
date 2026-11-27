@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Il profilo invisibile — indagine sull'indicizzazione di github.com/maxeo</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<main id="deck" class="deck">
+
+<section class="slide" id="s-title" data-title="Il profilo invisibile" data-mood="lime" data-vt="zoom">
+  <canvas class="stars" id="stars-title" aria-hidden="true"></canvas>
+  <div class="wrap center">
+    <p class="kicker rise"><i class="dot"></i>Indagine tecnica · 27 novembre 2026</p>
+    <h1 class="mega rise" style="--i:1"><span class="ghost">Il profilo</span><br><span class="grad">invisibile.</span></h1>
+    <p class="lede rise" style="--i:3">Perché Google non mostra <code>github.com/maxeo</code>, che cosa dicono davvero le prove e come rendere scopribili <b data-bind="counts.total"></b> repository pubblici.</p>
+    <p class="hint rise" style="--i:5"><kbd>→</kbd> o <kbd>spazio</kbd> per iniziare · <kbd>O</kbd> panoramica · <kbd>F</kbd> schermo intero</p>
+  </div>
+</section>
+
+<section class="slide" id="s-mystery" data-title="Il sintomo" data-mood="violet" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>01 · Il sintomo</p>
+    <h2 class="rise" style="--i:1">Stessa ricerca, due risposte<span class="pt">.</span></h2>
+    <div class="searchbar rise" style="--i:2" aria-label="Query provate su Google"><span class="mag" aria-hidden="true">⌕</span><span id="typed"></span><i class="caret" aria-hidden="true"></i></div>
+    <div class="duo">
+      <article class="panel rise" style="--i:3">
+        <header><b class="eng eng-g">Google</b><span class="tag r">riferito dall'utente</span></header>
+        <div class="serp serp-empty" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="panel-main">Nessun risultato per il profilo o per i repository.</p>
+        <p class="panel-foot">Unica pagina mostrata: <code>maxeo.github.io/tynamic</code></p>
+      </article>
+      <article class="panel rise" style="--i:4">
+        <header><b class="eng eng-b">Bing</b><span class="tag r">riferito + 1 campione HTTP</span></header>
+        <div class="serp">
+          <div class="hit"><small>github.com › maxeo</small><b>maxeo (Matteo Burbui) · GitHub</b></div>
+          <div class="hit"><small>github.com › maxeo › maxeo</small><b>GitHub - maxeo/maxeo</b></div>
+        </div>
+        <p class="panel-foot">Il profilo compare tra i primi risultati per <code>maxeo github</code>.</p>
+      </article>
+    </div>
+    <p class="note rise" style="--i:6">Una ricerca senza risultati è un sintomo, non una diagnosi: da sola non prova alcuna penalizzazione.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-numbers" data-title="I numeri del profilo" data-mood="cyan" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>02 · Il profilo in cifre <span class="tag v">verificato · API pubblica</span></p>
+    <h2 class="rise" style="--i:1">Un account del 2011, quasi tutto nuovo<span class="pt">.</span></h2>
+    <div class="stats">
+      <div class="stat rise" style="--i:2"><b data-count="counts.total">0</b><span>repository pubblici</span></div>
+      <div class="stat rise" style="--i:3"><b data-count="counts.originals">0</b><span>originali</span></div>
+      <div class="stat rise" style="--i:4"><b data-count="counts.forks" class="c-rose">0</b><span>fork</span></div>
+      <div class="stat rise" style="--i:5"><b data-count="counts.archived" class="c-violet">0</b><span>archiviati</span></div>
+      <div class="stat rise" style="--i:6"><b><span data-count="counts.recent">0</span><em>/<span data-bind="counts.total"></span></em></b><span>creati dal 13 settembre 2026</span><i class="meter"><i data-meter="counts.recent"></i></i></div>
+      <div class="stat rise" style="--i:7"><b data-count="counts.stars">0</b><span>stella in totale</span></div>
+      <div class="stat rise" style="--i:8"><b data-count="profile.followers">0</b><span>follower</span></div>
+      <div class="stat rise" style="--i:9"><b data-count="profile.year" data-from="2026" data-plain>2026</b><span>anno di creazione dell'account</span></div>
+    </div>
+    <p class="note rise" style="--i:10">Bio vuota. L'unico sito collegato dal profilo è <code>maxeo.it</code>.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-timeline" data-title="Quindici anni in una riga" data-mood="lime" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>03 · La storia <span class="tag v">verificato · API + Wayback CDX</span></p>
+    <h2 class="rise" style="--i:1">Quindici anni in una riga<span class="pt">.</span></h2>
+    <div class="timeline rise" style="--i:2"><svg id="timeline" viewBox="0 0 1200 380" role="img" aria-label="Repository pubblici creati per anno dal 2011 al 2026 e catture della Wayback Machine"></svg></div>
+    <ul class="legend rise" style="--i:3">
+      <li><i class="sw sw-active"></i>originale attivo</li>
+      <li><i class="sw sw-archived"></i>originale archiviato</li>
+      <li><i class="sw sw-fork"></i>fork</li>
+      <li><i class="sw sw-wb"></i>cattura Wayback Machine</li>
+    </ul>
+    <p class="note rise" style="--i:4">Ogni mattoncino è un repository oggi pubblico, nell'anno in cui è stato creato. Una cattura d'archivio non equivale a una pagina indicizzata.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-galaxy" data-title="La galassia dei repository" data-mood="violet" data-vt="iris">
+  <div class="wrap split">
+    <div>
+      <p class="kicker rise"><i class="dot"></i>04 · La mappa</p>
+      <h2 class="rise" style="--i:1">La galassia dei repository<span class="pt">.</span></h2>
+      <ul class="legend col rise" style="--i:2">
+        <li><i class="sw sw-active"></i><b data-bind="counts.activeOriginals"></b> originali attivi</li>
+        <li><i class="sw sw-archived"></i><b data-bind="counts.archivedOriginals"></b> originali archiviati</li>
+        <li><i class="sw sw-fork"></i><b data-bind="counts.forks"></b> fork, sull'orbita esterna</li>
+      </ul>
+      <div class="info rise" style="--i:3" id="galaxy-info" aria-live="polite"><small>Passa sopra un pianeta o toccalo</small><b>maxeo</b><span>Ogni punto è un repository pubblico.</span></div>
+    </div>
+    <div class="galaxy-stage rise" style="--i:2" data-interactive><canvas id="galaxy" aria-hidden="true"></canvas></div>
+  </div>
+  <ul class="sr-only" id="galaxy-list"></ul>
+</section>
+
+<section class="slide" id="s-checks" data-title="I controlli eseguiti" data-mood="cyan" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>05 · Il metodo <span class="tag v">verificato</span></p>
+    <h2 class="rise" style="--i:1">Non ipotesi: richieste vere<span class="pt">.</span></h2>
+    <div class="checks">
+      <div class="check rise" style="--i:2"><i class="tick"></i><b><span data-bind="batches.ok"></span>/<span data-bind="batches.requests"></span></b><span>risposte <code>200</code> in due lotti</span></div>
+      <div class="check rise" style="--i:3"><i class="tick"></i><b>0</b><span>redirect</span></div>
+      <div class="check rise" style="--i:4"><i class="tick"></i><b>0</b><span>header <code>X-Robots-Tag</code></span></div>
+      <div class="check rise" style="--i:5"><i class="tick"></i><b>robots.txt</b><span>non blocca profilo né radici dei repository</span></div>
+      <div class="check rise" style="--i:6"><i class="tick"></i><b>canonical</b><span>il profilo punta a sé stesso</span></div>
+      <div class="check rise" style="--i:7"><i class="tick"></i><b>metadati</b><span>title, description e Open Graph presenti</span></div>
+      <div class="check rise" style="--i:8"><i class="tick"></i><b data-bind="counts.total"></b><span>repository <code>public</code> secondo l'API</span></div>
+      <div class="check warn rise" style="--i:9"><i class="tick"></i><b data-bind="matrix.noindexCells"></b><span>eccezioni nei meta <code>robots</code> →</span></div>
+    </div>
+    <p class="note rise" style="--i:10">Limite dichiarato: User-Agent simulati da un IP non Google. Il vero Googlebot potrebbe ricevere risposte diverse.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-matrix" data-title="La matrice dei crawler" data-mood="rose" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>06 · La prova <span class="tag v">verificato · 2 lotti su 2</span></p>
+    <h2 class="rise" style="--i:1"><span data-bind="matrix.urls"></span> pagine × 4 crawler<span class="pt">.</span></h2>
+    <div class="matrix rise" style="--i:2" id="matrix" data-interactive></div>
+    <p class="readout rise" style="--i:3" id="matrix-readout" aria-live="polite">Ogni colonna è una pagina: passa sopra una cella o toccala.</p>
+    <div class="matrix-foot rise" style="--i:4">
+      <ul class="legend"><li><i class="sw sw-ok"></i>nessuna direttiva</li><li><i class="sw sw-bad"></i><code>noindex, follow</code></li></ul>
+      <p><b class="c-red"><span data-bind="matrix.noindexCells"></span> celle su <span data-bind="matrix.cells"></span></b>: i tre fork, solo come Googlebot Smartphone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-crawler" data-title="Stessa pagina, HTML diverso" data-mood="rose" data-vt="blur">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>07 · La simulazione</p>
+    <h2 class="rise" style="--i:1">Stessa pagina, HTML diverso<span class="pt">.</span></h2>
+    <div class="sim rise" style="--i:2" id="sim" data-interactive>
+      <div class="sim-controls" role="group" aria-label="Pagina richiesta">
+        <button type="button" class="chip on" data-repo="ctop">maxeo/ctop · fork</button>
+        <button type="button" class="chip" data-repo="leggio">maxeo/leggio · originale</button>
+        <button type="button" class="chip ghost-chip" id="sim-replay">↻ Ripeti</button>
+      </div>
+      <div class="lane" data-agent="browser"><div class="client"><b>Browser</b><small>Chrome</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+      <div class="lane" data-agent="googlebot-smartphone"><div class="client"><b>Googlebot</b><small>Smartphone</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+      <div class="lane" data-agent="bingbot"><div class="client"><b>Bingbot</b><small>2.0</small></div><div class="wire"><i class="pkt"></i></div><div class="server">github.com</div><div class="resp"><code></code><span class="verdict"></span></div></div>
+    </div>
+    <p class="note rise" style="--i:4">Google indicizza in modalità mobile-first: la risposta al crawler Smartphone è quella che conta di più. Gli upstream controllati non ricevono la direttiva.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-engines" data-title="Google e Bing a confronto" data-mood="violet" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>08 · Il confronto</p>
+    <h2 class="rise" style="--i:1">Che cosa sappiamo, motore per motore<span class="pt">.</span></h2>
+    <div class="versus" role="table" aria-label="Confronto tra Google e Bing">
+      <div class="vs-row vs-head rise" style="--i:2" role="row"><span role="columnheader"></span><b class="eng eng-g" role="columnheader">Google</b><b class="eng eng-b" role="columnheader">Bing</b></div>
+      <div class="vs-row rise" style="--i:3" role="row"><span role="rowheader">Risultati riferiti</span><p role="cell">Nessun profilo né repository per 4 query</p><p role="cell">Profilo tra i primi risultati</p></div>
+      <div class="vs-row rise" style="--i:4" role="row"><span role="rowheader">Campione automatico</span><p role="cell"><em class="c-amber">Inconcludente</em>: pagina senza risultati leggibili</p><p role="cell">Una risposta con profilo e README</p></div>
+      <div class="vs-row rise" style="--i:5" role="row"><span role="rowheader">Direttive sui fork</span><p role="cell"><em class="c-red">noindex</em> come Googlebot Smartphone</p><p role="cell"><em class="c-lime">Nessuna</em> come Bingbot</p></div>
+      <div class="vs-row rise" style="--i:6" role="row"><span role="rowheader">Stato per singola URL</span><p role="cell">Non ispezionabile: <code>github.com</code> non è una tua proprietà</p><p role="cell">Non rilevato</p></div>
+    </div>
+    <p class="note rise" style="--i:7">Un campione Bing e un test Google inconcludente non bastano a isolare la causa della differenza.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-anomalies" data-title="Le anomalie" data-mood="amber" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>09 · Le anomalie <span class="tag v">verificato</span></p>
+    <h2 class="rise" style="--i:1">Le porte d'ingresso sono chiuse<span class="pt">.</span></h2>
+    <div class="anomalies">
+      <div class="term rise" style="--i:2"><header><i></i><i></i><i></i><span>maxeo.it</span></header><pre id="term" aria-label="Esito della connessione a maxeo.it"></pre></div>
+      <div class="anom rise" style="--i:3"><b class="big c-amber">404</b><p><code>maxeo.github.io</code><br>Nessun sito alla radice: niente <code>robots.txt</code>, niente <code>sitemap.xml</code>.</p></div>
+      <div class="anom rise" style="--i:4"><b class="big c-violet">“ ”</b><p>Bio del profilo vuota.<br>Nessun testo che dica chi sei.</p></div>
+      <div class="anom bars rise" style="--i:5">
+        <p><span><b data-bind="counts.noHomepage"></b> senza homepage</span><i class="meter"><i data-meter="counts.noHomepage"></i></i></p>
+        <p><span><b data-bind="counts.noTopics"></b> senza topic</span><i class="meter"><i data-meter="counts.noTopics"></i></i></p>
+        <p><span><b data-bind="counts.noDescription"></b> senza descrizione</span><i class="meter"><i data-meter="counts.noDescription"></i></i></p>
+      </div>
+    </div>
+    <p class="note rise" style="--i:6">Il profilo collega un solo sito, ed è irraggiungibile: manca una pagina tua che raccolga e colleghi tutti i repository.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-causes" data-title="Cause verificate e ipotesi" data-mood="lime" data-vt="iris">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>10 · La diagnosi</p>
+    <h2 class="rise" style="--i:1">Quello che è provato. Quello che non lo è<span class="pt">.</span></h2>
+    <div class="causes">
+      <div class="col-v">
+        <h3 class="rise" style="--i:2"><span class="tag v">verificato</span></h3>
+        <p class="cause rise" style="--i:3">I 3 fork ricevono <code>noindex, follow</code> come Googlebot Smartphone, in due lotti su due.</p>
+        <p class="cause rise" style="--i:4">Profilo e <span data-bind="counts.originals"></span> originali: nessun blocco tecnico rilevato.</p>
+        <p class="cause rise" style="--i:5"><code>maxeo.it</code> rifiuta le connessioni; alla radice di Pages non c'è alcun sito.</p>
+        <p class="cause rise" style="--i:6">Nessuna prova di penalizzazione o di restrizioni sull'account.</p>
+      </div>
+      <div class="orb rise" style="--i:4" aria-hidden="true"><span>Assenza<br>da Google</span></div>
+      <div class="col-h">
+        <h3 class="rise" style="--i:2"><span class="tag h">ipotesi</span></h3>
+        <p class="cause rise" style="--i:3">Scoperta lenta: pochi link verso profilo e repository.</p>
+        <p class="cause rise" style="--i:4">Repository recenti e con pochi segnali per decidere la scansione.</p>
+        <p class="cause rise" style="--i:5">Una regola di GitHub sui fork per i crawler mobili.</p>
+        <p class="cause rise" style="--i:6">Criteri di selezione diversi tra Google e Bing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-plan" data-title="Il piano in sette passi" data-mood="cyan" data-vt="push">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>11 · Il piano <span class="tag r">ogni passo richiede la tua approvazione</span></p>
+    <h2 class="rise" style="--i:1">Sette passi, in ordine di priorità<span class="pt">.</span></h2>
+    <ol class="road">
+      <li class="rise" style="--i:2"><b>Pubblicare il portfolio</b><span>su <code>maxeo.github.io</code>: una pagina scansionabile che porta a ogni repository</span></li>
+      <li class="rise" style="--i:3"><b>Search Console</b><span>proprietà, sitemap e richiesta di indicizzazione</span></li>
+      <li class="rise" style="--i:4"><b>Riaprire <code>maxeo.it</code></b><span>ripristinarlo o puntarlo al portfolio</span></li>
+      <li class="rise" style="--i:5"><b>Completare il profilo</b><span>bio, descrizioni, topic e homepage</span></li>
+      <li class="rise" style="--i:6"><b>Ticket a GitHub Support</b><span>chiedere conferma della regola sui fork</span></li>
+      <li class="rise" style="--i:7"><b>Link reciproci</b><span>README ↔ pagine del portfolio</span></li>
+      <li class="rise" style="--i:8"><b>Monitoraggio</b><span>a 4 e 12 settimane</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide" id="s-portfolio" data-title="Il portfolio generato" data-mood="lime" data-vt="zoom">
+  <div class="wrap split">
+    <div>
+      <p class="kicker rise"><i class="dot"></i>12 · La soluzione <span class="tag v">costruito e verificato in locale</span></p>
+      <h2 class="rise" style="--i:1">Un portfolio che si aggiorna da solo<span class="pt">.</span></h2>
+      <ul class="facts">
+        <li class="rise" style="--i:2"><b data-bind="counts.total"></b> pagine di progetto, una per repository, più la home</li>
+        <li class="rise" style="--i:3"><b data-bind="portfolio.pages"></b> URL in <code>sitemap.xml</code>, con <code>robots.txt</code></li>
+        <li class="rise" style="--i:4">JSON-LD <code>Person</code>, <code>ProfilePage</code>, <code>SoftwareSourceCode</code></li>
+        <li class="rise" style="--i:5"><b>0</b> dipendenze: solo Node e l'API pubblica</li>
+      </ul>
+      <div class="pipe rise" style="--i:6" aria-label="Flusso di generazione"><span>API GitHub</span><i></i><span>build</span><i></i><span>Pages</span><i></i><span>Search Console</span></div>
+    </div>
+    <div class="mock rise" style="--i:2" aria-hidden="true">
+      <header><i></i><i></i><i></i><span>maxeo.github.io</span></header>
+      <div class="mock-view"><div class="mock-page" id="mock-page">
+        <p class="mock-kicker">Portfolio pubblico</p>
+        <p class="mock-title">Progetti<br><span class="grad">in chiaro.</span></p>
+        <div class="mock-grid" id="mock-grid"></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-monitor" data-title="Come misurare il risultato" data-mood="violet" data-vt="fall">
+  <div class="wrap">
+    <p class="kicker rise"><i class="dot"></i>13 · La verifica nel tempo</p>
+    <h2 class="rise" style="--i:1">Misurare, non sperare<span class="pt">.</span></h2>
+    <div class="rings">
+      <div class="ring rise" style="--i:2"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:.08"/></svg><b>Giorno 0</b><span>pubblicazione, sitemap inviata, controllo URL</span></div>
+      <div class="ring rise" style="--i:3"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:.33"/></svg><b>4 settimane</b><span>Search Console, query <code>site:</code>, <code>verify-index</code></span></div>
+      <div class="ring rise" style="--i:4"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--p:1"/></svg><b>12 settimane</b><span>bilancio: proseguire, correggere o riaprire il ticket</span></div>
+    </div>
+    <p class="note rise" style="--i:5">Ogni controllo finisce in <code>data/index-history.json</code>. Nessuna promessa: l'indicizzazione resta una decisione del motore di ricerca.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-end" data-title="Prossime decisioni" data-mood="lime" data-vt="zoom">
+  <canvas class="stars" id="stars-end" aria-hidden="true"></canvas>
+  <div class="wrap center">
+    <p class="kicker rise"><i class="dot"></i>In sintesi</p>
+    <h1 class="mega small rise" style="--i:1"><span class="ghost">Da invisibile</span><br><span class="grad">a rintracciabile.</span></h1>
+    <p class="lede rise" style="--i:3">Nei test, sui fork GitHub risponde <code>noindex</code> al crawler mobile di Google. Per tutto il resto la strada è una sola: una pagina tua, raggiungibile, che porti a ogni progetto.</p>
+    <ul class="asks rise" style="--i:5">
+      <li>Pubblicare il portfolio</li><li>Aprire Search Console</li><li>Inviare il ticket a GitHub</li><li>Aggiornare bio e metadati</li>
+    </ul>
+    <p class="hint rise" style="--i:6">Report completo in <code>report/REPORT.md</code> · nulla è stato pubblicato o modificato su GitHub</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="hud">
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+  <span class="hud-brand"><i class="mark">m.</i><span id="hud-title"></span></span>
+  <nav class="hud-nav" aria-label="Navigazione della presentazione">
+    <button type="button" id="btn-prev" aria-label="Slide precedente">←</button>
+    <span class="count" id="counter" aria-live="polite">1 / 1</span>
+    <button type="button" id="btn-next" aria-label="Slide successiva">→</button>
+    <button type="button" id="btn-overview" aria-label="Panoramica delle slide" aria-expanded="false">▦</button>
+    <button type="button" id="btn-full" aria-label="Schermo intero">⛶</button>
+  </nav>
+</footer>
+
+<div class="overview" id="overview" hidden>
+  <div class="overview-inner"><p class="kicker"><i class="dot"></i>Panoramica</p><div class="overview-grid" id="overview-grid"></div></div>
+</div>
+
+<script id="deck-data" type="application/json">/*__DATA__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>
