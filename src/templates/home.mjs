@@ -12,8 +12,8 @@ export function renderHome({ profile, repositories, language = 'it' }) {
   const body = `<section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow reveal" style="--d:0"><span class="live-dot" aria-hidden="true"></span><span>${safeName} · maxeo</span></p>
-      <h1 id="hero-title" class="hero-title"><span class="line reveal" style="--d:1">${t(`Codice che diventa`, `Code that turns into`)}</span> <span class="line line-word reveal" style="--d:2"><span class="hero-rotator" data-rotator aria-live="off"><span class="hero-word" data-rotator-first>${t(`progetti.`, `projects.`)}</span></span></span></h1>
-      <p class="hero-lede reveal" style="--d:3">${t(`${safeName}: sviluppo .NET e agenti AI, web dal 2010, Home Assistant, stampa 3D e storie da ascoltare. Gioca con il sistema «mx»: muovilo con il cursore, trascinalo o inclina il telefono, e tocca un'area per vedere i suoi progetti.`, `${safeName}: .NET development and AI agents, building for the web since 2010, Home Assistant, 3D printing and stories to listen to. Play with the «mx» system: move it with your cursor, drag it or tilt your phone, and tap an area to see its projects.`)}</p>
+      <h1 id="hero-title" class="hero-title"><span class="line reveal" style="--d:1">${t(`Codice che diventa`, `I build`)}</span> <span class="line line-word reveal" style="--d:2"><span class="hero-rotator" data-rotator aria-live="off"><span class="hero-word" data-rotator-first>${t(`progetti.`, `projects.`)}</span></span></span></h1>
+      <p class="hero-lede reveal" style="--d:3">${t('Sviluppo .NET, agenti AI e progetti web dal 2010. Nel portfolio trovi anche integrazioni per Home Assistant, oggetti stampati in 3D e storie da ascoltare.', 'I’ve built for the web since 2010. My projects span .NET, AI agents, Home Assistant integrations, 3D printing and audio stories.')}</p>
       <div class="hero-actions reveal" style="--d:4"><a class="button button-primary" href="#progetti">${t(`Esplora i progetti <span aria-hidden="true">↓</span>`, `Explore the projects <span aria-hidden="true">↓</span>`)}</a><a class="button button-ghost" href="https://github.com/maxeo" target="_blank" rel="me noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
       ${renderProfileLinks(profile.links, { language, className: 'social-links hero-links reveal' })}
       <a class="demo-pill reveal" style="--d:5" href="#prova" data-demo-pill hidden><span class="play-icon" aria-hidden="true">▶</span><span data-demo-pill-text>${t('Progetti da provare online', 'Projects to try online')}</span><span aria-hidden="true">→</span></a>
@@ -21,7 +21,7 @@ export function renderHome({ profile, repositories, language = 'it' }) {
     <div class="orbit-stage" data-orbit aria-label="${t(`Aree dei progetti`, `Project areas`)}">
       <div class="orbit-scene" data-orbit-scene>
         <svg class="orbit-rings" viewBox="-200 -200 400 400" aria-hidden="true"><ellipse class="ring ring-1" rx="182" ry="74"/><ellipse class="ring ring-2" rx="150" ry="118" transform="rotate(-28)"/><ellipse class="ring ring-3" rx="118" ry="168" transform="rotate(36)"/></svg>
-        <div class="orbit-core" data-orbit-core aria-hidden="true"><span class="core-glow"></span><img class="core-mark" src="${assetBase}favicon.svg" width="52" height="52" alt=""><span class="core-count" data-core-count></span></div>
+        <div class="orbit-core" data-orbit-core aria-hidden="true"><span class="core-glow"></span><img class="core-mark" src="${assetBase}favicon.svg" width="64" height="64" alt=""><span class="core-count" data-core-count></span></div>
         <div class="orbit-nodes" data-orbit-nodes></div>
       </div>
       <button class="motion-button" type="button" data-motion-permission hidden>${t(`Attiva il movimento`, `Enable motion`)}</button>
@@ -59,7 +59,10 @@ export function renderHome({ profile, repositories, language = 'it' }) {
         <button type="button" class="filter-chip" data-status="fork" aria-pressed="false">Fork <span data-count="fork"></span></button>
       </div>
       <div class="chip-scroller area-chips" role="group" aria-label="${t(`Filtra per area`, `Filter by area`)}" data-area-filters></div>
-      <div class="chip-scroller" role="group" aria-label="${t(`Filtra per tecnologia`, `Filter by technology`)}" data-technology-filters></div>
+      <div class="technology-filters" role="group" aria-label="${t('Filtra per tecnologia', 'Filter by technology')}" data-technology-filters>
+        <div class="technology-primary" data-technology-primary></div>
+        <select class="filter-chip technology-chip" aria-label="${t('Altre tecnologie', 'More technologies')}" data-technology-more hidden></select>
+      </div>
     </div>
     <p class="results-status" data-results-status aria-live="polite">${t('Caricamento dei progetti…', 'Loading projects…')}</p>
     <div class="repo-grid" data-repository-grid></div>

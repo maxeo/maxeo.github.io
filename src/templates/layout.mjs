@@ -73,7 +73,7 @@ export function renderLayout({ title, titleEn, description, descriptionEn, body,
     ${body}
   </main>
   <footer class="site-footer">
-    <div><img class="brand-mark brand-mark-small" src="${assetBase}favicon.svg" width="26" height="26" alt=""><span>Matteo Burbui · maxeo</span></div>
+    <div><img class="brand-mark" src="${assetBase}favicon.svg" width="26" height="26" alt=""><span>Matteo Burbui · maxeo</span></div>
     <p${descriptionEn ? en(escapeHtml(clampDescription(descriptionEn))) : ''}>${escapeHtml(metaDescription)}</p>
     ${renderProfileLinks(links, { language })}
   </footer>

@@ -97,7 +97,7 @@ for (const pagePath of [...homeByFile.keys(), ...projectPages]) {
     for (const [language, path] of homePages) {
       assert.ok(html.includes(`<link rel="alternate" hreflang="${language}" href="${absoluteUrl(path)}">`));
     }
-    assert.ok(html.includes(homePage.language === 'en' ? 'Code that turns into' : 'Codice che diventa'));
+    assert.ok(html.includes(homePage.language === 'en' ? 'I build' : 'Codice che diventa'));
     assert.deepEqual(types, ['ProfilePage'], 'JSON-LD della homepage inatteso.');
     assert.equal(structured[0].url, canonical);
     assert.equal(structured[0].inLanguage, homePage.language);
