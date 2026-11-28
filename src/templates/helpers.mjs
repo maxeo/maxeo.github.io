@@ -102,15 +102,16 @@ const LINK_ICONS = {
 };
 
 // Link ai profili esterni (GitHub sempre per primo), con icona SVG e nome leggibile dagli screen reader.
-export function renderProfileLinks(links = [], { className = 'social-links', withLabels = false } = {}) {
+export function renderProfileLinks(links = [], { className = 'social-links', withLabels = false, language } = {}) {
   const all = [{ id: 'github', label: 'GitHub', url: 'https://github.com/maxeo' }, ...links.filter((link) => link.id !== 'github')];
   const items = all.map((link) => {
     const url = safeExternalUrl(link.url);
     if (!url) return '';
     const icon = LINK_ICONS[link.id] ?? LINK_ICONS.web;
-    const labelEn = link.id === 'web' ? 'Website' : null;
-    const attrs = withLabels ? '' : ` aria-label="${escapeHtml(link.label)}" title="${escapeHtml(link.label)}"${labelEn ? enAttr('aria-label', labelEn) + enAttr('title', labelEn) : ''}`;
-    return `<a class="social-link social-${escapeHtml(link.id)}" href="${escapeHtml(url)}" target="_blank" rel="me noopener noreferrer"${attrs}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${icon}</svg>${withLabels ? `<span${labelEn ? en(labelEn) : ''}>${escapeHtml(link.label)}</span>` : ''}</a>`;
+    const label = language === 'en' && link.id === 'web' ? 'Website' : escapeHtml(link.label);
+    const labelEn = !language && link.id === 'web' ? 'Website' : null;
+    const attrs = withLabels ? '' : ` aria-label="${label}" title="${label}"${labelEn ? enAttr('aria-label', labelEn) + enAttr('title', labelEn) : ''}`;
+    return `<a class="social-link social-${escapeHtml(link.id)}" href="${escapeHtml(url)}" target="_blank" rel="me noopener noreferrer"${attrs}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${icon}</svg>${withLabels ? `<span${labelEn ? en(labelEn) : ''}>${label}</span>` : ''}</a>`;
   }).join('');
   return `<div class="${escapeHtml(className)}">${items}</div>`;
 }

@@ -11,6 +11,34 @@
     "timer-alessandro": "https://maxeo.github.io/timer-alessandro/",
     "tynamic": "https://maxeo.github.io/tynamic/"
   },
+  "englishDescriptions": {
+    "3dprint-supporto-muro-tablet": "3D-printed wall mount for a Teclast T65 tablet used as a Home Assistant dashboard.",
+    "3dprint-calendario-avvento": "3D-printable Advent calendar with a Christmas tree chute and 25 capsules.",
+    "leggio": "Static web player for one or more audiobooks with synchronized text.",
+    "maxeo": "Maxeo’s GitHub profile.",
+    "ultima-alba-di-dalmasca": "An unofficial, non-commercial Italian fan novel based on Final Fantasy XII, with an audiobook.",
+    "3dprint-supporto-telefono": "Adjustable, folding 3D-printable phone stand for a desk.",
+    "3dprint-palline-traforate": "Fourteen hollow 55 mm balls with perforated shells, internal rattles and a 3D printing guide.",
+    "3dprint-stand-controller-ps5": "3D-printed desk stand for a PS5 controller, headphones and accessories.",
+    "3dprint-organizer-modulare": "Parametric, freestanding 3D-printable organizer with stackable modules.",
+    "3dprint-skinkocchiali": "SkinkOcchiali, a 3D-printed module for glasses and patches, revision 14.",
+    "3dprint-gattolavello": "GattoLavello, a cat-shaped 3D-printed soap holder with seven interlocking parts.",
+    "3dprint-guide": "Interactive printing and assembly guides for 3D projects, published on GitHub Pages.",
+    "3dprint-supporto-tablet": "3D-printed tablet stand assembled from interlocking parts.",
+    "3dprint-sakura": "Decorative 3D-printed panel with six 7 mm modules joined by pins.",
+    "autoconvert-tz-gf": "Google Apps Script that builds a Google Form from a spreadsheet and converts time slots for each respondent.",
+    "challenge-airprice": "PHP API with a Vue frontend and a Docker environment.",
+    "timer-alessandro": "Web timer also available as a Chrome extension.",
+    "tynamic": "JavaScript library for dynamically rendering virtual tables.",
+    "faqw": "Symfony application for managing FAQs in a Docker environment.",
+    "jQueryCssDynamic": "jQuery plugin for adding, replacing and removing CSS properties dynamically.",
+    "AnimeforcePremium": "Utility that skips intermediate Animeforce pages and gives direct access to episode downloads.",
+    "WebFrame": "Personal PHP MVC framework originally used to build maxeo.it."
+  },
+  "englishFeaturedTitles": {
+    "3dprint-guide": "3D printing guides",
+    "ha-vicohome": "VicoHome for Home Assistant"
+  },
   "descriptions": {
     "3dprint-supporto-telefono": "Supporto pieghevole da scrivania per telefono, stampabile in 3D e regolabile.",
     "3dprint-palline-traforate": "Quattordici palline cave traforate da 55 mm con sonaglio interno e guida di stampa 3D.",

@@ -5,7 +5,7 @@ import { renderHome } from '../src/templates/home.mjs';
 import { renderProjectPage } from '../src/templates/project.mjs';
 import { renderNotFound } from '../src/templates/not-found.mjs';
 import { readmeExcerpt, repoDescription, slugify } from '../src/templates/helpers.mjs';
-import { isoDate, projectPath, renderRobots, renderSitemap } from '../src/templates/seo.mjs';
+import { homePaths, isoDate, projectPath, renderRobots, renderSitemap } from '../src/templates/seo.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const dataDir = resolve(root, 'data');
@@ -61,17 +61,18 @@ async function writePortfolioData({ snapshot, profile, repositories, featured, o
       created_at: profile.created_at,
       links: profile.links ?? [],
     },
-    featured,
+    featured: featured.map((item) => ({ ...item, titleEn: overrides.englishFeaturedTitles?.[item.name] })),
     repositories: repositories.map((repository) => ({
       name: repository.name,
       slug: slugify(repository.name),
       html_url: repository.html_url,
       description: repoDescription(repository, overrides),
+      descriptionEn: overrides.englishDescriptions?.[repository.name],
       excerpt: readmeExcerpt(repository.readme, 220),
       homepage: repository.homepage || overrides.pages?.[repository.name] || null,
       demo: repository.demo ?? null,
       language: repository.language,
-      languages: Object.entries(repository.languages ?? {}).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([name]) => name),
+      languages: Object.entries(repository.languages ?? {}).sort((a, b) => b[1] - a[1]).map(([name]) => name),
       topics: repository.topics ?? [],
       stars: repository.stargazers_count ?? 0,
       forks: repository.forks_count ?? 0,
@@ -116,7 +117,9 @@ async function main() {
   const featured = await publishFeatured(snapshot.featured ?? [], repositories);
   await writePortfolioData({ snapshot, profile, repositories, featured, overrides });
 
-  await writePage('index.html', renderHome({ profile, repositories }));
+  for (const [language, path] of Object.entries(homePaths)) {
+    await writePage(`.${path}index.html`, renderHome({ profile, repositories, language }));
+  }
 
   for (const repository of repositories) {
     await writePage(`progetti/${slugify(repository.name)}/index.html`, renderProjectPage({
@@ -131,7 +134,7 @@ async function main() {
 
   const pushDates = repositories.map((repository) => isoDate(repository.pushed_at || repository.updated_at)).filter(Boolean).sort();
   const sitemap = renderSitemap([
-    { path: '/', lastmod: pushDates.at(-1) ?? isoDate(snapshot.fetchedAt) },
+    ...Object.values(homePaths).map((path) => ({ path, lastmod: pushDates.at(-1) ?? isoDate(snapshot.fetchedAt) })),
     ...repositories.map((repository) => ({ path: projectPath(repository), lastmod: isoDate(repository.pushed_at || repository.updated_at) })),
   ]);
   await writeFile(resolve(distDir, 'sitemap.xml'), sitemap, 'utf8');

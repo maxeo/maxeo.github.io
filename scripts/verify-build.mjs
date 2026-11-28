@@ -45,7 +45,11 @@ for (const item of portfolioData.featured ?? []) {
 const titles = new Set();
 const descriptions = new Set();
 const brokenLinks = [];
-const expectedCanonical = new Map([[resolve(distDir, 'index.html'), `${SITE_URL}/`]]);
+const homePages = new Map([['it', '/'], ['en', '/en/']]);
+const homeByFile = new Map([...homePages].map(([language, path]) => [
+  resolve(distDir, `.${path}index.html`), { language, url: absoluteUrl(path) },
+]));
+const expectedCanonical = new Map([...homeByFile].map(([file, { url }]) => [file, url]));
 for (const repository of repositories) {
   expectedCanonical.set(resolve(distDir, 'progetti', slugify(repository.name), 'index.html'), absoluteUrl(projectPath(repository)));
 }
@@ -65,7 +69,7 @@ function jsonLdTypes(html, label) {
   return types;
 }
 
-for (const pagePath of [resolve(distDir, 'index.html'), ...projectPages]) {
+for (const pagePath of [...homeByFile.keys(), ...projectPages]) {
   const html = await readFile(pagePath, 'utf8');
   const label = relative(distDir, pagePath);
   const title = html.match(/<title>(.*?)<\/title>/i)?.[1];
@@ -87,8 +91,16 @@ for (const pagePath of [resolve(distDir, 'index.html'), ...projectPages]) {
   assert.ok(/rel="me[ "]/.test(html) && html.includes('href="https://github.com/maxeo"'), `Link rel=me al profilo assente in ${label}.`);
   const structured = jsonLdTypes(html, label);
   const types = structured.map((item) => item['@type']);
-  if (pagePath === resolve(distDir, 'index.html')) {
+  const homePage = homeByFile.get(pagePath);
+  if (homePage) {
+    assert.ok(html.includes(`<html lang="${homePage.language}"`));
+    for (const [language, path] of homePages) {
+      assert.ok(html.includes(`<link rel="alternate" hreflang="${language}" href="${absoluteUrl(path)}">`));
+    }
+    assert.ok(html.includes(homePage.language === 'en' ? 'Code that turns into' : 'Codice che diventa'));
     assert.deepEqual(types, ['ProfilePage'], 'JSON-LD della homepage inatteso.');
+    assert.equal(structured[0].url, canonical);
+    assert.equal(structured[0].inLanguage, homePage.language);
     assert.equal(structured[0].mainEntity['@type'], 'Person');
     assert.ok(structured[0].mainEntity.sameAs.includes('https://github.com/maxeo'), 'sameAs verso GitHub assente.');
     assert.equal(structured[0].hasPart.length, repositories.length);
@@ -97,7 +109,7 @@ for (const pagePath of [resolve(distDir, 'index.html'), ...projectPages]) {
     assert.ok(structured[0].codeRepository.startsWith('https://github.com/maxeo/'), `codeRepository inatteso in ${label}.`);
     assert.equal(structured[1].itemListElement.at(-1).item, canonical);
   }
-  for (const [, href] of html.matchAll(/\bhref="([^"]*)"/gi)) {
+  for (const [, href] of html.matchAll(/\s(?:href|src)="([^"]*)"/gi)) {
     const target = localTarget(pagePath, href);
     if (target && !existsSync(target)) brokenLinks.push(`${relative(distDir, pagePath)} → ${href}`);
   }
@@ -139,4 +151,4 @@ assert.ok(!/^Disallow: \/\s*$/m.test(robots), 'robots.txt blocca l\u2019intero s
 assert.equal(escapeHtml('<script>alert("x")</script>'), '&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;');
 assert.equal(safeExternalUrl('javascript:alert(1)'), null, 'URL non HTTP(S) non dovrebbe essere ammesso.');
 
-console.log(`Verifica build superata: ${repositories.length} repository pubblici, ${projectPages.length + 1} pagine HTML, ${titles.size} titoli e ${descriptions.size} description univoci, canonical e JSON-LD validi, ${sitemapUrls.length} URL in sitemap, nessun link locale rotto.`);
+console.log(`Verifica build superata: ${repositories.length} repository pubblici, ${titles.size} pagine HTML, titoli e descrizioni univoci, canonical, hreflang e JSON-LD validi, ${sitemapUrls.length} URL in sitemap, nessun link locale rotto.`);

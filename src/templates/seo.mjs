@@ -1,6 +1,7 @@
 import { slugify } from './helpers.mjs';
 
 export const SITE_URL = 'https://maxeo.net';
+export const homePaths = { it: '/', en: '/en/' };
 export const GITHUB_PROFILE = 'https://github.com/maxeo';
 export const SITE_NAME = 'Matteo Burbui (maxeo) — portfolio';
 
@@ -39,16 +40,16 @@ function personNode(profile) {
   };
 }
 
-export function homeJsonLd({ profile, repositories, description }) {
+export function homeJsonLd({ profile, repositories, description, language, url }) {
   return [
     {
       '@context': 'https://schema.org',
       '@type': 'ProfilePage',
-      '@id': `${SITE_URL}/#profilepage`,
-      url: `${SITE_URL}/`,
+      '@id': `${url}#profilepage`,
+      url,
       name: SITE_NAME,
       description,
-      inLanguage: 'it',
+      inLanguage: language,
       ...(profile.created_at ? { dateCreated: profile.created_at } : {}),
       ...(profile.fetchedAt ? { dateModified: profile.fetchedAt } : {}),
       mainEntity: personNode(profile),
