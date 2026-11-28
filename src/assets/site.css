@@ -79,11 +79,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .brand-mark { display: block; flex: none; }
 .brand-dot { margin: 0 .2em; color: var(--accent); }
 @media (prefers-reduced-motion: no-preference) {
-  .brand-mark, .core-mark { transition: rotate .42s cubic-bezier(.22,.8,.25,1); }
+  .brand-mark { transition: rotate .42s cubic-bezier(.22,.8,.25,1); }
   .brand:focus-visible .brand-mark { rotate: 12deg; }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .brand:hover .brand-mark, .orbit-core:hover .core-mark { rotate: 12deg; }
+  .brand:hover .brand-mark { rotate: 12deg; }
 }
 .topnav { display: flex; align-items: center; gap: 4px; }
 .topnav a { padding: 8px 10px; border-radius: 99px; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; transition: color .2s ease, background .2s ease; }
@@ -161,6 +161,10 @@ main { max-width: var(--page); margin: 0 auto; padding: 0 var(--gutter) 80px; }
 .core-glow { position: absolute; inset: -30%; z-index: -1; border-radius: 50%; background: radial-gradient(circle, var(--glow), transparent 65%); animation: breathe 4s ease-in-out infinite; }
 @keyframes breathe { 50% { transform: scale(1.18); opacity: .6; } }
 .core-mark { display: block; width: 54%; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .core-mark { animation: core-rotation 60s linear infinite; }
+}
+@keyframes core-rotation { from { rotate: 0deg; } to { rotate: -360deg; } }
 .core-count { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
 .core-count:not(:empty)::after { content: " repo"; }
 .is-ready .orbit-core.is-pulsing { animation: pulse .6s ease; }
