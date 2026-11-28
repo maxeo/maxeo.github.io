@@ -67,6 +67,14 @@ languageButton?.addEventListener('click', () => {
 
 /* ---------- Tema ---------- */
 const themeButton = document.querySelector('[data-theme-toggle]');
+function updateLogoTheme() {
+  for (const logo of document.querySelectorAll('.brand-mark, .core-mark, link[rel="icon"]')) {
+    const attribute = logo.tagName === 'LINK' ? 'href' : 'src';
+    const url = logo.getAttribute(attribute).split('#')[0];
+    logo.setAttribute(attribute, url + '#' + root.dataset.theme);
+  }
+}
+updateLogoTheme();
 function updateThemeButton() {
   if (!themeButton) return;
   const isLight = root.dataset.theme === 'light';
@@ -76,6 +84,7 @@ function updateThemeButton() {
 themeButton?.addEventListener('click', () => {
   const apply = () => {
     root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    updateLogoTheme();
     try { localStorage.setItem(THEME_KEY, root.dataset.theme); } catch { /* tema solo per la sessione */ }
     updateThemeButton();
   };
@@ -279,6 +288,8 @@ async function initHome() {
   const searchInput = document.querySelector('[data-search-input]');
   const areaFilters = document.querySelector('[data-area-filters]');
   const technologyFilters = document.querySelector('[data-technology-filters]');
+  const primaryTechnologies = technologyFilters.querySelector('[data-technology-primary]');
+  const moreTechnologies = technologyFilters.querySelector('[data-technology-more]');
   const orbit = createOrbit(document.querySelector('[data-orbit]'), (areaId) => {
     setArea(areaId);
     document.getElementById('progetti')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
@@ -298,12 +309,11 @@ async function initHome() {
   setRepos(snapshot.repositories);
   renderFeatured();
 
-  try {
-    const live = await loadLive(snapshot.profile?.login || 'maxeo');
+  loadLive(snapshot.profile?.login || 'maxeo').then((live) => {
     if (live.length) setRepos(mergeLive(snapshot.repositories, live));
-  } catch {
+  }).catch(() => {
     // Senza rete o oltre il limite dell'API resta valido lo snapshot del giorno.
-  }
+  });
 
   // Cambio lingua: i testi statici li traduce applyLanguage, qui si rigenerano le parti create dallo script.
   document.addEventListener('maxeo:language', () => {
@@ -371,12 +381,34 @@ async function initHome() {
     }
     if (!counts.has(state.technology)) state.technology = null;
     const technologies = [...counts].sort(([a, aCount], [b, bCount]) => bCount - aCount || a.localeCompare(b));
-    technologyFilters.innerHTML = technologies.map(([technology, count]) => {
+    primaryTechnologies.innerHTML = technologies.map(([technology, count]) => {
       const selected = state.technology === technology;
       const label = escapeHtml(technology);
       return `<button type="button" class="filter-chip technology-chip${selected ? ' is-selected' : ''}" data-technology="${label}" aria-pressed="${selected}">${label} <span>${count}</span></button>`;
     }).join('');
+    fitTechnologyRow();
   }
+
+  function fitTechnologyRow() {
+    const chips = [...primaryTechnologies.children];
+    const last = chips.at(-1);
+    moreTechnologies.hidden = !last || last.offsetLeft + last.offsetWidth <= technologyFilters.clientWidth;
+    const overflow = [];
+    for (const chip of chips) {
+      const fits = chip.offsetLeft + chip.offsetWidth <= primaryTechnologies.clientWidth;
+      chip.style.visibility = fits ? '' : 'hidden';
+      if (!fits) overflow.push(chip);
+    }
+    const selected = overflow.some((chip) => chip.dataset.technology === state.technology);
+    const label = selected ? tr('Tutte le tecnologie', 'All technologies') : tr('Altro', 'More');
+    moreTechnologies.replaceChildren(new Option(label, ''), ...overflow.map((chip) =>
+      new Option(chip.textContent, chip.dataset.technology)));
+    moreTechnologies.value = selected ? state.technology : '';
+    moreTechnologies.classList.toggle('is-selected', selected);
+  }
+
+  new ResizeObserver(fitTechnologyRow).observe(technologyFilters);
+  document.fonts.ready.then(fitTechnologyRow);
 
   function setArea(areaId) {
     state.area = state.area === areaId ? null : areaId;
@@ -394,18 +426,22 @@ async function initHome() {
     const chip = event.target.closest('[data-area]');
     if (chip) setArea(chip.dataset.area);
   });
-  technologyFilters?.addEventListener('click', (event) => {
-    const chip = event.target.closest('[data-technology]');
-    if (!chip) return;
-    state.technology = state.technology === chip.dataset.technology ? null : chip.dataset.technology;
+  function setTechnology(technology) {
+    state.technology = technology;
     if (state.technology && state.status === 'recent') setStatus('all');
     for (const control of technologyFilters.querySelectorAll('[data-technology]')) {
       const selected = control.dataset.technology === state.technology;
       control.classList.toggle('is-selected', selected);
       control.setAttribute('aria-pressed', String(selected));
     }
+    fitTechnologyRow();
     renderDirectory(true);
+  }
+  primaryTechnologies.addEventListener('click', (event) => {
+    const chip = event.target.closest('[data-technology]');
+    if (chip) setTechnology(state.technology === chip.dataset.technology ? null : chip.dataset.technology);
   });
+  moreTechnologies.addEventListener('change', () => setTechnology(moreTechnologies.value || null));
   function setStatus(status) {
     state.status = status;
     for (const control of document.querySelectorAll('[data-status]')) {
@@ -516,8 +552,12 @@ async function initHome() {
         : `${visible.length} ${visible.length === 1 ? tr('progetto visibile', 'project shown') : tr('progetti visibili', 'projects shown')}${areaText}`;
       emptyState.hidden = visible.length > 0;
     };
-    if (animate && document.startViewTransition && !reduceMotion) document.startViewTransition(update);
-    else update();
+    if (animate && document.startViewTransition && !reduceMotion) {
+      // Cambiare filtro durante l'animazione salta la transizione precedente.
+      document.startViewTransition(update).ready.catch((error) => {
+        if (error.name !== 'AbortError') throw error;
+      });
+    } else update();
   }
 
   function renderFeatured() {
