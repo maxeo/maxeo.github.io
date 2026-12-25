@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { casadocPath, renderCasadoc } from '../src/templates/casadoc.mjs';
+import { casadocPath, englishPreview, renderCasadoc } from '../src/templates/casadoc.mjs';
 import { casadocPrivacyPaths, renderCasadocPrivacy } from '../src/templates/casadoc-privacy.mjs';
 import { renderHome } from '../src/templates/home.mjs';
 import { renderProjectPage } from '../src/templates/project.mjs';
@@ -112,6 +112,7 @@ async function main() {
     await copyFile(resolve(assetDir, asset), resolve(distDir, 'assets', asset));
   }
   await cp(resolve(assetDir, 'casadoc'), resolve(distDir, 'assets', 'casadoc'), { recursive: true });
+  await writeFile(resolve(distDir, 'assets', 'casadoc', 'preview-en.svg'), englishPreview(await readFile(resolve(assetDir, 'casadoc', 'preview.svg'), 'utf8')), 'utf8');
   await copyFile(resolve(root, '.nojekyll'), resolve(distDir, '.nojekyll'));
   // File statici copiati nella root del sito (ad esempio il file di verifica di Search Console).
   if (existsSync(staticDir)) await cp(staticDir, distDir, { recursive: true });
