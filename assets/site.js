@@ -15,7 +15,7 @@ const RECENT_COUNT = 6;
 const isEnglish = () => root.lang === 'en';
 const tr = (it, en) => (isEnglish() ? en : it);
 const descriptionOf = (repo) => tr(repo.description, repo.descriptionEn ?? repo.description);
-const TRANSLATED_ATTRIBUTES = ['aria-label', 'placeholder', 'title', 'href'];
+const TRANSLATED_ATTRIBUTES = ['alt', 'aria-label', 'placeholder', 'title', 'href', 'src'];
 const originalContent = new WeakMap();
 const originalAttributes = new WeakMap();
 const originalTitle = root.dataset.titleIt || document.title;
