@@ -2,7 +2,6 @@ import { existsSync } from 'node:fs';
 import { copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { casadocPath, renderCasadoc } from '../src/templates/casadoc.mjs';
-import { casadocPrivacyPaths, renderCasadocPrivacy } from '../src/templates/casadoc-privacy.mjs';
 import { renderHome } from '../src/templates/home.mjs';
 import { renderProjectPage } from '../src/templates/project.mjs';
 import { renderNotFound } from '../src/templates/not-found.mjs';
@@ -134,17 +133,12 @@ async function main() {
   }
 
   await writePage(`.${casadocPath}index.html`, renderCasadoc({ profile }));
-  const policies = JSON.parse(await readFile(resolve(root, 'src', 'content', 'casadoc-privacy.json'), 'utf8'));
-  for (const [language, path] of Object.entries(casadocPrivacyPaths)) {
-    await writePage(`.${path}index.html`, renderCasadocPrivacy({ policy: policies[language], profile, language }));
-  }
   await writePage('404.html', renderNotFound({ profile }));
 
   const pushDates = repositories.map((repository) => isoDate(repository.pushed_at || repository.updated_at)).filter(Boolean).sort();
   const casadocRepository = repositories.find((repository) => repository.name === 'casadoc');
   const sitemap = renderSitemap([
     { path: casadocPath, lastmod: isoDate(casadocRepository?.pushed_at || snapshot.fetchedAt) },
-    ...Object.values(casadocPrivacyPaths).map((path) => ({ path, lastmod: isoDate(casadocRepository?.pushed_at || snapshot.fetchedAt) })),
     ...Object.values(homePaths).map((path) => ({ path, lastmod: pushDates.at(-1) ?? isoDate(snapshot.fetchedAt) })),
     ...repositories.map((repository) => ({ path: projectPath(repository), lastmod: isoDate(repository.pushed_at || repository.updated_at) })),
   ]);

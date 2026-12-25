@@ -15,7 +15,7 @@ const RECENT_COUNT = 6;
 const isEnglish = () => root.lang === 'en';
 const tr = (it, en) => (isEnglish() ? en : it);
 const descriptionOf = (repo) => tr(repo.description, repo.descriptionEn ?? repo.description);
-const TRANSLATED_ATTRIBUTES = ['aria-label', 'placeholder', 'title', 'href'];
+const TRANSLATED_ATTRIBUTES = ['alt', 'aria-label', 'placeholder', 'title', 'href'];
 const originalContent = new WeakMap();
 const originalAttributes = new WeakMap();
 const originalTitle = root.dataset.titleIt || document.title;
@@ -93,48 +93,6 @@ themeButton?.addEventListener('click', () => {
 });
 applyLanguage();
 root.classList.add('i18n-ready');
-
-/* ---------- Informativa in una finestra ----------
-   Il collegamento resta quello della pagina intera: Ctrl+clic, tasto centrale e «apri in un'altra scheda» funzionano da soli,
-   e se il testo non si carica si va lì. */
-document.querySelector('[data-policy-link]')?.addEventListener('click', async (event) => {
-  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !window.HTMLDialogElement) return;
-  event.preventDefault();
-  const link = event.currentTarget;
-  if (link.ariaBusy === 'true') return;
-  const url = link.href;
-  link.ariaBusy = 'true';
-  try {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error(String(response.status));
-    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
-    const dialog = document.createElement('dialog');
-    dialog.className = 'policy-dialog';
-    dialog.setAttribute('aria-labelledby', 'policy-dialog-title');
-    dialog.innerHTML = `<header><h2 id="policy-dialog-title"></h2><button type="button" class="policy-close" aria-label="${tr('Chiudi', 'Close')}"><span aria-hidden="true">✕</span></button></header>
-      <div class="policy-dialog-body" tabindex="0"></div>
-      <footer><a class="text-link" href="${url}">${tr('Apri a tutta pagina', 'Open as a full page')} <span aria-hidden="true">→</span></a></footer>`;
-    dialog.querySelector('h2').textContent = page.querySelector('.policy-title').textContent.replace(/\.$/, '');
-    const content = dialog.querySelector('.policy-dialog-body');
-    content.append(page.querySelector('.project-hero .eyebrow'), ...page.querySelector('.project-lede').childNodes);
-    const summary = document.createElement('section');
-    summary.className = 'policy-section readme';
-    summary.append(...page.querySelector('.policy-summary > div').childNodes);
-    content.append(summary);
-    for (const section of page.querySelectorAll('.policy-section')) { section.classList.remove('content-panel'); content.append(section); }
-    dialog.querySelector('.policy-close').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', ({ target }) => { if (target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => { root.classList.remove('has-dialog'); dialog.remove(); link.focus({ preventScroll: true }); });
-    document.body.append(dialog);
-    root.classList.add('has-dialog');
-    dialog.showModal();
-    content.focus({ preventScroll: true });
-  } catch {
-    location.assign(url);
-  } finally {
-    link.ariaBusy = null;
-  }
-});
 
 /* ---------- Barra di avanzamento e comparsa allo scroll ---------- */
 let progressQueued = false;

@@ -56,9 +56,6 @@ for (const repository of repositories) {
 
 const casadocPage = resolve(distDir, 'casadoc', 'index.html');
 expectedCanonical.set(casadocPage, absoluteUrl('/casadoc/'));
-const privacyPaths = new Map([['it', '/casadoc/privacy/'], ['en', '/casadoc/privacy/en/']]);
-const privacyByFile = new Map([...privacyPaths].map(([language, path]) => [resolve(distDir, `.${path}index.html`), language]));
-for (const [file, language] of privacyByFile) expectedCanonical.set(file, absoluteUrl(privacyPaths.get(language)));
 
 function jsonLdTypes(html, label) {
   const types = [];
@@ -75,7 +72,7 @@ function jsonLdTypes(html, label) {
   return types;
 }
 
-for (const pagePath of [...homeByFile.keys(), casadocPage, ...privacyByFile.keys(), ...projectPages]) {
+for (const pagePath of [...homeByFile.keys(), casadocPage, ...projectPages]) {
   const html = await readFile(pagePath, 'utf8');
   const label = relative(distDir, pagePath);
   const title = html.match(/<title>(.*?)<\/title>/i)?.[1];
@@ -113,10 +110,6 @@ for (const pagePath of [...homeByFile.keys(), casadocPage, ...privacyByFile.keys
   } else if (pagePath === casadocPage) {
     assert.deepEqual(types, ['SoftwareApplication'], 'JSON-LD di CasaDoc inatteso.');
     assert.ok(html.includes('href="./privacy/"'), 'La pagina di CasaDoc non porta all\'informativa.');
-  } else if (privacyByFile.has(pagePath)) {
-    assert.ok(html.includes(`<html lang="${privacyByFile.get(pagePath)}"`), `Lingua inattesa in ${label}.`);
-    for (const [language, path] of privacyPaths) assert.ok(html.includes(`<link rel="alternate" hreflang="${language}" href="${absoluteUrl(path)}">`), `hreflang assente in ${label}.`);
-    for (const [, id] of html.matchAll(/<li><a href="#([^"]+)">/g)) assert.ok(html.includes(`id="${id}"`), `Voce dell'indice senza sezione in ${label}: ${id}`);
   } else {
     assert.deepEqual(types, ['SoftwareSourceCode', 'BreadcrumbList'], `JSON-LD inatteso in ${label}.`);
     assert.ok(structured[0].codeRepository.startsWith('https://github.com/maxeo/'), `codeRepository inatteso in ${label}.`);
