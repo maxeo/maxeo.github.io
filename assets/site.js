@@ -15,7 +15,7 @@ const RECENT_COUNT = 6;
 const isEnglish = () => root.lang === 'en';
 const tr = (it, en) => (isEnglish() ? en : it);
 const descriptionOf = (repo) => tr(repo.description, repo.descriptionEn ?? repo.description);
-const TRANSLATED_ATTRIBUTES = ['aria-label', 'placeholder', 'title'];
+const TRANSLATED_ATTRIBUTES = ['aria-label', 'placeholder', 'title', 'href'];
 const originalContent = new WeakMap();
 const originalAttributes = new WeakMap();
 const originalTitle = root.dataset.titleIt || document.title;
@@ -569,7 +569,7 @@ async function initHome() {
     container.innerHTML = items.map((item, index) => {
       const repo = byName.get(item.name);
       const title = tr(item.title, item.titleEn ?? item.title);
-      const href = repo.slug ? new URL(`progetti/${repo.slug}/`, siteBase).href : repo.html_url;
+      const href = item.page ? new URL(item.page, siteBase).href : repo.slug ? new URL(`progetti/${repo.slug}/`, siteBase).href : repo.html_url;
       return `<a class="feature-card reveal" style="--d:${index % 3}" href="${escapeHtml(href)}">
         ${repo.demo ? `<span class="feature-badge"><span class="play-icon" aria-hidden="true">▶</span> ${tr('Provabile online', 'Try it online')}</span>` : ''}
         <span class="feature-media">${item.image ? `<img src="${escapeHtml(new URL(item.image, siteBase).href)}" alt="${escapeHtml(tr(item.imageAlt || item.title, title))}" width="944" height="600" loading="lazy" decoding="async">` : `<span class="feature-placeholder">${escapeHtml(title.slice(0, 2))}</span>`}</span>
