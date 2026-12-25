@@ -10,7 +10,7 @@ const BOOT_SCRIPT = 'var d=document.documentElement,t,l;'
   + 'if(l!=="it"&&l!=="en"){l=((navigator.languages&&navigator.languages[0])||navigator.language||"it").toLowerCase().indexOf("it")===0?"it":"en"}'
   + 'd.lang=l;d.dataset.titleIt=document.title;if(l==="en"&&d.dataset.titleEn)document.title=d.dataset.titleEn;';
 
-export function renderLayout({ title, titleEn, description, descriptionEn, body, base = './', assetBase = `${base}assets/`, language, canonicalUrl, ogType = 'website', image, jsonLd = [], noindex = false, bodyClass = '', links = [] }) {
+export function renderLayout({ title, titleEn, description, descriptionEn, body, base = './', assetBase = `${base}assets/`, language, languagePaths = homePaths, canonicalUrl, ogType = 'website', image, jsonLd = [], noindex = false, bodyClass = '', links = [] }) {
   const anchorBase = base === './' ? '' : base;
   const english = language === 'en';
   const otherLanguage = english ? 'it' : 'en';
@@ -22,7 +22,7 @@ export function renderLayout({ title, titleEn, description, descriptionEn, body,
     `<meta name="description" content="${escapeHtml(metaDescription)}">`,
     noindex ? '<meta name="robots" content="noindex">' : '',
     canonicalUrl ? `<link rel="canonical" href="${escapeHtml(canonicalUrl)}">` : '',
-    ...(language ? Object.entries(homePaths).map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${absoluteUrl(path)}">`) : []),
+    ...(language ? Object.entries(languagePaths).map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${absoluteUrl(path)}">`) : []),
     `<link rel="me" href="${GITHUB_PROFILE}">`,
     `<meta property="og:type" content="${escapeHtml(ogType)}">`,
     `<meta property="og:site_name" content="${escapeHtml(SITE_NAME)}">`,

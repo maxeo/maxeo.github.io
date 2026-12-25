@@ -1,0 +1,126 @@
+{
+  "it": {
+    "title": "Informativa sulla privacy di CasaDoc",
+    "date": "In vigore dal 25 dicembre 2026",
+    "intro": "<p>Questa informativa riguarda l'app Android <strong>CasaDoc</strong>, pubblicata da <strong>Maxeo</strong>.</p>",
+    "sections": [
+      {
+        "id": "in-breve",
+        "title": "In breve",
+        "html": "<p>CasaDoc non manda a noi nessun dato. Quello che apri, scrivi o registri resta sul tuo telefono, a meno che tu non decida di spostarlo altrove. L'app si collega solo ai server e ai servizi cloud che aggiungi tu, e lo fa direttamente, senza passare da noi. Non ci sono account CasaDoc, pubblicità, statistiche d'uso o strumenti di tracciamento.</p>"
+      },
+      {
+        "id": "a-che-cosa-accede-l-app-e-perche",
+        "title": "A che cosa accede l'app, e perché",
+        "html": "<p>L'app usa questi dati sul telefono, per le funzioni che scegli di usare.</p>\n<table>\n<thead>\n<tr>\n<th>Che cosa</th>\n<th>A che serve</th>\n<th>Quando</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>File e cartelle del telefono</td>\n<td>Sfogliarli, aprirli, modificarli, copiarli, spostarli, eliminarli, comprimerli, vedere quanto spazio occupano</td>\n<td>Dopo che hai dato l'accesso a tutti i file</td>\n</tr>\n<tr>\n<td>File che apri o condividi da altre app</td>\n<td>Mostrarli o aggiungerli ai tuoi documenti</td>\n<td>Quando li apri con CasaDoc</td>\n</tr>\n<tr>\n<td>Elenco delle app installate, con permessi e dimensioni</td>\n<td>La schermata Applicazioni: vedere, disinstallare, estrarre l'APK</td>\n<td>Quando apri Applicazioni, Pulizia o un APK</td>\n</tr>\n<tr>\n<td>Dati di utilizzo delle app</td>\n<td>Mostrare l'ultimo uso e lo spazio occupato</td>\n<td>Solo se dai l'accesso nelle impostazioni di Android</td>\n</tr>\n<tr>\n<td>Microfono</td>\n<td>Le registrazioni nei tuoi documenti</td>\n<td>Solo mentre registri</td>\n</tr>\n<tr>\n<td>Rete</td>\n<td>I collegamenti a server e servizi cloud</td>\n<td>Solo per i collegamenti che aggiungi tu</td>\n</tr>\n</tbody>\n</table>\n<p>Le foto scattate per un documento vengono fatte dall'app fotocamera del telefono. L'impronta o il volto, se attivi il blocco dell'app, li controlla Android: CasaDoc sa solo se lo sblocco è riuscito.</p>\n<p>I tuoi documenti possono contenere informazioni delicate, anche sulla salute, se ce le metti tu. L'app le mostra come ogni altro testo: non le analizza, non ne ricava nulla e non ce le manda.</p>"
+      },
+      {
+        "id": "server-e-servizi-cloud",
+        "title": "Server e servizi cloud",
+        "html": "<p>Se vuoi, puoi aggiungere collegamenti ai tuoi server (WebDAV, SFTP, cartelle condivise in rete, archivi compatibili con S3) e a Google Drive, Dropbox e OneDrive.</p>\n<ul>\n<li><strong>Che cosa viaggia.</strong> I dati di accesso, gli elenchi di file e cartelle e i file che apri, carichi, modifichi, sposti o elimini. Vanno dal telefono al server o al servizio che hai scelto, e viceversa.</li>\n<li><strong>Dati di accesso.</strong> Password, chiavi e autorizzazioni sono salvate solo sul telefono, cifrate con una chiave custodita da Android. A Google Drive, Dropbox e OneDrive accedi nel browser, sulla loro pagina: CasaDoc non vede la tua password, riceve solo un'autorizzazione.</li>\n<li><strong>Protezione.</strong> I collegamenti a Google Drive, Dropbox e OneDrive sono sempre cifrati. Con un tuo server la cifratura dipende da come è fatto: se l'indirizzo comincia con <code>http://</code> l'app ti avvisa che i dati viaggiano senza protezione.</li>\n<li><strong>Copie.</strong> Per aprire un file remoto l'app può tenerne una copia temporanea sul telefono.</li>\n<li><strong>Come si toglie.</strong> Togliendo un collegamento si cancellano dal telefono i suoi dati di accesso. I file sul server restano. Puoi revocare l'autorizzazione anche dalle impostazioni del tuo account Google, Dropbox o Microsoft.</li>\n</ul>\n<p>Il server o il servizio che hai scelto tratta i dati secondo la propria informativa.</p>\n<p><strong>Google Drive.</strong> CasaDoc usa i dati ricevuti da Google Drive solo per mostrarti e gestire i tuoi file, quando lo chiedi tu. Non li trasferisce ad altri se non su tua richiesta, non li usa per la pubblicità né per addestrare modelli di intelligenza artificiale, e nessuna persona li legge. L'uso delle informazioni ricevute dalle API di Google rispetta le <a href=\"https://developers.google.com/terms/api-services-user-data-policy\">Norme sui dati utente dei servizi API di Google</a>, compresi i requisiti di uso limitato.</p>"
+      },
+      {
+        "id": "scanner-di-documenti",
+        "title": "Scanner di documenti",
+        "html": "<p>Lo scanner è un componente di Google che fa parte di Google Play Services, non di CasaDoc: è lui a usare la fotocamera, e consegna a CasaDoc le pagine già pronte. Le pagine vengono elaborate sul telefono. Google Play Services lo scarica al primo uso e può raccogliere dati tecnici sul suo funzionamento, secondo l'informativa di Google. Se preferisci non usarlo, puoi fare un PDF da foto.</p>"
+      },
+      {
+        "id": "riconoscimento-del-testo-e-lettura-ad-alta-voce",
+        "title": "Riconoscimento del testo e lettura ad alta voce",
+        "html": "<p>Il testo nelle scansioni e nelle immagini si riconosce sul telefono, con un modello incluso nell'app (Google ML Kit). Le parti di quella libreria che servono a inviare dati sono state tolte.</p>\n<p>La lettura ad alta voce passa il testo da leggere al sintetizzatore vocale installato sul telefono. CasaDoc propone solo voci che funzionano senza rete. Il sintetizzatore è un'app separata, con una propria informativa.</p>"
+      },
+      {
+        "id": "con-chi-vengono-condivisi-i-dati",
+        "title": "Con chi vengono condivisi i dati",
+        "html": "<p>Con nessuno, da parte nostra. Un file lascia l'app solo se lo decidi tu: quando lo condividi, lo apri con un'altra app, lo stampi, lo salvi in una cartella accessibile ad altre app o lo metti su un server o un servizio cloud. Se tocchi un collegamento o un indirizzo, si apre nel browser o nell'app che hai scelto, che segue le proprie regole.</p>"
+      },
+      {
+        "id": "dove-stanno-i-dati-e-per-quanto",
+        "title": "Dove stanno i dati, e per quanto",
+        "html": "<ul>\n<li>I documenti della libreria, gli appunti e le registrazioni stanno nello spazio privato dell'app, protetto da Android. Non vengono inclusi nei backup di Android.</li>\n<li>Se fai una copia di sicurezza dall'app, il file va dove scegli tu. Puoi proteggerlo con una password, che non conosciamo e non possiamo recuperare.</li>\n<li>I widget mostrano titoli e testi nella schermata iniziale, solo se li aggiungi.</li>\n<li>L'app conserva sul telefono le impostazioni, il punto a cui eri arrivato nei file e copie temporanee, come le miniature.</li>\n<li>Quello che elimini dal telefono va nel cestino e viene cancellato dopo il tempo indicato nelle impostazioni (30 giorni, se non lo cambi). Puoi svuotarlo quando vuoi. Quello che elimini da un server segue le regole di quel server, e l'app ti dice prima se si può recuperare.</li>\n<li>Disinstallando l'app si cancella tutto quello che sta nel suo spazio privato, compresi i dati di accesso. I file del telefono restano dove sono, compresi quelli nel cestino dei file.</li>\n</ul>\n<p>Noi non abbiamo copie dei tuoi dati, quindi non possiamo consultarli, recuperarli o cancellarli.</p>"
+      },
+      {
+        "id": "google-play",
+        "title": "Google Play",
+        "html": "<p>Se installi l'app da Google Play, Google può raccogliere per conto proprio dati su installazioni e blocchi, secondo le tue impostazioni e la sua informativa. A noi arrivano solo in forma aggregata o come segnalazioni tecniche di errore, senza il contenuto dei tuoi file.</p>"
+      },
+      {
+        "id": "bambini",
+        "title": "Bambini",
+        "html": "<p>L'app non è rivolta ai bambini e non raccoglie dati di nessuno, nemmeno loro.</p>"
+      },
+      {
+        "id": "modifiche",
+        "title": "Modifiche",
+        "html": "<p>Se l'informativa cambia, la nuova versione sarà pubblicata a questo indirizzo con la data aggiornata.</p>"
+      },
+      {
+        "id": "contatti",
+        "title": "Contatti",
+        "html": "<p>Per domande sulla privacy: <a href=\"https://github.com/maxeo/casadoc/issues\">https://github.com/maxeo/casadoc/issues</a><br />\nLe segnalazioni sono pubbliche: non scriverci dati personali.</p>"
+      }
+    ]
+  },
+  "en": {
+    "title": "CasaDoc Privacy Policy",
+    "date": "Effective from 25 December 2026",
+    "intro": "<p>This policy covers the Android app <strong>CasaDoc</strong>, published by <strong>Maxeo</strong>.</p>",
+    "sections": [
+      {
+        "id": "in-short",
+        "title": "In short",
+        "html": "<p>CasaDoc does not send us any data. What you open, write or record stays on your phone unless you decide to move it elsewhere. The app connects only to the servers and cloud services you add, and it does so directly, without going through us. There are no CasaDoc accounts, ads, usage statistics or tracking tools.</p>"
+      },
+      {
+        "id": "what-the-app-accesses-and-why",
+        "title": "What the app accesses, and why",
+        "html": "<p>The app uses this data on your phone, for the features you choose to use.</p>\n<table>\n<thead>\n<tr>\n<th>What</th>\n<th>Purpose</th>\n<th>When</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Files and folders on your phone</td>\n<td>Browsing, opening, editing, copying, moving, deleting and compressing them, and showing how much space they take</td>\n<td>After you grant all files access</td>\n</tr>\n<tr>\n<td>Files you open or share from other apps</td>\n<td>Showing them or adding them to your documents</td>\n<td>When you open them with CasaDoc</td>\n</tr>\n<tr>\n<td>List of installed apps, with permissions and sizes</td>\n<td>The Apps screen: viewing, uninstalling, extracting the APK</td>\n<td>When you open Apps, Cleanup or an APK</td>\n</tr>\n<tr>\n<td>App usage data</td>\n<td>Showing last use and space taken</td>\n<td>Only if you grant access in Android settings</td>\n</tr>\n<tr>\n<td>Microphone</td>\n<td>Recordings in your documents</td>\n<td>Only while you are recording</td>\n</tr>\n<tr>\n<td>Network</td>\n<td>Connections to servers and cloud services</td>\n<td>Only for the connections you add</td>\n</tr>\n</tbody>\n</table>\n<p>Photos taken for a document are taken by your phone's camera app. If you turn on the app lock, Android checks your fingerprint or face: CasaDoc only learns whether unlocking succeeded.</p>\n<p>Your documents may contain sensitive information, including about health, if you put it there. The app shows it like any other text: it does not analyze it, derive anything from it or send it to us.</p>"
+      },
+      {
+        "id": "servers-and-cloud-services",
+        "title": "Servers and cloud services",
+        "html": "<p>If you wish, you can add connections to your own servers (WebDAV, SFTP, shared network folders, S3-compatible storage) and to Google Drive, Dropbox and OneDrive.</p>\n<ul>\n<li><strong>What is transferred.</strong> Sign-in details, lists of files and folders, and the files you open, upload, edit, move or delete. They travel between your phone and the server or service you chose.</li>\n<li><strong>Sign-in details.</strong> Passwords, keys and authorizations are stored only on your phone, encrypted with a key kept by Android. You sign in to Google Drive, Dropbox and OneDrive in your browser, on their own page: CasaDoc never sees your password and only receives an authorization.</li>\n<li><strong>Protection.</strong> Connections to Google Drive, Dropbox and OneDrive are always encrypted. With your own server, encryption depends on how it is set up: if the address starts with <code>http://</code>, the app warns you that data travels unprotected.</li>\n<li><strong>Copies.</strong> To open a remote file, the app may keep a temporary copy on your phone.</li>\n<li><strong>Removing a connection.</strong> Removing a connection erases its sign-in details from your phone. The files on the server stay there. You can also revoke the authorization in your Google, Dropbox or Microsoft account settings.</li>\n</ul>\n<p>The server or service you chose handles data under its own privacy policy.</p>\n<p><strong>Google Drive.</strong> CasaDoc uses data received from Google Drive only to show and manage your files, when you ask it to. It does not transfer that data to others except at your request, does not use it for advertising or to train artificial intelligence models, and no person reads it. CasaDoc's use of information received from Google APIs will adhere to the <a href=\"https://developers.google.com/terms/api-services-user-data-policy\">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>"
+      },
+      {
+        "id": "document-scanner",
+        "title": "Document scanner",
+        "html": "<p>The scanner is a Google component that belongs to Google Play services, not to CasaDoc: it uses the camera itself and hands the finished pages to CasaDoc. Pages are processed on the phone. Google Play services downloads it on first use and may collect technical data about how it works, under Google's own policy. If you prefer not to use it, you can make a PDF from photos.</p>"
+      },
+      {
+        "id": "text-recognition-and-read-aloud",
+        "title": "Text recognition and read aloud",
+        "html": "<p>Text in scans and images is recognized on your phone, with a model included in the app (Google ML Kit). The parts of that library that send data have been removed.</p>\n<p>Read aloud passes the text to the speech engine installed on your phone. CasaDoc only offers voices that work without a network. The speech engine is a separate app with its own privacy policy.</p>"
+      },
+      {
+        "id": "who-data-is-shared-with",
+        "title": "Who data is shared with",
+        "html": "<p>Nobody, on our part. A file leaves the app only when you decide so: when you share it, open it with another app, print it, save it to a folder other apps can access, or put it on a server or cloud service. If you tap a link or an address, it opens in the browser or app you have chosen, which follows its own rules.</p>"
+      },
+      {
+        "id": "where-data-is-kept-and-for-how-long",
+        "title": "Where data is kept, and for how long",
+        "html": "<ul>\n<li>Library documents, notes and recordings are kept in the app's private storage, protected by Android. They are not included in Android backups.</li>\n<li>If you make a backup from the app, the file goes where you choose. You can protect it with a password, which we do not know and cannot recover.</li>\n<li>Widgets show titles and text on your home screen, only if you add them.</li>\n<li>The app keeps its settings, your place in files and temporary copies, such as thumbnails, on your phone.</li>\n<li>What you delete from your phone goes to the trash and is erased after the time set in the settings (30 days unless you change it). You can empty it whenever you like. What you delete from a server follows that server's rules, and the app tells you beforehand whether it can be recovered.</li>\n<li>Uninstalling the app erases everything in its private storage, including sign-in details. The files on your phone stay where they are, including those in the file trash.</li>\n</ul>\n<p>We hold no copies of your data, so we cannot view, recover or delete it.</p>"
+      },
+      {
+        "id": "google-play",
+        "title": "Google Play",
+        "html": "<p>If you install the app from Google Play, Google may collect its own data about installs and crashes, according to your settings and its privacy policy. We receive it only in aggregate form or as technical error reports, without the content of your files.</p>"
+      },
+      {
+        "id": "children",
+        "title": "Children",
+        "html": "<p>The app is not directed at children and does not collect anyone's data, including theirs.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Changes",
+        "html": "<p>If this policy changes, the new version will be published at this address with an updated date.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "html": "<p>For privacy questions: <a href=\"https://github.com/maxeo/casadoc/issues\">https://github.com/maxeo/casadoc/issues</a><br />\nReports there are public: please do not include personal data.</p>"
+      }
+    ]
+  }
+}
