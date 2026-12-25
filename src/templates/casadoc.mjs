@@ -28,7 +28,7 @@ export function renderCasadoc({ profile }) {
     <div class="project-actions">${translated(externalLink(`${REPOSITORY}/releases/latest`, 'Scarica l’app ↗', 'button button-primary'), 'Download the app ↗')}${translated(externalLink(REPOSITORY, 'Codice su GitHub ↗', 'button button-secondary'), 'Code on GitHub ↗')}</div>
     <p class="demo-note"${en('For Android 10 or later. Free, no ads, no account.')}>Per Android 10 o successivo. Gratis, senza pubblicità e senza account.</p>
   </section>
-  <figure class="project-figure app-figure reveal"><img src="../assets/casadoc/preview.svg" alt="In CasaDoc si tocca un file nell’elenco e accanto si apre: un PDF, una foto, un audio, un modello 3D" width="944" height="600" decoding="async"></figure>
+  <figure class="project-figure app-figure reveal"><img src="../assets/casadoc/preview.svg" alt="In CasaDoc si tocca un file nell’elenco e accanto si apre: un PDF, delle foto, un audio, un modello 3D" width="944" height="600" decoding="async"></figure>
 
   <section class="section" aria-labelledby="app-features">
     <div class="section-heading reveal"><h2 id="app-features"${en('One app for your files<span class="accent-dot">.</span>')}>Una sola app per i file<span class="accent-dot">.</span></h2></div>
