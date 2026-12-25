@@ -54,6 +54,9 @@ for (const repository of repositories) {
   expectedCanonical.set(resolve(distDir, 'progetti', slugify(repository.name), 'index.html'), absoluteUrl(projectPath(repository)));
 }
 
+const casadocPage = resolve(distDir, 'casadoc', 'index.html');
+expectedCanonical.set(casadocPage, absoluteUrl('/casadoc/'));
+
 function jsonLdTypes(html, label) {
   const types = [];
   for (const [, source] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
@@ -69,7 +72,7 @@ function jsonLdTypes(html, label) {
   return types;
 }
 
-for (const pagePath of [...homeByFile.keys(), ...projectPages]) {
+for (const pagePath of [...homeByFile.keys(), casadocPage, ...projectPages]) {
   const html = await readFile(pagePath, 'utf8');
   const label = relative(distDir, pagePath);
   const title = html.match(/<title>(.*?)<\/title>/i)?.[1];
@@ -104,6 +107,9 @@ for (const pagePath of [...homeByFile.keys(), ...projectPages]) {
     assert.equal(structured[0].mainEntity['@type'], 'Person');
     assert.ok(structured[0].mainEntity.sameAs.includes('https://github.com/maxeo'), 'sameAs verso GitHub assente.');
     assert.equal(structured[0].hasPart.length, repositories.length);
+  } else if (pagePath === casadocPage) {
+    assert.deepEqual(types, ['SoftwareApplication'], 'JSON-LD di CasaDoc inatteso.');
+    assert.ok(html.includes('href="./privacy/"'), 'La pagina di CasaDoc non porta all\'informativa.');
   } else {
     assert.deepEqual(types, ['SoftwareSourceCode', 'BreadcrumbList'], `JSON-LD inatteso in ${label}.`);
     assert.ok(structured[0].codeRepository.startsWith('https://github.com/maxeo/'), `codeRepository inatteso in ${label}.`);

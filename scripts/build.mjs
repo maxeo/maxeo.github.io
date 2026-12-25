@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import { copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { casadocPath, renderCasadoc } from '../src/templates/casadoc.mjs';
 import { renderHome } from '../src/templates/home.mjs';
 import { renderProjectPage } from '../src/templates/project.mjs';
 import { renderNotFound } from '../src/templates/not-found.mjs';
@@ -61,7 +62,7 @@ async function writePortfolioData({ snapshot, profile, repositories, featured, o
       created_at: profile.created_at,
       links: profile.links ?? [],
     },
-    featured: featured.map((item) => ({ ...item, titleEn: overrides.englishFeaturedTitles?.[item.name] })),
+    featured: featured.map((item) => ({ ...item, titleEn: overrides.englishFeaturedTitles?.[item.name], page: overrides.featuredPages?.[item.name] })),
     repositories: repositories.map((repository) => ({
       name: repository.name,
       slug: slugify(repository.name),
@@ -109,6 +110,7 @@ async function main() {
   for (const asset of ['site.css', 'site.js', 'favicon.svg']) {
     await copyFile(resolve(assetDir, asset), resolve(distDir, 'assets', asset));
   }
+  await cp(resolve(assetDir, 'casadoc'), resolve(distDir, 'assets', 'casadoc'), { recursive: true });
   await copyFile(resolve(root, '.nojekyll'), resolve(distDir, '.nojekyll'));
   // File statici copiati nella root del sito (ad esempio il file di verifica di Search Console).
   if (existsSync(staticDir)) await cp(staticDir, distDir, { recursive: true });
@@ -130,10 +132,13 @@ async function main() {
     }));
   }
 
+  await writePage(`.${casadocPath}index.html`, renderCasadoc({ profile }));
   await writePage('404.html', renderNotFound({ profile }));
 
   const pushDates = repositories.map((repository) => isoDate(repository.pushed_at || repository.updated_at)).filter(Boolean).sort();
+  const casadocRepository = repositories.find((repository) => repository.name === 'casadoc');
   const sitemap = renderSitemap([
+    { path: casadocPath, lastmod: isoDate(casadocRepository?.pushed_at || snapshot.fetchedAt) },
     ...Object.values(homePaths).map((path) => ({ path, lastmod: pushDates.at(-1) ?? isoDate(snapshot.fetchedAt) })),
     ...repositories.map((repository) => ({ path: projectPath(repository), lastmod: isoDate(repository.pushed_at || repository.updated_at) })),
   ]);
