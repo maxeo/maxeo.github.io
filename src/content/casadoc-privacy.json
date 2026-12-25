@@ -27,7 +27,7 @@
       {
         "id": "riconoscimento-del-testo-e-lettura-ad-alta-voce",
         "title": "Riconoscimento del testo e lettura ad alta voce",
-        "html": "<p>Il testo nelle scansioni e nelle immagini si riconosce sul telefono, con un modello incluso nell'app (Google ML Kit). Le parti di quella libreria che servono a inviare dati sono state tolte.</p>\n<p>La lettura ad alta voce passa il testo da leggere al sintetizzatore vocale installato sul telefono. CasaDoc propone solo voci che funzionano senza rete. Il sintetizzatore è un'app separata, con una propria informativa.</p>"
+        "html": "<p>Il testo nelle scansioni e nelle immagini si riconosce sul telefono, con un modello incluso nell'app (Google ML Kit). Le parti di quella libreria che servono a inviare dati sono state tolte.</p>\n<p>Se accendi la ricerca dentro i file, l'app legge i testi dei file del telefono e ne tiene un indice nel suo spazio privato, per trovarli in fretta. L'indice non lascia il telefono e si cancella quando la spegni.</p>\n<p>La lettura ad alta voce passa il testo da leggere al sintetizzatore vocale installato sul telefono. CasaDoc propone solo voci che funzionano senza rete. Il sintetizzatore è un'app separata, con una propria informativa.</p>"
       },
       {
         "id": "con-chi-vengono-condivisi-i-dati",
@@ -89,7 +89,7 @@
       {
         "id": "text-recognition-and-read-aloud",
         "title": "Text recognition and read aloud",
-        "html": "<p>Text in scans and images is recognized on your phone, with a model included in the app (Google ML Kit). The parts of that library that send data have been removed.</p>\n<p>Read aloud passes the text to the speech engine installed on your phone. CasaDoc only offers voices that work without a network. The speech engine is a separate app with its own privacy policy.</p>"
+        "html": "<p>Text in scans and images is recognized on your phone, with a model included in the app (Google ML Kit). The parts of that library that send data have been removed.</p>\n<p>If you turn on search inside files, the app reads the text of the files on your phone and keeps an index of it in its private storage, to find them quickly. The index never leaves your phone and is deleted when you turn the search off.</p>\n<p>Read aloud passes the text to the speech engine installed on your phone. CasaDoc only offers voices that work without a network. The speech engine is a separate app with its own privacy policy.</p>"
       },
       {
         "id": "who-data-is-shared-with",
