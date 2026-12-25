@@ -42,7 +42,7 @@ export function renderCasadoc({ profile }) {
 
   <section class="about reveal" id="privacy" aria-labelledby="app-privacy">
     <img class="app-privacy-mark" src="../assets/casadoc/icon.svg" width="96" height="96" alt="">
-    <div><p class="eyebrow">Privacy</p><h2 id="app-privacy"${en('Your files stay yours.')}>I tuoi file restano tuoi.</h2><p${en('CasaDoc sends us nothing: no usage statistics, no tracking. What you open, write or record stays on your phone until you decide to share it.')}>CasaDoc non ci manda niente: nessuna statistica d’uso, nessun tracciamento. Quello che apri, scrivi o registri resta sul telefono finché non decidi tu di condividerlo.</p><p><a class="text-link" href="./privacy/"${en('Read the privacy policy <span aria-hidden="true">→</span>')} data-en-href="./privacy/en/">Leggi l’informativa sulla privacy <span aria-hidden="true">→</span></a></p></div>
+    <div><p class="eyebrow">Privacy</p><h2 id="app-privacy"${en('Your files stay yours.')}>I tuoi file restano tuoi.</h2><p${en('CasaDoc sends us nothing: no usage statistics, no tracking. What you open, write or record stays on your phone until you decide to share it.')}>CasaDoc non ci manda niente: nessuna statistica d’uso, nessun tracciamento. Quello che apri, scrivi o registri resta sul telefono finché non decidi tu di condividerlo.</p><p><a class="text-link" data-policy-link href="./privacy/"${en('Read the privacy policy <span aria-hidden="true">→</span>')} data-en-href="./privacy/en/">Leggi l’informativa sulla privacy <span aria-hidden="true">→</span></a></p></div>
   </section>`;
   return renderLayout({
     title: 'CasaDoc — gestore di file e documenti per Android',
