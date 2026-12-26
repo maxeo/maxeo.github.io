@@ -422,6 +422,27 @@ main { max-width: var(--page); margin: 0 auto; padding: 0 var(--gutter) 80px; }
   .app-scene.is-end .app-scene-window { padding-bottom: 28px; }
   .app-scene:nth-child(even) .app-scene-window { order: -1; }
 }
+/* Il telefono da provare: a sinistra le guide, a destra il telefono coi suoi comandi. Senza JavaScript la sezione non serve. */
+html:not(.js) [data-guide-demo] { display: none; }
+.app-try { display: grid; gap: 26px; }
+.app-try h2 { margin: 0 0 10px; font-family: var(--display); font-size: clamp(30px, 5vw, 52px); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
+.app-try-text > p { max-width: 42ch; margin: 0 0 18px; color: var(--muted); font-size: 17px; }
+.app-try-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.app-try-list button { min-height: 44px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .2s, background-color .2s; }
+.app-try-list button:hover { border-color: var(--accent); }
+.app-try-list button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
+.app-try-stage { display: grid; justify-items: center; align-content: start; }
+.app-try-phone { display: grid; width: 286px; min-height: 594px; place-items: center; }
+.app-try-say { display: grid; min-height: 3.2em; max-width: 34ch; margin: 16px 0 8px; place-items: center; font-size: 16px; font-weight: 600; line-height: 1.45; text-align: center; text-wrap: balance; }
+.app-try-controls { display: flex; align-items: center; gap: 14px; }
+.app-try-controls button { display: grid; width: 48px; height: 48px; place-items: center; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.app-try-controls button:disabled { opacity: .35; cursor: default; }
+.app-try-controls .is-main { width: 56px; height: 56px; background: var(--accent); color: var(--accent-ink); }
+.app-try-controls svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 860px) {
+  .app-try { grid-template-columns: minmax(0, 1fr) minmax(320px, 420px); align-items: center; gap: 48px; }
+  .app-try-list { display: grid; justify-items: start; }
+}
 .app-grid { display: grid; gap: 14px; }
 @media (min-width: 700px) { .app-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
 .app-grid h3 { margin: 12px 0 6px; font-family: var(--display); font-size: 20px; line-height: 1.2; letter-spacing: -.02em; }
