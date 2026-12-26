@@ -32,11 +32,25 @@ export function englishPreview(svg) {
     return result.replace(before, after);
   }, svg);
 }
+// Le guide che si provano nella pagina: il motore e gli schermi sono quelli dell'app (src/assets/casadoc/guides, da tools/guides/export.mjs).
+const GUIDES = [
+  ['move', "Spostare un file", "Move a file"],
+  ['search', "Cercare anche dentro i file", "Search inside files too"],
+  ['zip', "Comprimere ed estrarre", "Compress and extract"],
+  ['fill', "Compilare e firmare un modulo", "Fill in and sign a form"],
+  ['split', "Dividere un PDF", "Split a PDF"],
+  ['listen', "Ascoltare un libro", "Listen to a book"],
+  ['retouch', "Ritoccare una foto", "Retouch a photo"],
+  ['scan', "Scansionare un documento", "Scan a document"],
+];
 // Quello che le schermate non mostrano.
 const MORE = [
   ['◉', 'Scanner', 'Un foglio diventa un PDF in cui si può cercare: il testo si riconosce sul telefono.', 'Scanner', 'A sheet of paper becomes a searchable PDF: text is recognized on the phone.'],
   ['♪', 'Video e audio', 'Sottotitoli, velocità, capitoli e timer di spegnimento. L’audio va avanti a schermo spento.', 'Video and audio', 'Subtitles, playback speed, chapters and a sleep timer. Audio keeps playing with the screen off.'],
   ['▤', 'Archivi e cestino', 'Apri ed estrai ZIP, 7z e RAR. Quello che elimini resta nel cestino per 30 giorni.', 'Archives and trash', 'Open and extract ZIP, 7z and RAR. What you delete stays in the trash for 30 days.'],
+  ['●', 'Registra e monta i video', 'Anche con due fotocamere insieme. Tagli, effetti, testo e musica, e l’originale resta com’è.', 'Record and edit videos', 'Even with two cameras at once. Cuts, effects, text and music, and the original stays as it is.'],
+  ['◫', 'PDF dalle foto', 'Trova il foglio nella foto, lo raddrizza e toglie le ombre. Vedi ogni pagina come uscirà.', 'PDFs from photos', 'It finds the sheet in the photo, straightens it and removes shadows. You see every page as it will come out.'],
+  ['☁', 'Drive, NAS e server', 'Google Drive, WebDAV, SFTP, SMB e S3 accanto alle cartelle del telefono: apri, copi e salvi anche lì.', 'Drive, NAS and servers', 'Google Drive, WebDAV, SFTP, SMB and S3 next to your phone’s folders: open, copy and save there too.'],
 ];
 const FORMATS = ['PDF', 'DOCX', 'XLSX', 'PPTX', 'ODT', 'EPUB', 'MOBI', 'CBZ', 'ZIP', '7Z', 'RAR', 'ISO', 'JPG', 'HEIC', 'RAW', 'PSD', 'SVG', 'MP4', 'MKV', 'MP3', 'FLAC', 'STL', '3MF', 'STEP', 'GLB', 'GCODE', 'DXF', 'EML', 'MD', 'JSON', 'SQLite', 'GPX', 'APK'];
 
@@ -62,6 +76,26 @@ export function renderCasadoc({ profile }) {
       <p class="demo-note"${en('For Android 10 or later. Free, no ads, no account.')}>Per Android 10 o successivo. Gratis, senza pubblicità e senza account.</p>
     </div>
     <figure class="project-figure app-figure reveal" style="--d:2"><img src="../assets/casadoc/preview.svg" alt="In CasaDoc si tocca un file nell’elenco e accanto si apre: un PDF, delle foto, un audio, un modello 3D"${enAttr('alt', 'In CasaDoc you tap a file in the list and it opens next to it: a PDF, photos, an audio file, a 3D model')}${enAttr('src', '../assets/casadoc/preview-en.svg')} width="944" height="600" decoding="async"></figure>
+  </section>
+
+  <section class="section" aria-labelledby="app-try" data-guide-demo="../assets/casadoc/guides/">
+    <div class="app-try reveal">
+      <div class="app-try-text">
+        <h2 id="app-try"${en('Try it here<span class="accent-dot">.</span>')}>Provalo qui<span class="accent-dot">.</span></h2>
+        <p${en('Pick something and watch how it’s done. Touch the phone to carry on yourself.')}>Scegli una cosa e guarda come si fa. Tocca il telefono e vai avanti tu.</p>
+        <div class="app-try-list" role="group" aria-labelledby="app-try">${GUIDES.map(([id, title, titleEn]) => `<button type="button" data-guide="${id}" aria-pressed="false"${en(escapeHtml(titleEn))}>${escapeHtml(title)}</button>`).join('')}</div>
+      </div>
+      <div class="app-try-stage">
+        <div class="app-try-phone" data-guide-phone></div>
+        <p class="app-try-say" data-guide-say aria-live="polite"></p>
+        <div class="app-try-controls" hidden data-guide-controls>
+          <button type="button" data-guide-cmd="prev" aria-label="Passo prima"${enAttr('aria-label', 'Previous step')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="is-main" data-guide-cmd="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
+          <button type="button" data-guide-cmd="next" aria-label="Passo dopo"${enAttr('aria-label', 'Next step')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <script defer src="../assets/casadoc/guide-demo.js"></script>
   </section>
 
   <section class="section" aria-labelledby="app-features">
