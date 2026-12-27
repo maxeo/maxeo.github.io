@@ -393,61 +393,57 @@ main { max-width: var(--page); margin: 0 auto; padding: 0 var(--gutter) 80px; }
 .app-title img { flex: none; width: clamp(72px, 18vw, 112px); height: auto; border-radius: 24%; box-shadow: var(--shadow); }
 .app-title .eyebrow { margin-top: 0; }
 .app-hero { display: grid; gap: 28px; }
-.app-hero .app-figure { max-width: none; margin: 0; }
+.app-hero-phone { display: flex; justify-content: center; }
 /* Il telefono: una cornice scura e basta, uguale nei due temi. Lo schermo giusto lo scelgono lingua e tema della pagina. */
 .phone { position: relative; width: 264px; padding: 7px; border-radius: 38px; background: #17131a; box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 22%, transparent), var(--shadow); }
 .phone img { display: none; width: 100%; height: auto; border-radius: 31px; background: var(--surface-raised); }
 :root:not([lang="en"])[data-theme="dark"] .screen-it-dark, :root:not([lang="en"])[data-theme="light"] .screen-it-light,
 :root[lang="en"][data-theme="dark"] .screen-en-dark, :root[lang="en"][data-theme="light"] .screen-en-light { display: block; }
-/* Le scene: un riquadro ciascuna, col telefono che entra dal bordo dove c'è la parte da guardare. */
-.app-scenes { display: grid; gap: 14px; margin-bottom: 14px; }
-.app-scene { display: grid; justify-items: center; overflow: hidden; border: 1px solid var(--line); border-radius: 26px; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 9%, var(--surface)), var(--surface) 62%); }
-.app-scene:nth-child(even) { background: linear-gradient(225deg, color-mix(in srgb, var(--violet) 14%, var(--surface)), var(--surface) 62%); }
-.app-scene-text { padding: 26px 24px 22px; text-align: center; }
-.app-scene h3 { margin: 0 0 10px; font-family: var(--display); font-size: clamp(25px, 3.4vw, 38px); font-weight: 800; line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
-.app-scene p { max-width: 42ch; margin: 0; color: var(--muted); font-size: 16px; }
-.app-scene-window { display: flex; align-items: flex-start; height: 360px; }
-.app-scene.is-end .app-scene-window { align-items: flex-end; }
-.app-scene.is-end .app-scene-text { order: 1; padding: 22px 24px 28px; }
-.app-scene.is-end .phone { border-top-left-radius: 0; border-top-right-radius: 0; }
-.js .app-scene .phone { transition: transform 1s cubic-bezier(.2, .7, .2, 1) .12s; }
-.js .app-scene:not(.is-visible).is-start .phone { transform: translateY(44px); }
-.js .app-scene:not(.is-visible).is-end .phone { transform: translateY(-44px); }
-@media (min-width: 760px) {
-  .app-scenes { gap: 18px; margin-bottom: 18px; }
-  .app-scene, .app-scene.is-end { grid-template: auto / minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
-  .app-scene-text, .app-scene.is-end .app-scene-text { order: 0; padding: 40px clamp(28px, 6vw, 80px); text-align: left; }
-  .app-scene-window { height: 470px; }
-  .app-scene .phone { width: 296px; }
-  .app-scene.is-end .app-scene-window { padding-bottom: 28px; }
-  .app-scene:nth-child(even) .app-scene-window { order: -1; }
+/* Sui telefoni se ne vede solo la testa, così l'invito all'anteprima arriva subito. */
+@media (max-width: 999px) { .app-hero-phone { height: 190px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); } }
+/* sul telefono i pulsanti stanno su una riga: il riquadro dell’anteprima si vede già all’apertura */
+@media (max-width: 480px) { .app-hero { gap: 20px; } .app-hero-phone { height: 130px; } .app-hero .button { padding-inline: 16px; } }
+/* L'invito all'anteprima: tre passi, uno per colonna quando c'è posto. */
+.app-join { margin-top: 18px; padding: 24px 20px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 26px; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 13%, var(--surface)), var(--surface) 60%); }
+.app-join h2 { margin: 0 0 8px; font-family: var(--display); font-size: clamp(28px, 5vw, 46px); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+.app-join p { max-width: 68ch; margin: 0; color: var(--muted); }
+.app-join-lead { font-size: 17px; }
+.app-join strong { color: var(--ink); }
+.app-steps { display: grid; gap: 12px; margin: 20px 0; padding: 0; list-style: none; counter-reset: step; }
+.app-steps li { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding: 16px 16px 16px 62px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); counter-increment: step; }
+.app-steps li::before { content: counter(step); position: absolute; top: 16px; left: 16px; display: grid; width: 32px; height: 32px; place-items: center; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 800; }
+.app-steps h3 { margin: 3px 0 4px; font-family: var(--display); font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+.app-steps p { margin-bottom: 14px; }
+.app-steps .button { margin-top: auto; }
+.app-join .app-join-apk { margin-top: 14px; font-size: 13px; }
+@media (min-width: 900px) { .app-join { padding: 36px; } .app-steps { grid-template-columns: repeat(3, 1fr); gap: 16px; } .app-steps li { padding: 62px 20px 20px; } .app-steps li::before { top: 20px; left: 20px; } }
+/* I telefoni da provare: --w è la larghezza dello schermo, il resto viene da lì (demo/demo.css). */
+.app-demos { display: grid; gap: 16px; }
+.app-demo { display: grid; align-content: start; justify-items: center; padding: 24px 8px 26px; border: 1px solid var(--line); border-radius: 26px; background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 9%, var(--surface)), var(--surface) 55%); scroll-margin-top: 76px; }
+.app-demo:nth-child(even) { background: linear-gradient(200deg, color-mix(in srgb, var(--violet) 14%, var(--surface)), var(--surface) 55%); }
+.app-demo-text { padding: 0 14px 20px; text-align: center; }
+.app-demo h3 { margin: 0 0 8px; font-family: var(--display); font-size: 27px; font-weight: 800; line-height: 1.1; letter-spacing: -.03em; text-wrap: balance; }
+.app-demo-text p { max-width: 38ch; margin: 0; color: var(--muted); text-wrap: pretty; }
+.app-demo-phone { --w: 290; padding: 6px; border-radius: 34px; background: #17131a; box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 22%, transparent), var(--shadow); }
+.app-demo-phone > div { position: relative; width: calc(var(--w) * 1px); height: calc(var(--w) * 1px * 700 / 360); overflow: hidden; border-radius: 28px; background: #08171f; }
+.app-demo-phone img { display: none; width: 100%; height: 100%; }
+:root:not([lang="en"]) .app-demo-phone .still-it, :root[lang="en"] .app-demo-phone .still-en { display: block; }
+@media (min-width: 390px) { .app-demo-phone { --w: 318; } }
+@media (min-width: 700px) {
+  .app-demos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-demo { grid-template-rows: subgrid; grid-row: span 2; gap: 0; }
 }
-/* Il telefono da provare: a sinistra le guide, a destra il telefono coi suoi comandi. Senza JavaScript la sezione non serve. */
-html:not(.js) [data-guide-demo] { display: none; }
-.app-try { display: grid; gap: 26px; }
-.app-try h2 { margin: 0 0 10px; font-family: var(--display); font-size: clamp(30px, 5vw, 52px); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
-.app-try-text > p { max-width: 42ch; margin: 0 0 18px; color: var(--muted); font-size: 17px; }
-.app-try-list { display: flex; flex-wrap: wrap; gap: 8px; }
-.app-try-list button { min-height: 44px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .2s, background-color .2s; }
-.app-try-list button:hover { border-color: var(--accent); }
-.app-try-list button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
-.app-try-stage { display: grid; justify-items: center; align-content: start; }
-.app-try-phone { display: grid; width: 286px; min-height: 594px; place-items: center; }
-.app-try-say { display: grid; min-height: 3.2em; max-width: 34ch; margin: 16px 0 8px; place-items: center; font-size: 16px; font-weight: 600; line-height: 1.45; text-align: center; text-wrap: balance; }
-.app-try-controls { display: flex; align-items: center; gap: 14px; }
-.app-try-controls button { display: grid; width: 48px; height: 48px; place-items: center; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
-.app-try-controls button:disabled { opacity: .35; cursor: default; }
-.app-try-controls .is-main { width: 56px; height: 56px; background: var(--accent); color: var(--accent-ink); }
-.app-try-controls svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-@media (min-width: 860px) {
-  .app-try { grid-template-columns: minmax(0, 1fr) minmax(320px, 420px); align-items: center; gap: 48px; }
-  .app-try-list { display: grid; justify-items: start; }
+@media (min-width: 700px) and (max-width: 1099px) {
+  .app-demo-phone { --w: 300; }
+  .app-demo:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
-.app-grid { display: grid; gap: 14px; }
-@media (min-width: 700px) { .app-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
-.app-grid h3 { margin: 12px 0 6px; font-family: var(--display); font-size: 20px; line-height: 1.2; letter-spacing: -.02em; }
-.app-grid p { margin: 0; }
-.app-symbol { display: grid; width: 44px; height: 44px; place-items: center; border-radius: 13px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-size: 21px; }
+@media (min-width: 1100px) { .app-demos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } .app-demo-phone { --w: 324; } }
+.app-more-title { margin: 44px 0 6px; font-family: var(--display); font-size: 26px; letter-spacing: -.02em; }
+.app-more { margin: 0; }
+.app-more div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.app-more dt { font-weight: 700; }
+.app-more dd { margin: 0; color: var(--muted); }
+@media (min-width: 700px) { .app-more div { display: grid; grid-template-columns: 220px 1fr; gap: 20px; } }
 .app-privacy-mark { width: 72px; height: auto; border-radius: 24%; }
 @media (min-width: 720px) { .app-privacy-mark { width: 96px; } }
 @media (min-width: 1000px) { .app-hero { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: 40px; } }
