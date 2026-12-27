@@ -113,6 +113,10 @@ for (const pagePath of [...homeByFile.keys(), casadocPage, ...privacyByFile.keys
   } else if (pagePath === casadocPage) {
     assert.deepEqual(types, ['SoftwareApplication'], 'JSON-LD di CasaDoc inatteso.');
     assert.ok(html.includes('href="./privacy/"'), 'La pagina di CasaDoc non porta all\'informativa.');
+    const demos = [...html.matchAll(/data-demo="([^"]+)"/g)].map((match) => match[1]);
+    assert.ok(demos.length > 0, 'La pagina di CasaDoc non ha riquadri da provare.');
+    for (const id of demos) assert.ok(existsSync(resolve(distDir, 'assets', 'casadoc', 'demo', `${id}.js`)), `Riquadro di CasaDoc senza modulo: ${id}`);
+    assert.ok(html.includes('id="anteprima"') && html.indexOf('id="anteprima"') < html.indexOf('data-demo='), 'L\'invito all\'anteprima deve stare prima dei riquadri.');
   } else if (privacyByFile.has(pagePath)) {
     assert.ok(html.includes(`<html lang="${privacyByFile.get(pagePath)}"`), `Lingua inattesa in ${label}.`);
     for (const [language, path] of privacyPaths) assert.ok(html.includes(`<link rel="alternate" hreflang="${language}" href="${absoluteUrl(path)}">`), `hreflang assente in ${label}.`);
