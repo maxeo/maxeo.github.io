@@ -12,7 +12,7 @@ const PREVIEW = {
   store: 'https://play.google.com/store/apps/details?id=net.maxeo.casadoc',
 };
 const STEPS = [
-  ['Entra nel gruppo Google', 'Serve solo per il test e lo lasci quando vuoi.', 'Entra nel gruppo', PREVIEW.group, 'Join the Google group', 'It is only for the test, and you can leave whenever you like.', 'Join the group'],
+  ['Entra nel gruppo Google', 'Serve solo per il test e lo lasci quando vuoi. Il tuo indirizzo lo vede solo chi gestisce il gruppo.', 'Entra nel gruppo', PREVIEW.group, 'Join the Google group', 'It is only for the test, and you can leave whenever you like. Only the group owner sees your address.', 'Join the group'],
   ['Accetta il test', 'Tocca «Diventa un tester» nella pagina di Google Play.', 'Accetta il test', PREVIEW.test, 'Accept the test', 'Tap “Become a tester” on the Google Play page.', 'Accept the test'],
   ['Installa l’app', 'Dal Play Store, come tutte le altre. Può volerci qualche minuto prima che compaia.', 'Apri il Play Store', PREVIEW.store, 'Install the app', 'From the Play Store, like any other app. It may take a few minutes to show up.', 'Open the Play Store'],
 ];
