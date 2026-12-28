@@ -34,6 +34,9 @@ const DEMOS = [
 ];
 // Quello che i riquadri non mostrano.
 const MORE = [
+  ['Cassaforte', 'Una cartella cifrata che si apre con l’impronta, il volto o il PIN del telefono. Con il codice di recupero si apre anche su un altro telefono.', 'Vault', 'An encrypted folder that opens with your fingerprint, face or the phone’s PIN. With the recovery code it opens on another phone too.'],
+  ['Copie automatiche', 'Ogni giorno, settimana o mese, in una cartella o sul tuo NAS. Ognuna viene riletta e controllata.', 'Automatic backups', 'Every day, week or month, to a folder or your NAS. Each one is read back and checked.'],
+  ['Editor di foto', 'Livelli, maschere, testo e filtri. Apre e salva i file PSD, GIMP e Krita coi loro livelli.', 'Photo editor', 'Layers, masks, text and filters. Opens and saves PSD, GIMP and Krita files with their layers.'],
   ['Scanner', 'Un foglio diventa un PDF in cui si può cercare. Il testo si riconosce sul telefono.', 'Scanner', 'A sheet of paper becomes a searchable PDF. Text is recognized on the phone.'],
   ['Conversioni', 'Foto, documenti, audio e video in altri formati. «Mostra nella cartella» ti porta al file nuovo.', 'Conversions', 'Photos, documents, audio and video in other formats. “Show in folder” takes you to the new file.'],
   ['Archivi e cestino', 'Apri ed estrai ZIP, 7z e RAR. Quello che elimini resta nel cestino per 30 giorni.', 'Archives and trash', 'Open and extract ZIP, 7z and RAR. What you delete stays in the trash for 30 days.'],
