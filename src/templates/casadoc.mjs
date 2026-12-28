@@ -34,7 +34,7 @@ const DEMOS = [
 ];
 // Quello che i riquadri non mostrano.
 const MORE = [
-  ['Cassaforte', 'Una cartella cifrata che si apre con l’impronta, il volto o il PIN del telefono. Con il codice di recupero si apre anche su un altro telefono.', 'Vault', 'An encrypted folder that opens with your fingerprint, face or the phone’s PIN. With the recovery code it opens on another phone too.'],
+  ['Cassaforte', 'Una cartella cifrata che si apre con l’impronta, il volto o il PIN del telefono. Con il codice di recupero si apre anche su un altro telefono. Se vuoi, non compare in screenshot e registrazioni dello schermo.', 'Vault', 'An encrypted folder that opens with your fingerprint, face or the phone’s PIN. With the recovery code it opens on another phone too. You can also keep it out of screenshots and screen recordings.'],
   ['Copie automatiche', 'Ogni giorno, settimana o mese, in una cartella o sul tuo NAS. Ognuna viene riletta e controllata.', 'Automatic backups', 'Every day, week or month, to a folder or your NAS. Each one is read back and checked.'],
   ['Editor di foto', 'Livelli, maschere, testo e filtri. Apre e salva i file PSD, GIMP e Krita coi loro livelli.', 'Photo editor', 'Layers, masks, text and filters. Opens and saves PSD, GIMP and Krita files with their layers.'],
   ['Scanner', 'Un foglio diventa un PDF in cui si può cercare. Il testo si riconosce sul telefono.', 'Scanner', 'A sheet of paper becomes a searchable PDF. Text is recognized on the phone.'],
