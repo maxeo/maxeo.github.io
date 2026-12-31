@@ -34,6 +34,10 @@ const DEMOS = [
 ];
 // Quello che i riquadri non mostrano.
 const MORE = [
+  ['Scontorna', 'Tocchi il soggetto di una foto e cambi lo sfondo: trasparente, un colore, un’altra foto o sfocato. Tutto sul telefono.', 'Cut out', 'Tap the subject of a photo and change the background: transparent, a color, another photo or blurred. All on the phone.'],
+  ['Nascondi i dati', 'Trova telefoni, email, IBAN, carte e volti in una foto: scegli tu che cosa coprire, in una copia nuova.', 'Hide data', 'Finds phone numbers, emails, IBANs, cards and faces in a photo: you choose what to cover, in a new copy.'],
+  ['Crea un video', 'Scegli foto, riprese e musica e il video è già montato, coi tagli a tempo. Poi puoi continuare a modificarlo.', 'Create a video', 'Pick photos, clips and music and the video is already edited, with cuts on the beat. Then you can keep working on it.'],
+  ['Dal computer', 'I file del telefono nel browser del computer, sulla stessa rete e senza cavo. Decidi tu chi entra. Il collegamento non è cifrato: solo su reti di cui ti fidi.', 'From your computer', 'Your phone’s files in a computer’s browser, on the same network and with no cable. You choose who gets in. The connection is not encrypted: only use networks you trust.'],
   ['Cassaforte', 'Una cartella cifrata che si apre con l’impronta, il volto o il PIN del telefono. Con il codice di recupero si apre anche su un altro telefono. Se vuoi, non compare in screenshot e registrazioni dello schermo.', 'Vault', 'An encrypted folder that opens with your fingerprint, face or the phone’s PIN. With the recovery code it opens on another phone too. You can also keep it out of screenshots and screen recordings.'],
   ['Copie automatiche', 'Ogni giorno, settimana o mese, in una cartella o sul tuo NAS. Ognuna viene riletta e controllata.', 'Automatic backups', 'Every day, week or month, to a folder or your NAS. Each one is read back and checked.'],
   ['Editor di foto', 'Livelli, maschere, testo e filtri. Apre e salva i file PSD, GIMP e Krita coi loro livelli.', 'Photo editor', 'Layers, masks, text and filters. Opens and saves PSD, GIMP and Krita files with their layers.'],
