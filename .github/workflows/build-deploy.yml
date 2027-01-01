@@ -1,4 +1,4 @@
-# Build del portfolio a ogni push, ogni giorno e da avvio manuale.
+# Build del portfolio a ogni push, ogni giorno, da avvio manuale e, entro un'ora, quando nasce un repository.
 # - Il sito compilato va sul branch `sito`: il VPS di maxeo.net lo scarica ogni ora (aggiorna.sh).
 # - Su GitHub Pages (maxeo.github.io) vanno solo pagine di rimando verso maxeo.net, per non avere copie su Google.
 name: Build e deploy del portfolio
@@ -9,6 +9,8 @@ on:
   schedule:
     # Ogni giorno alle 04:17 UTC: rilegge repository, profilo e progetti in evidenza.
     - cron: '17 4 * * *'
+    # Ogni ora: rigenera solo se c'è un repository pubblico ancora senza pagina.
+    - cron: '47 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,7 +23,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.check.outputs.build }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          build=true
+          if [ "${{ github.event.schedule }}" = '47 * * * *' ]; then
+            gh api --paginate "users/maxeo/repos?type=owner&per_page=100" --jq '.[] | select(.private | not) | .name' | sort > repository.txt
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/${{ github.repository }}/contents/data/portfolio.json?ref=sito" | jq -r '.repositories[].name' | sort > pagine.txt
+            nuovi=$(comm -23 repository.txt pagine.txt)
+            echo "Senza pagina: ${nuovi:-nessuno}"
+            [ -n "$nuovi" ] || build=false
+          fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: check
+    if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

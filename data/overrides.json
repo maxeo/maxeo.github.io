@@ -35,6 +35,7 @@
     "jQueryCssDynamic": "jQuery plugin for adding, replacing and removing CSS properties dynamically.",
     "AnimeforcePremium": "Utility that skips intermediate Animeforce pages and gives direct access to episode downloads.",
     "WebFrame": "Personal PHP MVC framework originally used to build maxeo.it.",
+    "net-monitor": "Network, CPU, memory and GPU in the Windows 11 taskbar, with charts of up to 24 hours. Written in Rust.",
     "casadoc": "Android file manager with built-in viewers and a private library for notes, recordings and documents."
   },
   "englishFeaturedTitles": {
